@@ -1,0 +1,70 @@
+@startuml 02_isolation-mrsa
+!include _kontakt-stil.iuml
+title Journey 2: Isolation nach Nachweis multiresistenter Keime
+autonumber
+
+actor "Patient" as P
+
+box "Krankenhaus" #F5F5F5
+  participant "Schockraum" as SR
+  participant "Intensivstation" as ITS
+  participant "Isolationsbereich" as ISO
+  participant "Labor" as LAB
+end box
+
+group $STAT K1 · Einrichtungskontakt Krankenhaus [stationär]
+
+  group $OFFEN K1.1 · Abteilungskontakt Notaufnahme / Schockraum [Notfall · Kontaktart offen]
+    P -> SR : Einlieferung nach schwerem Unfall
+    activate SR
+    SR -> SR : Schockraumversorgung
+    SR -> ITS : Verlegung auf Intensivstation
+    deactivate SR
+  end
+
+  hnote across $UEB : Übergang: Notfallversorgung Schockraum → stationäre Intensivbehandlung · Abteilungswechsel
+
+  group $STAT2 K1.2 · Abteilungskontakt Intensivstation [stationär]
+    activate ITS
+    ITS -> LAB : Probe / Laboranforderung
+    activate LAB
+    rnote right of LAB $INFO : kein Patientenkontakt\n(nur Auftrag / Befund)
+    LAB -> LAB : Analyse
+    LAB --> ITS : Befund: Nachweis\nmultiresistenter Keime
+    deactivate LAB
+
+    hnote across $UEB : Übergang: Versorgungsstellen-/Ortswechsel innerhalb der Intensivstation · stationär bleibt stationär
+
+    ITS -> ISO : Isolation des Patienten
+    deactivate ITS
+    group $STAT2 K1.2.1 · Versorgungsstellenkontakt Isolationszimmer
+      activate ISO
+      ISO -> ISO : Weiterbehandlung unter\nIsolationsbedingungen
+      deactivate ISO
+    end
+  end
+end
+
+rnote over SR $FRAGE
+  ❓ Schockraum: eigener (ambulanter)
+  Notfallkontakt vor der stationären
+  Aufnahme oder bereits Teil von K1?
+end rnote
+rnote over ISO $FRAGE
+  ❓ Isolation als Orts-/Bettenwechsel
+  (Versorgungsstellenkontakt) oder nur
+  als Merkmal am bestehenden Kontakt?
+end rnote
+
+legend bottom
+  |= Farbe |= Bedeutung |
+  |<$STAT>     | stationärer Kontakt (außen: Einrichtung, innen: Abteilung / Versorgungsstelle) |
+  |<$OFFEN>    | Kontaktart laut Beschreibung unklar |
+  |<$UEB>      | Übergang (Abteilungs-/Versorgungsstellenwechsel, ambulant ↔ stationär) |
+  |<$FRAGE>    | offene Frage |
+  ----
+  Übergang in den stationären Bereich spätestens mit der Verlegung auf die Intensivstation.
+  Das Labor hat keinen eigenen Patientenkontakt.
+endlegend
+
+@enduml

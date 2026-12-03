@@ -1,0 +1,85 @@
+@startuml 03_ambulant-zu-stationaer
+!include _kontakt-stil.iuml
+title Journey 3: Ambulante Notfallbehandlung\nmit Übergang in stationäre Aufnahme
+autonumber
+
+actor "Patient" as P
+
+box "Krankenhaus" #F5F5F5
+  participant "Notaufnahme" as NA
+  participant "Unfallchirurg/in" as UC
+  participant "Radiologie" as RAD
+  participant "Intensivstation" as ITS
+end box
+
+group $AMB K1 · Einrichtungskontakt Krankenhaus [ambulant · Notfall]
+  group $AMB2 K1.1 · Abteilungskontakt Notaufnahme
+    P -> NA : Vorstellung nach Autounfall\n(leichte Nackenschmerzen)
+    activate NA
+    NA -> NA : Ambulante Aufnahme
+    rnote right of NA $INFO : wach, orientiert,\nneurologisch unauffällig
+    NA -> UC : Arztkontakt
+    deactivate NA
+    activate UC
+    UC -> UC : Untersuchung\nVerdacht: HWS-Distorsion
+    UC -> RAD : Überweisung\n(Röntgen HWS)
+    deactivate UC
+  end
+
+  hnote across $UEB : Übergang: Notaufnahme → Radiologie (Überweisung) · ambulant bleibt ambulant
+
+  group $AMB2 K1.2 · Abteilungs-/Versorgungsstellenkontakt Radiologie (Röntgen)
+    activate RAD
+    RAD -> RAD : Röntgen Halswirbelsäule
+    RAD --> UC : Befund: kein Bruch
+    RAD -> NA : Rückkehr in die Notaufnahme
+    deactivate RAD
+  end
+
+  hnote across $UEB : Übergang: Radiologie → Notaufnahme · ambulant bleibt ambulant
+
+  group $AMB2 K1.3 · Abteilungskontakt Notaufnahme (Fortsetzung)
+    activate NA
+    NA -> NA : Wartezeit
+    rnote right of NA $INFO : Patient wird zunehmend\nschläfrig, reagiert verlangsamt
+    NA -> UC : Zustandsverschlechterung
+    deactivate NA
+    activate UC
+    UC -> RAD : Notfall-CT Kopf
+    group $AMB2 K1.3.1 · Versorgungsstellenkontakt Radiologie (CT)
+      activate RAD
+      RAD --> UC : Befund: intrakranielle Blutung\n(Subduralhämatom)
+      deactivate RAD
+    end
+    UC -> ITS : Verlegung zur Überwachung
+    deactivate UC
+  end
+end
+
+hnote across $UEB : <b>Übergang ambulant → stationär</b> · mit Verlegung auf die Intensivstation · ambulanter Notfallkontakt endet
+
+group $STAT K2 · Einrichtungskontakt Krankenhaus [stationär]
+  group $STAT2 K2.1 · Abteilungskontakt Intensivstation
+    activate ITS
+    ITS -> ITS : Intensivmedizinische Überwachung
+    deactivate ITS
+  end
+end
+
+rnote over NA, UC $FRAGE
+  ❓ K1.3: neuer Abteilungskontakt oder Fortsetzung von K1.1?
+  ❓ K2: neuer Einrichtungskontakt / Fall oder Umwandlung von K1?
+end rnote
+
+legend bottom
+  |= Farbe |= Bedeutung |
+  |<$AMB>      | ambulanter Kontakt (außen: Einrichtung, innen: Abteilung / Versorgungsstelle) |
+  |<$STAT>     | stationärer Kontakt |
+  |<$UEB>      | Übergang (Abteilungs-/Versorgungsstellenwechsel, ambulant ↔ stationär) |
+  |<$FRAGE>    | offene Frage |
+  ----
+  Ein Übergang ambulant → stationär (Verlegung auf die Intensivstation).
+  Keine eigene stationäre Aufnahme in der Notaufnahme dargestellt.
+endlegend
+
+@enduml

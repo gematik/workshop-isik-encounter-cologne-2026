@@ -1,0 +1,20 @@
+' Gemeinsame Darstellungskonventionen für Kontakte und Übergänge
+' (wird von allen Journey-Diagrammen per !include eingebunden)
+
+' Kontaktart
+!$AMB   = "#C8EFD4"   /' ambulanter Kontakt (äußere Ebene)        '/
+!$AMB2  = "#E6F7EB"   /' ambulanter Kontakt (innere Ebene)        '/
+!$STAT  = "#CFE2F7"   /' stationärer Kontakt (äußere Ebene)       '/
+!$STAT2 = "#E8F1FB"   /' stationärer Kontakt (innere Ebene)       '/
+!$OFFEN = "#E5E5E5"   /' Kontaktart laut Beschreibung unklar      '/
+!$PRAE  = "#FFF4E5"   /' präklinisch / außerhalb Einrichtung      '/
+' Markierungen
+!$UEB   = "#F5B041"   /' Übergang (ambulant <-> stationär, Einrichtung, Abteilung) '/
+!$FRAGE = "#FADBD8"   /' offene Frage / Modellierungsunsicherheit '/
+!$INFO  = "#FEF9E7"   /' Hinweis                                  '/
+
+skinparam sequenceGroupBodyBackgroundColor transparent
+skinparam sequenceGroupBorderThickness 1.5
+skinparam legendBackgroundColor #FFFFFF
+skinparam legendFontSize 11
+skinparam noteFontSize 11

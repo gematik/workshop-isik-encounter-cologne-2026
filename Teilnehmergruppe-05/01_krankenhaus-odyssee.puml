@@ -1,0 +1,81 @@
+@startuml 01_krankenhaus-odyssee
+!include _kontakt-stil.iuml
+title Journey 1: Krankenhaus-Odyssee\n(Kind mit Stein in der Nase)
+autonumber
+
+actor "Kind /\nBegleitperson" as P
+
+box "Krankenhaus 1" #F5F5F5
+  participant "Notaufnahme" as KH1
+end box
+
+box "Krankenhaus 2" #F5F5F5
+  participant "Kindernotaufnahme" as KH2
+end box
+
+box "Krankenhaus 3" #F5F5F5
+  participant "Kindernotaufnahme" as KH3K
+  participant "Allgemeine\nNotaufnahme" as KH3A
+end box
+
+group $AMB K1 · Einrichtungskontakt Krankenhaus 1 [ambulant · Notfall]
+  group $AMB2 K1.1 · Abteilungskontakt Notaufnahme
+    P -> KH1 : Vorstellung in der Notaufnahme
+    activate KH1
+    KH1 -> KH1 : Aufnahme & Untersuchung
+    KH1 --> P : Überweisung an Krankenhaus 2\n(Kindernotaufnahme)
+    deactivate KH1
+  end
+end
+
+hnote across $UEB : Übergang: Einrichtungswechsel KH 1 → KH 2 (Überweisung) · ambulant → ambulant
+
+group $AMB K2 · Einrichtungskontakt Krankenhaus 2 [ambulant · Notfall]
+  group $AMB2 K2.1 · Abteilungskontakt Kindernotaufnahme
+    P -> KH2 : Vorstellung mit Überweisung
+    activate KH2
+    KH2 -> KH2 : Aufnahme & erneute Untersuchung
+    rnote right of KH2 $INFO : Personalmangel
+    KH2 --> P : Weiterleitung an Krankenhaus 3
+    deactivate KH2
+  end
+end
+
+hnote across $UEB : Übergang: Einrichtungswechsel KH 2 → KH 3 (Weiterleitung) · ambulant → ambulant
+
+group $AMB K3 · Einrichtungskontakt Krankenhaus 3 [ambulant · Notfall]
+  group $AMB2 K3.1 · Abteilungskontakt Kindernotaufnahme
+    P -> KH3K : Vorstellung in der Kindernotaufnahme
+    activate KH3K
+    KH3K -> KH3K : Aufnahme & Untersuchung
+    rnote right of KH3K $INFO : Passende Instrumente\nnicht vorhanden
+    KH3K -> KH3A : Hausinterne Weiterleitung
+    deactivate KH3K
+  end
+
+  hnote across $UEB : Übergang: Abteilungswechsel innerhalb KH 3 (Kindernotaufnahme → allg. Notaufnahme) · ambulant bleibt ambulant
+
+  group $AMB2 K3.2 · Abteilungskontakt Allgemeine Notaufnahme
+    activate KH3A
+    KH3A -> KH3A : Behandlung\n(Entfernung des Fremdkörpers)
+    KH3A --> P : Abschluss der Behandlung
+    deactivate KH3A
+  end
+end
+
+rnote over KH3K, KH3A $FRAGE
+  ❓ Wechsel Kindernotaufnahme → allg. Notaufnahme:
+  neuer Abteilungskontakt (K3.2) oder nur Versorgungsstellenwechsel?
+end rnote
+
+legend bottom
+  |= Farbe |= Bedeutung |
+  |<$AMB>      | ambulanter Kontakt (außen: Einrichtung, innen: Abteilung) |
+  |<$UEB>      | Übergang (Einrichtungs-/Abteilungswechsel, ambulant ↔ stationär) |
+  |<$FRAGE>    | offene Frage |
+  ----
+  Kein Übergang ambulant ↔ stationär. Drei Einrichtungskontakte, vier Abteilungskontakte.
+  Annahme: alle Kontakte ambulant (Notfallbehandlung), da kein stationärer Aufenthalt beschrieben ist.
+endlegend
+
+@enduml
