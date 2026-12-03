@@ -1,0 +1,28 @@
+' Gemeinsame Darstellungskonventionen für Kontakte, Übergänge und verlinkte Ressourcen
+' (wird von allen Journey-Diagrammen per !include eingebunden)
+'
+' Rahmen (group)   = Encounter
+'   außen          = Einrichtungskontakt  (von ISiK neu mitgedacht)
+'   innen          = Abteilungskontakt    (heutige ISiK-Pflichtebene)
+'   Versorgungsstellenkontakte werden nicht als eigene Rahmen gezeigt;
+'   Aufenthaltsorte erscheinen als Location-Notiz (Encounter.location).
+
+' Kontaktart / Encounter.class
+!$AMB   = "#C8EFD4"   /' ambulant (AMB), Einrichtungskontakt        '/
+!$AMB2  = "#E6F7EB"   /' ambulant (AMB), Abteilungskontakt          '/
+!$STAT  = "#CFE2F7"   /' stationär (IMP), Einrichtungskontakt       '/
+!$STAT2 = "#E8F1FB"   /' stationär (IMP), Abteilungskontakt         '/
+!$OFFEN = "#E5E5E5"   /' Kontakt optional / Modellierung offen      '/
+!$PRAE  = "#FFF4E5"   /' präklinisch, kein Encounter des Krankenhauses '/
+' Markierungen
+!$UEB   = "#F5B041"   /' Übergang                                   '/
+!$FHIR  = "#F2F4F4"   /' Encounter-Steckbrief (class, serviceProvider, …) '/
+!$LOC   = "#E8DAEF"   /' Location / Ortswechsel                     '/
+!$FRAGE = "#FADBD8"   /' offene Frage / Medienbruch                 '/
+!$INFO  = "#FFFFFF"   /' Hinweis                                    '/
+
+skinparam sequenceGroupBodyBackgroundColor transparent
+skinparam sequenceGroupBorderThickness 1.5
+skinparam legendBackgroundColor #FFFFFF
+skinparam legendFontSize 11
+skinparam noteFontSize 10

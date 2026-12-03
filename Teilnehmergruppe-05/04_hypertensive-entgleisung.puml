@@ -1,0 +1,222 @@
+@startuml 04_hypertensive-entgleisung
+!include _kontakt-stil.iuml
+title Journey 4: Akute hypertensive Entgleisung mit neurologischer Symptomatik
+autonumber
+skinparam responseMessageBelowArrow true
+
+actor "Patient" as P
+
+box "Rettungsdienst" #FFF4E5
+  participant "Rettungsleitstelle\n(Einsatzleitsystem)" as ELS
+  participant "Rettungskräfte\n(digitales RD-Protokoll)" as RD
+end box
+
+box "Krankenhaus (Organization KH, IKNR)" #F5F5F5
+  participant "KIS" as KIS
+  participant "Notaufnahme-IS\n(INA)" as NIS
+  participant "Arzt INA" as ARZT
+  participant "RIS" as RIS
+  participant "PACS" as PACS
+  participant "LIS" as LIS
+  participant "Kardiolog.\nFunktionsdiagnostik-IS" as FDIS
+end box
+
+box "MVZ (Organization MVZ, BSNR) · gleiches Gebäude" #F5F5F5
+  participant "PVS MVZ" as PVSMVZ
+  participant "Kardiologin" as KARD
+  participant "Kardiolog. IS\n(EKG)" as KIS_MVZ
+end box
+
+box "Hausarztpraxis (Organization, BSNR)" #F5F5F5
+  participant "PVS Hausarzt" as PVSHA
+end box
+
+P -> P : Schwindel, Sehstörungen, Kribbeln\nSelbstmessung: RR stark erhöht
+
+group $PRAE Rettungsdiensteinsatz [präklinisch · kein Encounter des Krankenhauses]
+  P -> ELS : Notruf
+  activate ELS
+  ELS -> ELS : Erfassung im Einsatzleitsystem
+  ELS -> RD : Disposition RTW
+  deactivate ELS
+  activate RD
+  RD -> P : Vitalparameter, neurolog. Ersteinschätzung,\nVorerkrankungen / Medikation / Allergien
+  RD -> RD : Dokumentation im digitalen\nRD-Protokoll (Verdacht: TIA)
+  RD -> NIS : Voranmeldung in der INA\n(während des Transports)
+end
+
+hnote across $UEB : Übergang: Rettungsdienst → Krankenhaus (Patientenübergabe) · präklinisch → ambulant (Notfall)
+
+group $AMB K1 · Einrichtungskontakt Krankenhaus [AMB · Notfall]
+  rnote over KIS $FHIR
+    identifier Aufnahmenummer (VN)
+    serviceProvider → Organization KH (IKNR)
+  end rnote
+
+  group $AMB2 K1.1 · Abteilungskontakt Interdisziplinäre Notaufnahme [partOf K1]
+    rnote over NIS $FHIR : serviceProvider → Organization INA (dept)
+    RD -> KIS : Übergabe Patient
+    deactivate RD
+    activate KIS
+    KIS -> KIS : Administrative Aufnahme:\nStammdaten, Patientenidentifikation,\nAufnahme- und **Fallnummer #1**
+    RD -[#gray]-> KIS : RD-Protokoll als PDF
+    rnote right of KIS $FRAGE : Inhalte nicht vollständig\nstrukturiert übernommen
+    KIS -> NIS : Patient / Fall
+    deactivate KIS
+    activate NIS
+    rnote right of NIS $LOC : location → Standort INA\n(Behandlungsraum, ro)
+    NIS -> NIS : Medizinische Ersteinschätzung (Pflege):\nerneut Vitalparameter, Vorerkrankungen,\nMedikation, Allergien
+    rnote right of NIS $FRAGE : Doppelerhebung – RD-Daten\nnicht im eigenen System verfügbar
+    NIS -> ARZT : Neurologische Untersuchung veranlasst
+    activate ARZT
+    ARZT -> NIS : Dokumentation der Untersuchung
+    ARZT -> RIS : Anforderung Bildgebung\n(elektron. Anforderungsmanagement)
+    ARZT -> LIS : Anforderung Labor\n(elektron. Anforderungsmanagement)
+  end
+
+  par Radiologie
+    group $OFFEN K1.2 · Abteilungskontakt Radiologie [partOf K1 · Kontaktart ub · optional]
+      rnote over RIS $FHIR : serviceProvider → Organization Radiologie (dept)
+      activate RIS
+      rnote right of RIS $LOC : location → Standort Bildgebung (ro)
+      RIS -> RIS : Planung & Durchführung
+      RIS -> PACS : Bilddaten speichern
+      RIS -> RIS : Befundung durch Radiologen
+      RIS --> KIS : Radiologischer Befund
+      RIS --> NIS : Radiologischer Befund
+      deactivate RIS
+    end
+  else Labor
+    activate LIS
+    rnote right of LIS $INFO : kein Kontakt des Patienten\n(Blutentnahme in der INA;\nAnforderung / Befund verweisen auf K1.1)
+    LIS -> LIS : Probenregistrierung, Analyse, Freigabe
+    LIS --> KIS : Laborergebnisse
+    deactivate LIS
+  end
+
+  group $AMB2 K1.1 · Abteilungskontakt INA (Fortsetzung, gleicher Encounter)
+    KIS --> ARZT : Einsicht Laborwerte / Befunde
+    ARZT -> ARZT : Kein unmittelbar behandlungsbedürftiger\nneurolog. Notfall; kardiolog. Abklärung nötig
+    ARZT --> P : Verweis an kardiologische Praxis im MVZ
+    deactivate ARZT
+    deactivate NIS
+  end
+  rnote over KIS $FHIR : K1.1 status → finished · K1 bleibt offen ❓
+end
+
+hnote across $UEB : Übergang: Krankenhaus → MVZ · gleiches Gebäude (Location), andere Einrichtung (Organization, BSNR) · ambulant → ambulant
+
+group $AMB K2 · Einrichtungskontakt MVZ [AMB · vertragsärztlich · außerhalb ISiK]
+  rnote over PVSMVZ $FHIR
+    serviceProvider → Organization MVZ (BSNR)
+    location → Standort MVZ (gleiches Gebäude wie KH)
+  end rnote
+  group $OFFEN K2.1 · Abteilungskontakt kardiologische Praxis [partOf K2 · Ebene fraglich]
+    P -> PVSMVZ : Vorstellung im MVZ
+    activate PVSMVZ
+    PVSMVZ -> PVSMVZ : Erneute administrative Aufnahme\n**Fallnummer #2**
+    rnote right of PVSMVZ $FRAGE : Krankenhausinformationen\nnur teilweise verfügbar
+    PVSMVZ -> KARD : (nach Wartezeit)
+    activate KARD
+    KARD -> P : Erneute Anamnese: Beschwerden,\nVorerkrankungen, Medikation, Allergien
+    KARD -> KIS_MVZ : Ruhe-EKG
+    activate KIS_MVZ
+    KIS_MVZ --> PVSMVZ : EKG-Befund übernommen
+    deactivate KIS_MVZ
+    KARD -> KARD : Beschwerden nicht abschließend erklärbar
+    KARD --> P : Rückverweis in die INA\n+ Befund in **Papierform**
+    deactivate KARD
+    deactivate PVSMVZ
+  end
+end
+
+hnote across $UEB : Übergang: MVZ → Krankenhaus (Rückverweis, Befund nur auf Papier) · ambulant → ambulant
+
+group $AMB K1 · Einrichtungskontakt Krankenhaus (Fortsetzung ❓) [AMB · Notfall]
+  group $AMB2 K1.3 · Abteilungskontakt INA (Wiedervorstellung) [partOf K1 · neuer Encounter]
+    rnote over NIS $FHIR : serviceProvider → Organization INA (dept)
+    P -> NIS : Rückkehr in die INA (mit Papierbefund)
+    activate NIS
+    rnote right of NIS $LOC : location → Standort INA\n(Behandlungsraum, ro)
+    NIS -> ARZT : Erneute ärztliche Beurteilung
+    activate ARZT
+    ARZT -> KIS : Sichtung bisheriger Ergebnisse
+    ARZT -> LIS : Sichtung Laborwerte
+    ARZT -> RIS : Sichtung radiolog. Befund
+    ARZT -> ARZT : Sichtung MVZ-Papierbefund
+    ARZT -> FDIS : Anforderung Echokardiografie\n+ erneutes EKG
+  end
+
+  group $OFFEN K1.4 · Abteilungskontakt Kardiolog. Funktionsdiagnostik [partOf K1 · Kontaktart ub · optional]
+    rnote over FDIS $FHIR : serviceProvider → Organization Kardiologie (dept)
+    activate FDIS
+    rnote right of FDIS $LOC : location → Standort Funktionsdiagnostik (ro)
+    FDIS -> FDIS : Durchführung & Dokumentation
+    FDIS --> KIS : Ergebnisse übermittelt
+    deactivate FDIS
+  end
+
+  group $AMB2 K1.3 · Abteilungskontakt INA (Fortsetzung, gleicher Encounter)
+    ARZT -> ARZT : Keine lebensbedrohliche Erkrankung,\nUrsache ungeklärt → Empfehlung:\nLangzeit-RR & Langzeit-EKG (ambulant)
+    ARZT -> KIS : Arztbrief erstellen
+    activate KIS
+    rnote right of KIS $FRAGE : Zusammenführung aus mehreren Systemen,\nBefunde teils manuell übernommen /\nals Dokumente ergänzt
+    KIS --> P : Entlassbrief + Empfehlungen
+    deactivate ARZT
+    deactivate NIS
+    KIS -> KIS : Administrative Entlassung & Abrechnung\n(Fallnummer #1)
+    deactivate KIS
+  end
+  rnote over KIS $FHIR : K1 / K1.3 status → finished\nhospitalization.dischargeDisposition
+end
+
+rnote over KIS, ARZT $FRAGE
+  ❓ Rückkehr aus dem MVZ: K1 offen lassen und neuen Abteilungskontakt K1.3
+  anhängen (wie dargestellt) oder neuer Einrichtungskontakt K3 mit
+  derselben Fallnummer #1? Wie lange darf ein ambulanter Einrichtungskontakt
+  „offen“ bleiben, während der Patient woanders ist?
+  ❓ RD-Protokoll: als DocumentReference an K1 hängen?
+  hospitalization.origin → Organization Rettungsdienst?
+end rnote
+
+PVSMVZ -> PVSMVZ : Eigenständige Abrechnung\n(Fallnummer #2, nach Kontaktende)
+
+hnote across $UEB : Übergang: Krankenhaus → Hausarzt (Entlassung, einige Tage später) · ambulant → ambulant
+
+group $AMB K4 · Einrichtungskontakt Hausarztpraxis [AMB · vertragsärztlich · außerhalb ISiK]
+  rnote over PVSHA $FHIR
+    serviceProvider → Organization Hausarztpraxis (BSNR)
+  end rnote
+  P -> PVSHA : Vorstellung beim Hausarzt\n(mitgebrachte / elektron. Befunde)
+  activate PVSHA
+  PVSHA -> PVSHA : Erfassung Versorgungskontakt,\nAuswertung der Befunde
+  PVSHA --> P : Veranlassung weiterer Diagnostik
+  deactivate PVSHA
+end
+
+legend bottom
+  |= Kontakt |= Ebene |= class / Kontaktart |= partOf |= serviceProvider (Organization) |= location (Location) |
+  | K1   | Einrichtung | AMB (Notfall) | – | Krankenhaus (IKNR) | – |
+  | K1.1 | Abteilung   | AMB | K1 | INA (dept) | INA Behandlungsraum |
+  | K1.2 | Abteilung (optional) | AMB / ub | K1 | Radiologie (dept) | Bildgebung (ro) |
+  | K1.3 | Abteilung   | AMB | K1 | INA (dept) | INA Behandlungsraum |
+  | K1.4 | Abteilung (optional) | AMB / ub | K1 | Kardiologie (dept) | Funktionsdiagnostik (ro) |
+  | K2   | Einrichtung | AMB | – | MVZ (BSNR) | Standort MVZ (gleiches Gebäude) |
+  | K2.1 | Abteilung (fraglich) | AMB | K2 | Kardiologische Praxis | – |
+  | K4   | Einrichtung | AMB | – | Hausarztpraxis (BSNR) | – |
+  ----
+  |= Farbe |= Bedeutung |
+  |<$PRAE>  | präklinisch, kein Encounter des Krankenhauses |
+  |<$AMB>   | ambulanter Kontakt (außen Einrichtungs-, innen Abteilungskontakt) |
+  |<$OFFEN> | optionaler Kontakt / Ebene fraglich |
+  |<$FHIR>  | Encounter-Steckbrief (verlinkte Ressourcen) |
+  |<$LOC>   | Location (Encounter.location) |
+  |<$UEB>   | Übergang |
+  |<$FRAGE> | Medienbruch / offene Frage |
+  ----
+  <b>Kein Übergang ambulant ↔ stationär</b>: Die gesamte Journey bleibt ambulant.
+  MVZ und Hausarzt sind eigene Organizations (BSNR) und liegen außerhalb des ISiK-Geltungsbereichs.
+  Das MVZ teilt sich den Standort (Location) mit dem Krankenhaus, ist aber eine andere Organization.
+endlegend
+
+@enduml

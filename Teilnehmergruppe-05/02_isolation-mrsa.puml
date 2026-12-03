@@ -1,0 +1,90 @@
+@startuml 02_isolation-mrsa
+!include _kontakt-stil.iuml
+title Journey 2: Isolation nach Nachweis multiresistenter Keime
+autonumber
+
+actor "Patient" as P
+
+box "Krankenhaus" #F5F5F5
+  participant "Schockraum\n(Notaufnahme)" as SR
+  participant "Intensivstation" as ITS
+  participant "Labor" as LAB
+end box
+
+group $STAT K1 · Einrichtungskontakt Krankenhaus [IMP · Aufnahmeanlass N (Notfall)]
+  rnote over SR $FHIR
+    serviceProvider → Organization Krankenhaus (IKNR)
+    hospitalization.admitSource = N
+  end rnote
+
+  group $OFFEN K1.1 · Abteilungskontakt Notaufnahme / Schockraum [partOf K1 · class offen]
+    rnote over SR $FHIR : serviceProvider → Organization Notaufnahme (dept)
+    P -> SR : Einlieferung nach schwerem Unfall
+    activate SR
+    rnote right of SR $LOC : location → Standort Schockraum (Raum)
+    SR -> SR : Schockraumversorgung
+    SR -> ITS : Verlegung auf Intensivstation
+    deactivate SR
+  end
+
+  hnote across $UEB : Übergang: Notaufnahme → Intensivmedizin · Fachabteilungswechsel → neuer Abteilungskontakt · spätestens hier stationär
+
+  group $STAT2 K1.2 · Abteilungskontakt Intensivmedizin [partOf K1 · Kontaktart intensivstationaer]
+    rnote over ITS $FHIR : serviceProvider → Organization Intensivmedizin (dept)
+    activate ITS
+    rnote right of ITS $LOC
+      location → Station ITS (wa)
+      location → Zimmer 1 (ro)
+      location → Bettenstellplatz 1a (bd)
+    end rnote
+    ITS -> LAB : Probe / Laboranforderung
+    activate LAB
+    rnote right of LAB $INFO : kein Kontakt des Patienten;\nAnforderung / Befund verweisen\nauf Encounter K1.2
+    LAB -> LAB : Analyse
+    LAB --> ITS : Befund: Nachweis\nmultiresistenter Keime
+    deactivate LAB
+
+    hnote across $UEB : Ortswechsel innerhalb K1.2 · kein neuer Kontakt · stationär bleibt stationär
+
+    ITS -> ITS : Isolation des Patienten
+    rnote right of ITS $LOC
+      location Zimmer 1 / Bett 1a → status completed
+      location → Isolationszimmer 5 (ro) · active
+      location → Bettenstellplatz 5a (bd) · active
+    end rnote
+    ITS -> ITS : Weiterbehandlung unter\nIsolationsbedingungen
+    deactivate ITS
+  end
+end
+
+rnote over SR $FRAGE
+  ❓ Schockraum: eigener ambulanter
+  Einrichtungskontakt (AMB, Notfall) vor
+  der stationären Aufnahme oder schon
+  Teil des stationären Kontakts K1?
+end rnote
+rnote over ITS, LAB $FRAGE
+  ❓ Wo steht der Isolationsstatus selbst?
+  Nicht im Encounter: Location (Isolationszimmer),
+  Flag / Condition (MRE-Nachweis) oder beides?
+end rnote
+
+legend bottom
+  |= Kontakt |= Ebene |= class / Kontaktart |= partOf |= serviceProvider (Organization) |= location (Location) |
+  | K1   | Einrichtung | IMP, admitSource N | – | Krankenhaus | – |
+  | K1.1 | Abteilung   | offen (AMB oder IMP) | K1 | Notaufnahme (dept) | Schockraum (ro) |
+  | K1.2 | Abteilung   | IMP / intensivstationaer | K1 | Intensivmedizin (dept) | Station ITS (wa), Zimmer 1 → Isolationszimmer 5 (ro), Bett 1a → 5a (bd) |
+  ----
+  |= Farbe |= Bedeutung |
+  |<$STAT>  | stationärer Kontakt (außen Einrichtungs-, innen Abteilungskontakt) |
+  |<$OFFEN> | Kontaktart offen |
+  |<$FHIR>  | Encounter-Steckbrief (verlinkte Ressourcen) |
+  |<$LOC>   | Location (Encounter.location) |
+  |<$UEB>   | Übergang / Ortswechsel |
+  |<$FRAGE> | offene Frage |
+  ----
+  Übergang in den stationären Bereich spätestens mit der Verlegung auf die Intensivstation.
+  Die Isolation ist ein Ortswechsel (location) und kein neuer Kontakt. Das Labor hat keinen eigenen Kontakt.
+endlegend
+
+@enduml

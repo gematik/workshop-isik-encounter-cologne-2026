@@ -1,0 +1,119 @@
+@startuml 01_krankenhaus-odyssee
+!include _kontakt-stil.iuml
+title Journey 1: Krankenhaus-Odyssee\n(Kind mit Stein in der Nase)
+autonumber
+
+actor "Kind /\nBegleitperson" as P
+
+box "Krankenhaus 1" #F5F5F5
+  participant "Notaufnahme" as KH1
+end box
+box "Krankenhaus 2" #F5F5F5
+  participant "Kindernotaufnahme" as KH2
+end box
+box "Krankenhaus 3" #F5F5F5
+  participant "Kindernotaufnahme" as KH3K
+  participant "Allgemeine\nNotaufnahme" as KH3A
+end box
+
+group $AMB K1 · Einrichtungskontakt Krankenhaus 1 [AMB · Notfall]
+  rnote over KH1 $FHIR
+    serviceProvider → Organization KH 1 (IKNR)
+  end rnote
+  group $AMB2 K1.1 · Abteilungskontakt Notaufnahme [partOf K1]
+    rnote over KH1 $FHIR : serviceProvider → Organization Notaufnahme (dept)
+    P -> KH1 : Vorstellung in der Notaufnahme
+    activate KH1
+    rnote right of KH1 $LOC : location → Standort Notaufnahme KH 1
+    KH1 -> KH1 : Aufnahme & Untersuchung
+    KH1 --> P : Überweisung an Krankenhaus 2\n(Kindernotaufnahme)
+    deactivate KH1
+  end
+  rnote over KH1 $FHIR : hospitalization.destination → Organization KH 2
+end
+
+hnote across $UEB : Übergang: Einrichtungswechsel KH 1 → KH 2 (Überweisung) · ambulant → ambulant
+
+group $AMB K2 · Einrichtungskontakt Krankenhaus 2 [AMB · Notfall]
+  rnote over KH2 $FHIR
+    serviceProvider → Organization KH 2 (IKNR)
+    hospitalization.origin → Organization KH 1
+  end rnote
+  group $AMB2 K2.1 · Abteilungskontakt Kindernotaufnahme [partOf K2]
+    rnote over KH2 $FHIR : serviceProvider → Organization Kindernotaufnahme (dept)
+    P -> KH2 : Vorstellung mit Überweisung
+    activate KH2
+    rnote right of KH2 $LOC : location → Standort Kindernotaufnahme KH 2
+    KH2 -> KH2 : Aufnahme & erneute Untersuchung
+    rnote right of KH2 $INFO : Personalmangel
+    KH2 --> P : Weiterleitung an Krankenhaus 3
+    deactivate KH2
+  end
+  rnote over KH2 $FHIR : hospitalization.destination → Organization KH 3
+end
+
+hnote across $UEB : Übergang: Einrichtungswechsel KH 2 → KH 3 (Weiterleitung) · ambulant → ambulant
+
+group $AMB K3 · Einrichtungskontakt Krankenhaus 3 [AMB · Notfall]
+  rnote over KH3K $FHIR
+    serviceProvider → Organization KH 3 (IKNR)
+    hospitalization.origin → Organization KH 2
+  end rnote
+  group $AMB2 K3.1 · Abteilungskontakt Kindernotaufnahme [partOf K3]
+    rnote over KH3K $FHIR : serviceProvider → Organization Kindernotaufnahme (dept)
+    P -> KH3K : Vorstellung in der Kindernotaufnahme
+    activate KH3K
+    rnote right of KH3K $LOC : location → Standort Kindernotaufnahme KH 3
+    KH3K -> KH3K : Aufnahme & Untersuchung
+    rnote right of KH3K $INFO : Passende Instrumente\nnicht vorhanden
+    KH3K -> KH3A : Hausinterne Weiterleitung
+    deactivate KH3K
+  end
+
+  hnote across $UEB : Übergang innerhalb KH 3: Fachabteilungswechsel → neuer Abteilungskontakt (ISiK-Regel) · K3 läuft weiter
+
+  group $AMB2 K3.2 · Abteilungskontakt Allgemeine Notaufnahme [partOf K3]
+    rnote over KH3A $FHIR : serviceProvider → Organization Allg. Notaufnahme (dept)
+    activate KH3A
+    rnote right of KH3A $LOC : location → Standort Allg. Notaufnahme KH 3
+    KH3A -> KH3A : Behandlung\n(Entfernung des Fremdkörpers)
+    KH3A --> P : Abschluss der Behandlung
+    deactivate KH3A
+  end
+end
+
+rnote over KH3K, KH3A $FRAGE
+  ❓ Sind Kinder- und allg. Notaufnahme verschiedene Fachabteilungen
+  (Organization) → neuer Abteilungskontakt K3.2?
+  Oder dieselbe Organisationseinheit an anderem Standort
+  → nur Ortswechsel (location) innerhalb von K3.1?
+end rnote
+rnote over KH1, KH2 $FRAGE
+  ❓ Wie wird die Kette KH 1 → KH 2 → KH 3 sichtbar?
+  Nur über hospitalization.origin / destination
+  (Organization), da kein Encounter einrichtungsübergreifend
+  verlinkt werden kann.
+end rnote
+
+legend bottom
+  |= Kontakt |= Ebene |= class |= partOf |= serviceProvider (Organization) |= location (Location) |
+  | K1   | Einrichtung | AMB (Notfall) | – | KH 1 | – |
+  | K1.1 | Abteilung   | AMB | K1 | Notaufnahme KH 1 (dept, partOf KH 1) | Notaufnahme KH 1 |
+  | K2   | Einrichtung | AMB (Notfall) | – | KH 2 | – |
+  | K2.1 | Abteilung   | AMB | K2 | Kindernotaufnahme KH 2 | Kindernotaufnahme KH 2 |
+  | K3   | Einrichtung | AMB (Notfall) | – | KH 3 | – |
+  | K3.1 | Abteilung   | AMB | K3 | Kindernotaufnahme KH 3 | Kindernotaufnahme KH 3 |
+  | K3.2 | Abteilung   | AMB | K3 | Allg. Notaufnahme KH 3 | Allg. Notaufnahme KH 3 |
+  ----
+  |= Farbe |= Bedeutung |
+  |<$AMB>   | ambulanter Kontakt (außen Einrichtungs-, innen Abteilungskontakt) |
+  |<$FHIR>  | Encounter-Steckbrief (verlinkte Ressourcen) |
+  |<$LOC>   | Location (Encounter.location) |
+  |<$UEB>   | Übergang |
+  |<$FRAGE> | offene Frage |
+  ----
+  Kein Übergang ambulant ↔ stationär. 3 Einrichtungskontakte, 4 Abteilungskontakte.
+  Annahme: alle Kontakte ambulant. Notfall = class AMB + Kennzeichen im Aufnahmegrund (keine eigene class).
+endlegend
+
+@enduml
