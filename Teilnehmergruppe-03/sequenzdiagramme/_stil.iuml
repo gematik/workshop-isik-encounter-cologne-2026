@@ -1,0 +1,47 @@
+' Gemeinsamer Stil für die Sequenzdiagramme der Teilnehmergruppe 03
+' Lesart:
+'   - Aktivierungsbalken auf einer Lebenslinie = Kontakt (Encounter), der dort läuft
+'   - blau  = Einrichtungskontakt (EK), Lebenslinie "Einrichtung"
+'   - grün  = Abteilungskontakt (AK), Lebenslinie der Fachabteilung
+'   - orange = Versorgungsstellenkontakt (VK) bzw. Kandidat dafür
+'   - gelbe Notizen = offene Fragen
+'   - graue Notizen = Annahmen, die nicht im Fallbeispiel stehen
+
+skinparam backgroundColor white
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 12
+skinparam shadowing false
+skinparam sequenceMessageAlign left
+skinparam responseMessageBelowArrow true
+skinparam maxMessageSize 220
+skinparam sequence {
+  ParticipantBackgroundColor #F4F6F7
+  ParticipantBorderColor #566573
+  ActorBackgroundColor #F4F6F7
+  ActorBorderColor #566573
+  LifeLineBorderColor #ABB2B9
+  BoxBorderColor #ABB2B9
+  GroupBorderColor #ABB2B9
+}
+skinparam legend {
+  BackgroundColor white
+  BorderColor #ABB2B9
+}
+skinparam note {
+  BorderColor #ABB2B9
+}
+
+!$EK = "#AED6F1"
+!$AK = "#ABEBC6"
+!$VK = "#F5CBA7"
+!$FRAGE = "#FCF3CF"
+!$ANNAHME = "#E5E8E8"
+
+legend top right
+  |= Farbe |= Bedeutung |
+  |<#AED6F1> <U+2003><U+2003><U+2003> | Einrichtungskontakt (EK) |
+  |<#ABEBC6> <U+2003><U+2003><U+2003> | Abteilungskontakt (AK) |
+  |<#F5CBA7> <U+2003><U+2003><U+2003> | Versorgungsstellenkontakt (VK) |
+  |<#FCF3CF> <U+2003><U+2003><U+2003> | offene Frage |
+  |<#E5E8E8> <U+2003><U+2003><U+2003> | Annahme (nicht im Fallbeispiel) |
+endlegend

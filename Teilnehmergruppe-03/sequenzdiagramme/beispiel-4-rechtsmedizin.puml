@@ -1,0 +1,48 @@
+@startuml beispiel-4-rechtsmedizin
+!include _stil.iuml
+title Beispiel 4: Polizeiliche Zuführung in die Rechtsmedizin
+
+actor "Mann\n(verhaltensauffällig)" as P
+participant "Polizei" as POL
+box "Krankenhaus / Universitätsklinikum" #FBFCFC
+  participant "Einrichtung" as KH
+  participant "Rechtsmedizin" as RM
+  participant "Labor\n(Toxikologie)" as LAB
+end box
+
+POL -> RM : Zuführung des Mannes\n(Auftrag: Substanz- und Drogentest)
+activate KH $EK
+note right of KH $FRAGE
+  EK-1?
+  class = AMB?
+  Ist das überhaupt ein
+  Versorgungskontakt?
+end note
+activate RM $AK
+note right of RM : AK-1 (Rechtsmedizin)\npartOf EK-1
+
+RM -> P : Blutentnahme
+RM -> LAB : Probe
+note over RM, LAB $FRAGE
+  **Frage:** Wer ist Auftraggeber (Polizei/Staatsanwaltschaft)
+  und wie wird das ohne Krankenversicherung abgebildet
+  (Account/Coverage, Encounter.serviceType)?
+  Bekommt der Mann eine Patient-Ressource
+  (ggf. mit unbekannter Identität)?
+end note
+
+RM -> P : Entlassung
+deactivate RM
+deactivate KH
+LAB -> POL : Ergebnis (Gutachten)
+note right of LAB $ANNAHME
+  Annahme: Ergebnis geht an
+  den Auftraggeber
+  (nicht im Fallbeispiel)
+end note
+note over KH, RM $FRAGE
+  **Frage:** Gehört dieser Kontakt in ISiK-Abfragen
+  "Kontakte eines Patienten" (Sichtbarkeit,
+  Zweckbindung) – oder ist er bewusst auszuschließen?
+end note
+@enduml

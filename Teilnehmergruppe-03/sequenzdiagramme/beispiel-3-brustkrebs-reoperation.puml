@@ -1,0 +1,69 @@
+@startuml beispiel-3-brustkrebs-reoperation
+!include _stil.iuml
+title Beispiel 3: Elektive Brustkrebs-OP mit präoperativer Diagnostik und Reoperation
+
+actor "Patientin" as P
+box "Krankenhaus" #FBFCFC
+  participant "Einrichtung" as KH
+  participant "Gynäkologie /\nSenologie" as GYN
+  participant "Anästhesie" as AN
+  participant "Interventionelle\nRadiologie" as IR
+  participant "OP" as OP
+  participant "Pathologie" as PAT
+end box
+
+== Geplante Aufnahme ==
+P -> GYN : elektive Aufnahme zur Tumorentfernung
+activate KH $EK
+note right of KH : EK-1\nclass = IMP
+activate GYN $AK
+note right of GYN : AK-1 (Gynäkologie)\npartOf EK-1
+
+== Präoperative Schritte ==
+GYN -> AN : Anästhesieaufklärung
+activate AN $VK
+note right of AN : VK? (Anästhesie)\npartOf AK-1?
+AN -> GYN : zurück
+deactivate AN
+GYN -> IR : Radionuklidmarkierung des Tumors
+activate IR $VK
+note right of IR : VK? (Interv. Radiologie)\npartOf AK-1?
+IR -> GYN : zurück
+deactivate IR
+note over AN, IR $FRAGE
+  **Frage:** Sind Leistungen anderer Fachabteilungen
+  ohne Verlegung eigene Kontakte (VK/AK) oder nur
+  Procedures/ServiceRequests am AK-1?
+  Ändert sich das, wenn die Aufklärung vorstationär
+  in der Prämedikationsambulanz stattfindet?
+end note
+
+== Operation ==
+GYN -> OP : Operation
+activate OP $VK
+note right of OP : VK? (OP-Saal)\noder nur Encounter.location
+OP -> PAT : Präparat
+OP -> GYN : zurück
+deactivate OP
+PAT -> GYN : Befund: Tumor nicht vollständig entfernt (R1)
+
+== Reoperation ==
+GYN -> GYN : Reoperation geplant
+GYN -> OP : Reoperation
+activate OP $VK
+OP -> GYN : zurück
+deactivate OP
+note over GYN $FRAGE
+  **Frage:** Reoperation im selben
+  EK/AK – oder Anlass für einen
+  neuen Kontakt? Hier: selber AK-1.
+end note
+
+GYN -> P : Entlassung
+note right of P $ANNAHME
+  Annahme: Entlassung
+  (nicht im Fallbeispiel)
+end note
+deactivate GYN
+deactivate KH
+@enduml

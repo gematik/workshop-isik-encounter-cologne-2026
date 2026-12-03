@@ -1,0 +1,76 @@
+@startuml beispiel-2-verbringung
+!include _stil.iuml
+title Beispiel 2: Verbringung zur nächtlichen CT-Diagnostik in ein anderes Krankenhaus
+
+actor "Patient" as P
+box "Krankenhaus A" #FBFCFC
+  participant "Einrichtung A" as KHA
+  participant "Nephrologie\n(Station)" as NEP
+  participant "CT\n(nachts nicht besetzt)" as CTA
+end box
+participant "Transport" as T
+box "Krankenhaus B" #FBFCFC
+  participant "Einrichtung B" as KHB
+  participant "Radiologie / CT" as CTB
+end box
+
+== Elektive Aufnahme ==
+P -> NEP : elektive Aufnahme (Nierenprobleme)
+activate KHA $EK
+note right of KHA : EK-1\nclass = IMP
+activate NEP $AK
+note right of NEP : AK-1 (Nephrologie)\npartOf EK-1\nlocation = Bett X (active)
+
+== Nachts: Sturz ==
+NEP -> NEP : Sturz (Medikationsnebenwirkung)\nV. a. Hirnblutung
+NEP ->x CTA : CT nachts nicht besetzt
+
+== Verbringung ==
+NEP -> T : Verbringung nach KH B
+T -> CTB : Patient
+note over NEP
+  Bett wird freigehalten,
+  Patient im KIS "temporär abwesend"
+  location.status = reserved?
+end note
+note over KHA, NEP $FRAGE
+  **Frage:** Bleiben EK-1 und AK-1 in-progress?
+  Wird die Abwesenheit über Encounter.location
+  (status/period) oder über einen eigenen
+  Encounter/ein Teil-Encounter abgebildet?
+end note
+
+activate KHB $EK
+note right of KHB $FRAGE
+  EK-B?
+  "wird aufgenommen" –
+  eigener Fall in KH B oder
+  nur Leistungserbringung im
+  Auftrag von KH A?
+end note
+activate CTB $VK
+note right of CTB : Kontakt CT\n(ohne Bett)
+CTB -> CTB : CT Schädel
+CTB -> CTB : Befund
+deactivate CTB
+deactivate KHB
+note over KHB, CTB $FRAGE
+  **Abrechnungssonderfall:** Verbringungsleistung
+  wird von KH A abgerechnet. Braucht KH B
+  dennoch einen eigenen EK (z. B. für ISiK-Abfragen
+  "aktuelle Kontakte"), und wie ist der mit EK-1
+  verknüpft (Identifier/Vorgangsnummer)?
+end note
+
+CTB -> T : nach abgeschlossener Untersuchung
+T -> NEP : Rückverbringung
+note right of T $ANNAHME
+  Annahme: Rückverbringung
+  nach KH A (Fallbeispiel
+  bricht hier ab)
+end note
+note over NEP : location.status = active
+NEP -> NEP : weitere Behandlung
+deactivate NEP
+deactivate KHA
+@enduml

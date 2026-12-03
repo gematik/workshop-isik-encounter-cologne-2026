@@ -1,0 +1,104 @@
+@startuml beispiel-1-atemprobleme
+!include _stil.iuml
+title Beispiel 1: Atemprobleme – TB-Verdacht, Isolation, Pneumonie, Herzinsuffizienz
+
+actor "Patientin" as P
+actor "Ehemann" as M
+participant "Hausarzt" as HA
+box "Krankenhaus" #FBFCFC
+  participant "Einrichtung" as KH
+  participant "Radiologische\nAmbulanz" as RAD
+  participant "Zentrale\nAufnahme" as ZA
+  participant "Isolierstation" as ISO
+  participant "Innere\nNormalstation" as INN
+  participant "Kardiologie" as KAR
+end box
+participant "niedergel.\nKardiologe" as NK
+
+== Ambulante Abklärung ==
+P -> HA : Atemprobleme
+HA -> P : Überweisung zur radiologischen Abklärung
+P -> RAD : zeitnaher Termin
+activate KH $EK
+note right of KH : EK-1\nclass = AMB
+activate RAD $AK
+note right of RAD : AK-1 (Radiologie)\nclass = AMB, partOf EK-1
+RAD -> RAD : Röntgen Thorax
+RAD -> P : nach Hause entlassen
+deactivate RAD
+deactivate KH
+
+note over P, RAD $FRAGE
+  **Frage:** Wird der telefonische Rückruf als eigener
+  Kontakt dokumentiert (class = VR / Telefon) oder
+  gehört er noch zu EK-1?
+end note
+RAD -> P : Anruf: Befund auffällig,\nsie und Ehemann sollen sofort kommen
+RAD -> M : (über Patientin) dringende Aufnahme
+
+== Stationäre Aufnahme unter Umgehung der zentralen Aufnahme ==
+P -> ISO : direkte Aufnahme (Verdacht auf Tuberkulose)
+M -> ISO : direkte Aufnahme (Verdacht auf Tuberkulose)
+note over ZA $FRAGE
+  **umgangen.**
+  Wer legt EK und AK an,
+  wenn die Aufnahme direkt
+  auf Station erfolgt?
+end note
+activate KH $EK
+note right of KH : EK-2 (Patientin)\nclass = IMP
+activate ISO $AK
+note right of ISO
+  AK-2 (Patientin), partOf EK-2
+  AK-3 (Ehemann), partOf EK-3
+  (EK-3 = eigener EK des Ehemanns)
+end note
+note over KH, RAD $FRAGE
+  **Frage:** Bezug zu EK-1? Ist die
+  ambulante Radiologie vorstationär
+  (§ 115a SGB V) und damit Teil des Falls?
+end note
+note over ISO $FRAGE
+  **Frage:** Isolierstation eigene
+  Abteilung oder nur Station/Location
+  einer Fachabteilung?
+end note
+
+ISO -> ISO : Abklärung TB – Verdacht nicht bestätigt
+ISO -> M : Entlassung
+note right of ISO : AK-3 und EK-3 (Ehemann)\nbeendet
+
+== Verlegung Innere ==
+ISO -> INN : Verlegung
+deactivate ISO
+activate INN $AK
+note right of INN : AK-4, partOf EK-2
+INN -> INN : Diagnose: Pneumonie unklarer Ursache\nBreitbandantibiose
+note over INN $FRAGE
+  **Frage:** Verdachtsdiagnose TB
+  am EK-2: bleibt sie stehen
+  (verification = refuted)?
+end note
+
+... eine Woche ...
+
+INN -> INN : Diagnose: Herzinsuffizienz\n(wahrscheinlich ursächlich für die Pneumonie)
+INN -> KAR : Verlegung
+deactivate INN
+activate KAR $AK
+note right of KAR : AK-5, partOf EK-2
+KAR -> KAR : angemessene Therapie
+
+... eine Woche ...
+
+KAR -> KAR : Abschlussuntersuchung
+note over KAR $FRAGE
+  **Frage:** Welche Hauptdiagnose
+  trägt EK-2 (Encounter.diagnosis.use),
+  welche die einzelnen AK?
+end note
+KAR -> P : Entlassung
+deactivate KAR
+deactivate KH
+KAR -> NK : Überweisung zur Weiterbehandlung
+@enduml
