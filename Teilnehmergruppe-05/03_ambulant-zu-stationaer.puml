@@ -12,10 +12,16 @@ box "Krankenhaus" #F5F5F5
   participant "Intensivstation" as ITS
 end box
 
-group $AMB K1 · Einrichtungskontakt Krankenhaus [ambulant · Notfall]
-  group $AMB2 K1.1 · Abteilungskontakt Notaufnahme
+group $AMB K1 · Einrichtungskontakt Krankenhaus [AMB · Notfall]
+  rnote over NA $FHIR
+    serviceProvider → Organization Krankenhaus (IKNR)
+  end rnote
+
+  group $AMB2 K1.1 · Abteilungskontakt Notaufnahme [partOf K1]
+    rnote over NA $FHIR : serviceProvider → Organization Notaufnahme (dept)
     P -> NA : Vorstellung nach Autounfall\n(leichte Nackenschmerzen)
     activate NA
+    rnote right of NA $LOC : location → Standort Notaufnahme
     NA -> NA : Ambulante Aufnahme
     rnote right of NA $INFO : wach, orientiert,\nneurologisch unauffällig
     NA -> UC : Arztkontakt
@@ -26,19 +32,17 @@ group $AMB K1 · Einrichtungskontakt Krankenhaus [ambulant · Notfall]
     deactivate UC
   end
 
-  hnote across $UEB : Übergang: Notaufnahme → Radiologie (Überweisung) · ambulant bleibt ambulant
-
-  group $AMB2 K1.2 · Abteilungs-/Versorgungsstellenkontakt Radiologie (Röntgen)
+  group $OFFEN K1.2 · Abteilungskontakt Radiologie (Röntgen) [partOf K1 · Kontaktart ub · optional]
+    rnote over RAD $FHIR : serviceProvider → Organization Radiologie (dept)
     activate RAD
+    rnote right of RAD $LOC : location → Standort Röntgen (ro)
     RAD -> RAD : Röntgen Halswirbelsäule
     RAD --> UC : Befund: kein Bruch
     RAD -> NA : Rückkehr in die Notaufnahme
     deactivate RAD
   end
 
-  hnote across $UEB : Übergang: Radiologie → Notaufnahme · ambulant bleibt ambulant
-
-  group $AMB2 K1.3 · Abteilungskontakt Notaufnahme (Fortsetzung)
+  group $AMB2 K1.1 · Abteilungskontakt Notaufnahme (Fortsetzung, gleicher Encounter)
     activate NA
     NA -> NA : Wartezeit
     rnote right of NA $INFO : Patient wird zunehmend\nschläfrig, reagiert verlangsamt
@@ -46,40 +50,67 @@ group $AMB K1 · Einrichtungskontakt Krankenhaus [ambulant · Notfall]
     deactivate NA
     activate UC
     UC -> RAD : Notfall-CT Kopf
-    group $AMB2 K1.3.1 · Versorgungsstellenkontakt Radiologie (CT)
-      activate RAD
-      RAD --> UC : Befund: intrakranielle Blutung\n(Subduralhämatom)
-      deactivate RAD
-    end
-    UC -> ITS : Verlegung zur Überwachung
     deactivate UC
   end
+
+  group $OFFEN K1.3 · Abteilungskontakt Radiologie (CT) [partOf K1 · Kontaktart ub · optional]
+    activate RAD
+    rnote right of RAD $LOC : location → Standort CT (ro)
+    RAD --> UC : Befund: intrakranielle Blutung\n(Subduralhämatom)
+    deactivate RAD
+  end
+  activate UC
+  UC -> ITS : Verlegung zur Überwachung
+  deactivate UC
+  rnote over NA $FHIR : K1 / K1.1 status → finished
 end
 
-hnote across $UEB : <b>Übergang ambulant → stationär</b> · mit Verlegung auf die Intensivstation · ambulanter Notfallkontakt endet
+hnote across $UEB : <b>Übergang ambulant → stationär</b> · neuer Einrichtungskontakt (IMP) · ambulanter Notfallkontakt endet
 
-group $STAT K2 · Einrichtungskontakt Krankenhaus [stationär]
-  group $STAT2 K2.1 · Abteilungskontakt Intensivstation
+group $STAT K2 · Einrichtungskontakt Krankenhaus [IMP · Aufnahmeanlass N (Notfall)]
+  rnote over ITS $FHIR
+    serviceProvider → Organization Krankenhaus (IKNR)
+    hospitalization.admitSource = N
+  end rnote
+  group $STAT2 K2.1 · Abteilungskontakt Intensivmedizin [partOf K2 · Kontaktart intensivstationaer]
+    rnote over ITS $FHIR : serviceProvider → Organization Intensivmedizin (dept)
     activate ITS
+    rnote right of ITS $LOC
+      location → Station ITS (wa)
+      location → Zimmer (ro) / Bettenstellplatz (bd)
+    end rnote
     ITS -> ITS : Intensivmedizinische Überwachung
     deactivate ITS
   end
 end
 
 rnote over NA, UC $FRAGE
-  ❓ K1.3: neuer Abteilungskontakt oder Fortsetzung von K1.1?
-  ❓ K2: neuer Einrichtungskontakt / Fall oder Umwandlung von K1?
+  ❓ Radiologie: eigener Abteilungskontakt (Kontaktart ub,
+  Organization Radiologie) oder nur Ortswechsel (location)
+  innerhalb von K1.1? Für ambulante Patienten ist ub nicht geregelt.
+  ❓ Übergang ambulant → stationär: neuer Encounter K2 (wie dargestellt)
+  oder class-Wechsel AMB → IMP am bestehenden K1?
 end rnote
 
 legend bottom
-  |= Farbe |= Bedeutung |
-  |<$AMB>      | ambulanter Kontakt (außen: Einrichtung, innen: Abteilung / Versorgungsstelle) |
-  |<$STAT>     | stationärer Kontakt |
-  |<$UEB>      | Übergang (Abteilungs-/Versorgungsstellenwechsel, ambulant ↔ stationär) |
-  |<$FRAGE>    | offene Frage |
+  |= Kontakt |= Ebene |= class / Kontaktart |= partOf |= serviceProvider (Organization) |= location (Location) |
+  | K1   | Einrichtung | AMB (Notfall) | – | Krankenhaus | – |
+  | K1.1 | Abteilung   | AMB | K1 | Notaufnahme (dept) | Notaufnahme |
+  | K1.2 | Abteilung (optional) | AMB / ub | K1 | Radiologie (dept) | Röntgen (ro) |
+  | K1.3 | Abteilung (optional) | AMB / ub | K1 | Radiologie (dept) | CT (ro) |
+  | K2   | Einrichtung | IMP, admitSource N | – | Krankenhaus | – |
+  | K2.1 | Abteilung   | IMP / intensivstationaer | K2 | Intensivmedizin (dept) | Station ITS (wa), Zimmer (ro), Bett (bd) |
   ----
-  Ein Übergang ambulant → stationär (Verlegung auf die Intensivstation).
-  Keine eigene stationäre Aufnahme in der Notaufnahme dargestellt.
+  |= Farbe |= Bedeutung |
+  |<$AMB>   | ambulanter Kontakt (außen Einrichtungs-, innen Abteilungskontakt) |
+  |<$STAT>  | stationärer Kontakt |
+  |<$OFFEN> | optionaler Kontakt / Modellierung offen |
+  |<$FHIR>  | Encounter-Steckbrief (verlinkte Ressourcen) |
+  |<$LOC>   | Location (Encounter.location) |
+  |<$UEB>   | Übergang |
+  |<$FRAGE> | offene Frage |
+  ----
+  Ein Übergang ambulant → stationär (Verlegung auf die Intensivstation). Keine eigene stationäre Aufnahme in der Notaufnahme dargestellt.
 endlegend
 
 @enduml
