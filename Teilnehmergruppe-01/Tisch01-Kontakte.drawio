@@ -1,0 +1,766 @@
+<mxfile host="app.diagrams.net" pages="6">
+  <diagram name="Szenario 1 – Augenverletzung" id="tisch01-s1">
+    <mxGraphModel dx="3155" dy="1442" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2540" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="Tisch 01 · Szenario 1: Augenverletzung über die Notaufnahme" vertex="1">
+          <mxGeometry height="40" width="2480" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_rd" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Rettungsdienst" vertex="1">
+          <mxGeometry height="170" width="2480" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_start" parent="s1_rd" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#82b366;" value="Augen-&lt;br&gt;verletzung" vertex="1">
+          <mxGeometry height="44" width="44" x="113" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_rd1" parent="s1_rd" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Transport in die geeignete Klinik&lt;br&gt;&lt;i&gt;(Zielklinik bekannt)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="240" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_na" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Notaufnahme" vertex="1">
+          <mxGeometry height="170" width="2480" x="20" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_na1" parent="s1_na" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Aufnahme&lt;br&gt;Notaufnahme" vertex="1">
+          <mxGeometry height="64" width="130" x="410" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_na2" parent="s1_na" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Klärung Abrechnungsstruktur&lt;br&gt;&lt;i&gt;(Unfall / BG oder nicht)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="580" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_na3" parent="s1_na" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Weiterleitung an Fachabteilung" vertex="1">
+          <mxGeometry height="64" width="130" x="750" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Augenklinik" vertex="1">
+          <mxGeometry height="170" width="2480" x="20" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak1" parent="s1_ak" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Anamnese &amp;amp; Erstuntersuchung durch Facharzt" vertex="1">
+          <mxGeometry height="64" width="130" x="920" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak2" parent="s1_ak" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Messung von Parametern&lt;br&gt;&lt;i&gt;(Analysegeräte)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="1090" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak3" parent="s1_ak" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Stationäre Aufnahme,&lt;br&gt;Bezug des Zimmers" vertex="1">
+          <mxGeometry height="64" width="130" x="1260" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_dec" parent="s1_ak" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Röntgen-&lt;br&gt;befund?" vertex="1">
+          <mxGeometry height="76" width="100" x="1615" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak4" parent="s1_ak" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Medikamentenplan erstellen" vertex="1">
+          <mxGeometry height="64" width="130" x="1770" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak5" parent="s1_ak" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Entlassung&lt;br&gt;&lt;i&gt;(nach 2 Tagen)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="1940" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_rad" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Radiologie" vertex="1">
+          <mxGeometry height="170" width="2480" x="20" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_rad1" parent="s1_rad" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Röntgen Kopf&lt;br&gt;&lt;i&gt;(wegen Tiefe der Verletzung)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="1430" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_open" parent="s1_rad" style="shape=note;whiteSpace=wrap;html=1;size=12;fillColor=#f5f5f5;strokeColor=#999999;fontColor=#666666;fontStyle=2;" value="im Szenario nicht beschrieben" vertex="1">
+          <mxGeometry height="64" width="130" x="1680" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_amb" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Augenklinik&lt;br&gt;Sprechstunde" vertex="1">
+          <mxGeometry height="170" width="2480" x="20" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_amb1" parent="s1_amb" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Nachkontrolle in der Sprechstunde" vertex="1">
+          <mxGeometry height="64" width="130" x="2110" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_end" parent="s1_amb" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=3;" value="Ende" vertex="1">
+          <mxGeometry height="44" width="44" x="2323" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ph1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=none;fontStyle=1;" value="Präklinisch" vertex="1">
+          <mxGeometry height="32" width="330" x="75" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ph2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;fontStyle=1;" value="ambulant (Notaufnahme / Fachabteilung)" vertex="1">
+          <mxGeometry height="32" width="670" x="415" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ph3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=none;fontStyle=1;" value="stationär" vertex="1">
+          <mxGeometry height="32" width="1010" x="1095" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ph4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;fontStyle=1;" value="ambulant (Nachkontrolle)" vertex="1">
+          <mxGeometry height="32" width="330" x="2115" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_start_s1_rd1" edge="1" parent="1" source="s1_start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_rd1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_rd1_s1_na1" edge="1" parent="1" source="s1_rd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_na1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_na1_s1_na2" edge="1" parent="1" source="s1_na1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_na2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_na2_s1_na3" edge="1" parent="1" source="s1_na2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_na3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_na3_s1_ak1" edge="1" parent="1" source="s1_na3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_ak1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_ak1_s1_ak2" edge="1" parent="1" source="s1_ak1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_ak2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_ak2_s1_ak3" edge="1" parent="1" source="s1_ak2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_ak3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_ak3_s1_rad1" edge="1" parent="1" source="s1_ak3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_rad1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_rad1_s1_dec" edge="1" parent="1" source="s1_rad1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_dec" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_dec_s1_ak4" edge="1" parent="1" source="s1_dec" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_ak4" value="unauffällig">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_dec_s1_open" edge="1" parent="1" source="s1_dec" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;" target="s1_open" value="auffällig">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_ak4_s1_ak5" edge="1" parent="1" source="s1_ak4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_ak5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_ak5_s1_amb1" edge="1" parent="1" source="s1_ak5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;" target="s1_amb1" value="nach 1 Woche">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_amb1_s1_end" edge="1" parent="1" source="s1_amb1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Szenario 2 – Glaukom" id="tisch01-s2">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="2880" pageHeight="490" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="Tisch 01 · Szenario 2: Glaukom – lebenslange ambulante Behandlung" vertex="1">
+          <mxGeometry height="40" width="2820" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_nie" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Niedergelassener&lt;br&gt;Augenarzt" vertex="1">
+          <mxGeometry height="170" width="2820" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_start" parent="s2_nie" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#82b366;" value="Patient beim Augenarzt" vertex="1">
+          <mxGeometry height="44" width="44" x="113" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_n1" parent="s2_nie" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Diagnose Glaukom" vertex="1">
+          <mxGeometry height="64" width="130" x="240" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_n2" parent="s2_nie" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Überweisung zur tiefergehenden Diagnostik" vertex="1">
+          <mxGeometry height="64" width="130" x="410" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_kl" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Augenklinik&lt;br&gt;(ambulant)" vertex="1">
+          <mxGeometry height="170" width="2820" x="20" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t2b" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Messung zur Verlaufs-&lt;br&gt;überwachung" vertex="1">
+          <mxGeometry height="64" width="130" x="1440" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_k1" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Ambulante Aufnahme" vertex="1">
+          <mxGeometry height="64" width="130" x="410" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_k2" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Erstuntersuchung" vertex="1">
+          <mxGeometry height="64" width="130" x="580" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_k3" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Festlegung Behandlung&lt;br&gt;&lt;i&gt;(6-Wochen-Takt, lebenslang)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="750" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_g1" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#6c8ebf;arcSize=6;verticalAlign=top;align=left;spacingLeft=8;fontStyle=1;fontColor=#6c8ebf;" value="Termin 1" vertex="1">
+          <mxGeometry height="142" width="500" x="905" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t1c" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Erfolg bewerten,&lt;br&gt;Takt ggf. anpassen" vertex="1">
+          <mxGeometry height="64" width="130" x="1260" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_g2" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#6c8ebf;arcSize=6;verticalAlign=top;align=left;spacingLeft=8;fontStyle=1;fontColor=#6c8ebf;" value="Termin 2" vertex="1">
+          <mxGeometry height="142" width="500" x="1415" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t2c" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Erfolg bewerten,&lt;br&gt;Takt ggf. anpassen" vertex="1">
+          <mxGeometry height="64" width="130" x="1770" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_dots" parent="s2_kl" style="shape=note;whiteSpace=wrap;html=1;size=12;fillColor=#f5f5f5;strokeColor=#999999;fontColor=#666666;fontStyle=2;" value="…" vertex="1">
+          <mxGeometry height="64" width="130" x="1940" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_g3" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#6c8ebf;arcSize=6;verticalAlign=top;align=left;spacingLeft=8;fontStyle=1;fontColor=#6c8ebf;" value="Termin n" vertex="1">
+          <mxGeometry height="142" width="500" x="2095" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="y_hCBFvJ5fq6KqTDfqpK-5" edge="1" parent="s2_kl" source="s2_t3a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s2_t3c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t3a" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Behandlung&lt;br&gt;&lt;i&gt;(Spritze oder Laser)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="2285" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="y_hCBFvJ5fq6KqTDfqpK-4" edge="1" parent="s2_kl" source="s2_t3b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s2_t3a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t3b" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Messung zur Verlaufs-&lt;br&gt;überwachung" vertex="1">
+          <mxGeometry height="64" width="130" x="2120" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t3c" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Erfolg bewerten,&lt;br&gt;Takt ggf. anpassen" vertex="1">
+          <mxGeometry height="64" width="130" x="2450" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_end" parent="s2_kl" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=3;" value="lebenslang fortgesetzt" vertex="1">
+          <mxGeometry height="44" width="44" x="2663" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t1a" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Behandlung&lt;br&gt;&lt;i&gt;(Spritze oder Laser)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="1100" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_t1b_s2_t1c" edge="1" parent="s2_kl" source="s2_t1a" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_t1c" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_t1c_s2_t2a" edge="1" parent="s2_kl" source="s2_t1c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="s2_t2b" value="+ 6 Wochen&lt;br&gt;&lt;i&gt;(bzw. angepasster Takt)&lt;/i&gt;">
+          <mxGeometry relative="1" y="-105" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_t2a" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Behandlung&lt;br&gt;&lt;i&gt;(Spritze oder Laser)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="1605" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="y_hCBFvJ5fq6KqTDfqpK-3" edge="1" parent="s2_kl" source="s2_t2b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_t2a" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="85" as="sourcePoint" />
+            <mxPoint x="1770" y="85" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_s2_t2b_s2_t2c" edge="1" parent="s2_kl" source="s2_t2a" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_t2c" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_dots_s2_t3a" edge="1" parent="s2_kl" source="s2_dots" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="s2_t3b" value="+ 6 Wochen&lt;br&gt;&lt;i&gt;(bzw. angepasster Takt)&lt;/i&gt;">
+          <mxGeometry relative="1" y="-105" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_s2_start_s2_n1" edge="1" parent="1" source="s2_start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_n1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_n1_s2_n2" edge="1" parent="1" source="s2_n1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_n2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_n2_s2_k1" edge="1" parent="1" source="s2_n2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_k1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_k1_s2_k2" edge="1" parent="1" source="s2_k1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_k2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_k2_s2_k3" edge="1" parent="1" source="s2_k2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_k3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_k3_s2_t1a" edge="1" parent="1" source="s2_t1b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_t1a" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_t2c_s2_dots" edge="1" parent="1" source="s2_t2c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;" target="s2_dots" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_t3c_s2_end" edge="1" parent="1" source="s2_t3c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;" target="s2_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_hCBFvJ5fq6KqTDfqpK-1" edge="1" parent="1" source="s2_k3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_t1b" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="365" as="sourcePoint" />
+            <mxPoint x="1130" y="365" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_t1b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Messung zur Verlaufs-&lt;br&gt;überwachung" vertex="1">
+          <mxGeometry height="64" width="130" x="960" y="333" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Szenario 3 – Geplante OP" id="tisch01-s3">
+    <mxGraphModel dx="1052" dy="481" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1180" pageHeight="490" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="Tisch 01 · Szenario 3: Geplante Operation mit Zimmerwechsel" vertex="1">
+          <mxGeometry height="40" width="1120" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_st" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Chirurgie&lt;br&gt;Station A" vertex="1">
+          <mxGeometry height="170" width="1120" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_start" parent="s3_st" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#82b366;" value="Patientin kommt zur geplanten OP" vertex="1">
+          <mxGeometry height="44" width="44" x="113" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_s1" parent="s3_st" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Aufnahme Station A,&lt;br&gt;Zimmer 4&lt;br&gt;&lt;i&gt;(FA Chirurgie)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="240" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_s2" parent="s3_st" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Rückkehr auf Station A,&lt;br&gt;Umzug in Zimmer 6" vertex="1">
+          <mxGeometry height="64" width="130" x="580" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_s3" parent="s3_st" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Entlassung&lt;br&gt;&lt;i&gt;(nach 3 Tagen)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="750" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_end" parent="s3_st" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=3;" value="Ende" vertex="1">
+          <mxGeometry height="44" width="44" x="963" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_op" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="OP" vertex="1">
+          <mxGeometry height="170" width="1120" x="20" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_o1" parent="s3_op" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Operation" vertex="1">
+          <mxGeometry height="64" width="130" x="410" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_start_s3_s1" edge="1" parent="1" source="s3_start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s3_s1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_s1_s3_o1" edge="1" parent="1" source="s3_s1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s3_o1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_o1_s3_s2" edge="1" parent="1" source="s3_o1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s3_s2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_s2_s3_s3" edge="1" parent="1" source="s3_s2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s3_s3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_s3_s3_end" edge="1" parent="1" source="s3_s3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s3_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Szenario 1 – Augenverletzung (Kontakte)" id="Fw1Buo9TvvbiffEJrzgG">
+    <mxGraphModel dx="1032" dy="472" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2540" pageHeight="1180" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="Tisch 01 · Szenario 1: Augenverletzung über die Notaufnahme – Kontaktebenen &amp; Kontaktarten" vertex="1">
+          <mxGeometry height="40" width="2480" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_rd" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Rettungsdienst" vertex="1">
+          <mxGeometry height="170" width="2480" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_start" parent="s1_rd" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#82b366;" value="Augen-&lt;br&gt;verletzung" vertex="1">
+          <mxGeometry height="44" width="44" x="113" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_rd1" parent="s1_rd" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Transport in die geeignete Klinik&lt;br&gt;&lt;i&gt;(Zielklinik bekannt)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="240" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_na" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Notaufnahme" vertex="1">
+          <mxGeometry height="170" width="2480" x="20" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_na1" parent="s1_na" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Aufnahme&lt;br&gt;Notaufnahme" vertex="1">
+          <mxGeometry height="64" width="130" x="410" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_na2" parent="s1_na" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Klärung Abrechnungsstruktur&lt;br&gt;&lt;i&gt;(Unfall / BG oder nicht)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="580" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_na3" parent="s1_na" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Weiterleitung an Fachabteilung" vertex="1">
+          <mxGeometry height="64" width="130" x="750" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Augenklinik" vertex="1">
+          <mxGeometry height="170" width="2480" x="20" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak1" parent="s1_ak" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Anamnese &amp;amp; Erstuntersuchung durch Facharzt" vertex="1">
+          <mxGeometry height="64" width="130" x="920" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak2" parent="s1_ak" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Messung von Parametern&lt;br&gt;&lt;i&gt;(Analysegeräte)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="1090" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak3" parent="s1_ak" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Stationäre Aufnahme,&lt;br&gt;Bezug des Zimmers" vertex="1">
+          <mxGeometry height="64" width="130" x="1260" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_dec" parent="s1_ak" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Röntgen-&lt;br&gt;befund?" vertex="1">
+          <mxGeometry height="76" width="100" x="1615" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak4" parent="s1_ak" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Medikamentenplan erstellen" vertex="1">
+          <mxGeometry height="64" width="130" x="1770" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ak5" parent="s1_ak" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Entlassung&lt;br&gt;&lt;i&gt;(nach 2 Tagen)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="1940" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_rad" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Radiologie" vertex="1">
+          <mxGeometry height="170" width="2480" x="20" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_rad1" parent="s1_rad" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Röntgen Kopf&lt;br&gt;&lt;i&gt;(wegen Tiefe der Verletzung)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="1430" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_open" parent="s1_rad" style="shape=note;whiteSpace=wrap;html=1;size=12;fillColor=#f5f5f5;strokeColor=#999999;fontColor=#666666;fontStyle=2;" value="im Szenario nicht beschrieben" vertex="1">
+          <mxGeometry height="64" width="130" x="1680" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_amb" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Augenklinik&lt;br&gt;Sprechstunde" vertex="1">
+          <mxGeometry height="170" width="2480" x="20" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_amb1" parent="s1_amb" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Nachkontrolle in der Sprechstunde" vertex="1">
+          <mxGeometry height="64" width="130" x="2110" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_end" parent="s1_amb" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=3;" value="Ende" vertex="1">
+          <mxGeometry height="44" width="44" x="2323" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ph1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=none;fontStyle=1;" value="Präklinisch" vertex="1">
+          <mxGeometry height="32" width="330" x="75" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ph2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;fontStyle=1;" value="ambulant (Notaufnahme / Fachabteilung)" vertex="1">
+          <mxGeometry height="32" width="670" x="415" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ph3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=none;fontStyle=1;" value="stationär" vertex="1">
+          <mxGeometry height="32" width="1010" x="1095" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ph4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;fontStyle=1;" value="ambulant (Nachkontrolle)" vertex="1">
+          <mxGeometry height="32" width="330" x="2115" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_start_s1_rd1" edge="1" parent="1" source="s1_start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_rd1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_rd1_s1_na1" edge="1" parent="1" source="s1_rd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_na1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_na1_s1_na2" edge="1" parent="1" source="s1_na1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_na2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_na2_s1_na3" edge="1" parent="1" source="s1_na2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_na3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_na3_s1_ak1" edge="1" parent="1" source="s1_na3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_ak1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_ak1_s1_ak2" edge="1" parent="1" source="s1_ak1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_ak2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_ak2_s1_ak3" edge="1" parent="1" source="s1_ak2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_ak3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_ak3_s1_rad1" edge="1" parent="1" source="s1_ak3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_rad1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_rad1_s1_dec" edge="1" parent="1" source="s1_rad1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_dec" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_dec_s1_ak4" edge="1" parent="1" source="s1_dec" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_ak4" value="unauffällig">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_dec_s1_open" edge="1" parent="1" source="s1_dec" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;" target="s1_open" value="auffällig">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_ak4_s1_ak5" edge="1" parent="1" source="s1_ak4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_ak5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_ak5_s1_amb1" edge="1" parent="1" source="s1_ak5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;" target="s1_amb1" value="nach 1 Woche">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s1_amb1_s1_end" edge="1" parent="1" source="s1_amb1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s1_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=70;fillColor=#fafafa;strokeColor=#666666;fontStyle=1;swimlaneFillColor=#fcfcfc;dashed=1;" value="Kontaktebene /&lt;br&gt;Kontaktart" vertex="1">
+          <mxGeometry height="150" width="2480" x="20" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0_s1_rd1" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;kein Klinikkontakt (präklinisch)&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="227" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0_s1_na1" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Krankenhaus&lt;br&gt;&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Notaufnahme&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓ (Notfallbehandlung)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="397" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0_s1_na2" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;kein eigener Kontakt – Abrechnungsinfo (BG/Unfall) am EK ❓&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="567" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0_s1_na3" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;Wechsel AK: Notaufnahme → Augenklinik&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="737" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0_s1_ak1" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="907" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0_s1_ak2" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Messplatz / Funktionsdiagnostik&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1077" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0_s1_ak3" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Krankenhaus (stationär, neu ❓)&lt;br&gt;&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik (Fortschreibung)&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;normalstationaer&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1247" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0_s1_ak4" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;im AK Augenklinik&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1757" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0_s1_ak5" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;Ende AK + EK&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1927" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_kt0_s1_amb1" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Krankenhaus&lt;br&gt;&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik Ambulanz&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;nachstationaer ❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="2097" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="YmFi5bbBFPuQzKEvSuNX-1" parent="tisch01-s1_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Radiologie&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1420" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s1_legend" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;Kontaktebene:&lt;/b&gt; &lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Einrichtungskontakt · &lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Abteilungskontakt · &lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Versorgungsstellenkontakt · &lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;grau = kein neuer Kontakt&lt;/i&gt;&lt;/font&gt; · ❓ = offen / zu diskutieren" vertex="1">
+          <mxGeometry height="22" width="1300" x="20" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Szenario 2 – Glaukom (Kontakte)" id="QvjgTrmapXeiMN_xfWpn">
+    <mxGraphModel dx="1220" dy="558" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2880" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="Tisch 01 · Szenario 2: Glaukom – lebenslange ambulante Behandlung – Kontaktebenen &amp; Kontaktarten" vertex="1">
+          <mxGeometry height="40" width="2820" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_nie" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Niedergelassener&lt;br&gt;Augenarzt" vertex="1">
+          <mxGeometry height="170" width="2820" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_start" parent="s2_nie" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#82b366;" value="Patient beim Augenarzt" vertex="1">
+          <mxGeometry height="44" width="44" x="113" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_n1" parent="s2_nie" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Diagnose Glaukom" vertex="1">
+          <mxGeometry height="64" width="130" x="240" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_n2" parent="s2_nie" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Überweisung zur tiefergehenden Diagnostik" vertex="1">
+          <mxGeometry height="64" width="130" x="410" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_kl" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Augenklinik&lt;br&gt;(ambulant)" vertex="1">
+          <mxGeometry height="170" width="2820" x="20" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t2b" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Messung zur Verlaufs-&lt;br&gt;überwachung" vertex="1">
+          <mxGeometry height="64" width="130" x="1440" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_k1" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Ambulante Aufnahme" vertex="1">
+          <mxGeometry height="64" width="130" x="410" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_k2" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Erstuntersuchung" vertex="1">
+          <mxGeometry height="64" width="130" x="580" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_k3" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Festlegung Behandlung&lt;br&gt;&lt;i&gt;(6-Wochen-Takt, lebenslang)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="750" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_g1" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#6c8ebf;arcSize=6;verticalAlign=top;align=left;spacingLeft=8;fontStyle=1;fontColor=#6c8ebf;" value="Termin 1" vertex="1">
+          <mxGeometry height="142" width="500" x="905" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t1c" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Erfolg bewerten,&lt;br&gt;Takt ggf. anpassen" vertex="1">
+          <mxGeometry height="64" width="130" x="1260" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_g2" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#6c8ebf;arcSize=6;verticalAlign=top;align=left;spacingLeft=8;fontStyle=1;fontColor=#6c8ebf;" value="Termin 2" vertex="1">
+          <mxGeometry height="142" width="500" x="1415" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t2c" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Erfolg bewerten,&lt;br&gt;Takt ggf. anpassen" vertex="1">
+          <mxGeometry height="64" width="130" x="1770" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_dots" parent="s2_kl" style="shape=note;whiteSpace=wrap;html=1;size=12;fillColor=#f5f5f5;strokeColor=#999999;fontColor=#666666;fontStyle=2;" value="…" vertex="1">
+          <mxGeometry height="64" width="130" x="1940" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_g3" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#6c8ebf;arcSize=6;verticalAlign=top;align=left;spacingLeft=8;fontStyle=1;fontColor=#6c8ebf;" value="Termin n" vertex="1">
+          <mxGeometry height="142" width="500" x="2095" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="y_hCBFvJ5fq6KqTDfqpK-5" edge="1" parent="s2_kl" source="s2_t3a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s2_t3c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t3a" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Behandlung&lt;br&gt;&lt;i&gt;(Spritze oder Laser)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="2285" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="y_hCBFvJ5fq6KqTDfqpK-4" edge="1" parent="s2_kl" source="s2_t3b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s2_t3a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t3b" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Messung zur Verlaufs-&lt;br&gt;überwachung" vertex="1">
+          <mxGeometry height="64" width="130" x="2120" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t3c" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Erfolg bewerten,&lt;br&gt;Takt ggf. anpassen" vertex="1">
+          <mxGeometry height="64" width="130" x="2450" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_end" parent="s2_kl" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=3;" value="lebenslang fortgesetzt" vertex="1">
+          <mxGeometry height="44" width="44" x="2663" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t1a" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Behandlung&lt;br&gt;&lt;i&gt;(Spritze oder Laser)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="1100" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_t1b_s2_t1c" edge="1" parent="s2_kl" source="s2_t1a" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_t1c" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_t1c_s2_t2a" edge="1" parent="s2_kl" source="s2_t1c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="s2_t2b" value="+ 6 Wochen&lt;br&gt;&lt;i&gt;(bzw. angepasster Takt)&lt;/i&gt;">
+          <mxGeometry relative="1" y="-105" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_t2a" parent="s2_kl" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Behandlung&lt;br&gt;&lt;i&gt;(Spritze oder Laser)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="1605" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="y_hCBFvJ5fq6KqTDfqpK-3" edge="1" parent="s2_kl" source="s2_t2b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_t2a" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="85" as="sourcePoint" />
+            <mxPoint x="1770" y="85" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_s2_t2b_s2_t2c" edge="1" parent="s2_kl" source="s2_t2a" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_t2c" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_dots_s2_t3a" edge="1" parent="s2_kl" source="s2_dots" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="s2_t3b" value="+ 6 Wochen&lt;br&gt;&lt;i&gt;(bzw. angepasster Takt)&lt;/i&gt;">
+          <mxGeometry relative="1" y="-105" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_s2_start_s2_n1" edge="1" parent="1" source="s2_start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_n1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_n1_s2_n2" edge="1" parent="1" source="s2_n1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_n2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_n2_s2_k1" edge="1" parent="1" source="s2_n2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_k1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_k1_s2_k2" edge="1" parent="1" source="s2_k1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_k2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_k2_s2_k3" edge="1" parent="1" source="s2_k2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_k3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_k3_s2_t1a" edge="1" parent="1" source="s2_t1b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_t1a" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_t2c_s2_dots" edge="1" parent="1" source="s2_t2c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;" target="s2_dots" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s2_t3c_s2_end" edge="1" parent="1" source="s2_t3c" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;" target="s2_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_hCBFvJ5fq6KqTDfqpK-1" edge="1" parent="1" source="s2_k3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s2_t1b" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="365" as="sourcePoint" />
+            <mxPoint x="1130" y="365" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_t1b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Messung zur Verlaufs-&lt;br&gt;überwachung" vertex="1">
+          <mxGeometry height="64" width="130" x="960" y="333" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=70;fillColor=#fafafa;strokeColor=#666666;fontStyle=1;swimlaneFillColor=#fcfcfc;dashed=1;" value="Variante A:&lt;br&gt;je Termin&lt;br&gt;neuer EK" vertex="1">
+          <mxGeometry height="150" width="2820" x="20" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_n2" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;externer Kontakt (Praxis), nicht im KIS&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="397" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_k2" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;im AK Augenklinik&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="567" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_k3" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;im AK Augenklinik&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="737" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_k1" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Krankenhaus&lt;br&gt;&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓ (ub)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="397" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_t1b" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Krankenhaus (neu je Termin)&lt;br&gt;&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik&lt;br&gt;&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Messplatz&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="927" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_t1a" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Laser / Eingriffsraum&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;operation ❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1087" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_t1c" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;im AK; danach Ende AK + EK&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1247" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_t2b" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Krankenhaus (neu je Termin)&lt;br&gt;&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik&lt;br&gt;&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Messplatz&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1427" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_t2a" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Laser / Eingriffsraum&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;operation ❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1592" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_t2c" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;im AK; danach Ende AK + EK&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1757" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_t3b" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Krankenhaus (neu je Termin)&lt;br&gt;&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik&lt;br&gt;&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Messplatz&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="2107" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_t3a" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Laser / Eingriffsraum&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;operation ❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="2272" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt0_s2_t3c" parent="tisch01-s2_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;im AK; danach Ende AK + EK&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="2437" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=70;fillColor=#fafafa;strokeColor=#666666;fontStyle=1;swimlaneFillColor=#fcfcfc;dashed=1;" value="Variante B:&lt;br&gt;ein lang-&lt;br&gt;laufender EK" vertex="1">
+          <mxGeometry height="150" width="2820" x="20" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_n2" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;externer Kontakt (Praxis), nicht im KIS&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="397" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_k2" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;im AK Augenklinik&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="567" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_k3" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;im AK Augenklinik&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="737" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_k1" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Krankenhaus – bleibt über alle Termine offen (bzw. Quartalsweise)&lt;br&gt;&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓ (ub)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="397" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_t1b" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik (neu je Termin)&lt;br&gt;&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Messplatz&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="927" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_t1a" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Laser / Eingriffsraum&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;operation ❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1087" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_t1c" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;Ende AK; EK bleibt offen&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1247" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_t2b" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik (neu je Termin)&lt;br&gt;&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Messplatz&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1427" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_t2a" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Laser / Eingriffsraum&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;operation ❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1592" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_t2c" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;Ende AK; EK bleibt offen&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="1757" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_t3b" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Augenklinik (neu je Termin)&lt;br&gt;&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Messplatz&amp;nbsp;&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="2107" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_t3a" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Laser / Eingriffsraum&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;operation ❓&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="2272" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_kt1_s2_t3c" parent="tisch01-s2_kt1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;Ende AK; EK bleibt offen&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="2437" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s2_legend" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;Kontaktebene:&lt;/b&gt; &lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Einrichtungskontakt · &lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Abteilungskontakt · &lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Versorgungsstellenkontakt · &lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;grau = kein neuer Kontakt&lt;/i&gt;&lt;/font&gt; · ❓ = offen / zu diskutieren" vertex="1">
+          <mxGeometry height="22" width="1300" x="20" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Szenario 3 – Geplante OP (Kontakte)" id="IWGb4P7PM7_LBM-URqlm">
+    <mxGraphModel dx="1026" dy="469" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1180" pageHeight="670" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="Tisch 01 · Szenario 3: Geplante Operation mit Zimmerwechsel – Kontaktebenen &amp; Kontaktarten" vertex="1">
+          <mxGeometry height="40" width="1120" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_st" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="Chirurgie&lt;br&gt;Station A" vertex="1">
+          <mxGeometry height="170" width="1120" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_start" parent="s3_st" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#82b366;" value="Patientin kommt zur geplanten OP" vertex="1">
+          <mxGeometry height="44" width="44" x="113" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_s1" parent="s3_st" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Aufnahme Station A,&lt;br&gt;Zimmer 4&lt;br&gt;&lt;i&gt;(FA Chirurgie)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="240" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_s2" parent="s3_st" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Rückkehr auf Station A,&lt;br&gt;Umzug in Zimmer 6" vertex="1">
+          <mxGeometry height="64" width="130" x="580" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_s3" parent="s3_st" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Entlassung&lt;br&gt;&lt;i&gt;(nach 3 Tagen)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="130" x="750" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_end" parent="s3_st" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=3;" value="Ende" vertex="1">
+          <mxGeometry height="44" width="44" x="963" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_op" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=40;fillColor=#f9f9f9;strokeColor=#999999;fontStyle=1;swimlaneFillColor=#ffffff;" value="OP" vertex="1">
+          <mxGeometry height="170" width="1120" x="20" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_o1" parent="s3_op" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Operation" vertex="1">
+          <mxGeometry height="64" width="130" x="410" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_start_s3_s1" edge="1" parent="1" source="s3_start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s3_s1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_s1_s3_o1" edge="1" parent="1" source="s3_s1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s3_o1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_o1_s3_s2" edge="1" parent="1" source="s3_o1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s3_s2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_s2_s3_s3" edge="1" parent="1" source="s3_s2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s3_s3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_s3_s3_end" edge="1" parent="1" source="s3_s3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="s3_end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s3_kt0" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=70;fillColor=#fafafa;strokeColor=#666666;fontStyle=1;swimlaneFillColor=#fcfcfc;dashed=1;" value="Kontaktebene /&lt;br&gt;Kontaktart" vertex="1">
+          <mxGeometry height="150" width="1120" x="20" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s3_kt0_s3_s1" parent="tisch01-s3_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Krankenhaus&lt;br&gt;&lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Chirurgie&lt;br&gt;&lt;font color=&quot;#666666&quot;&gt;📍 Location: Station A, Zi. 4&lt;/font&gt;&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;normalstationaer&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="227" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s3_kt0_s3_o1" parent="tisch01-s3_kt0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; OP&lt;br&gt;&lt;hr size=&quot;1&quot;&gt;Kontaktart: &lt;b&gt;operation&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="397" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s3_kt0_s3_s2" parent="tisch01-s3_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;gleicher AK Chirurgie&lt;/i&gt;&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#666666&quot;&gt;📍 Location wechselt: Station A, Zi. 6 (Historie optional)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="567" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s3_kt0_s3_s3" parent="tisch01-s3_kt0" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#bbbbbb;fontSize=10;align=left;spacingLeft=6;spacingRight=4;arcSize=8;" value="&lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;Ende AK + EK&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="156" x="737" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="tisch01-s3_legend" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" value="&lt;b&gt;Kontaktebene:&lt;/b&gt; &lt;font color=&quot;#9673a6&quot;&gt;&lt;b&gt;EK&lt;/b&gt;&lt;/font&gt; Einrichtungskontakt · &lt;font color=&quot;#d79b00&quot;&gt;&lt;b&gt;AK&lt;/b&gt;&lt;/font&gt; Abteilungskontakt · &lt;font color=&quot;#82b366&quot;&gt;&lt;b&gt;VK&lt;/b&gt;&lt;/font&gt; Versorgungsstellenkontakt · &lt;font color=&quot;#999999&quot;&gt;&lt;i&gt;grau = kein neuer Kontakt&lt;/i&gt;&lt;/font&gt; · ❓ = offen / zu diskutieren" vertex="1">
+          <mxGeometry height="22" width="1300" x="20" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
