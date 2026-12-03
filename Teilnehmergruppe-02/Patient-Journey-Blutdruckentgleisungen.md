@@ -1,6 +1,6 @@
 # Patient Journey: Wiederkehrende Blutdruckentgleisungen bei ungeklärter Ursache
 
-*Teilnehmergruppe 02 · Präsentation (3 Folien): [Patient-Journey-Blutdruckentgleisungen.pptx](./Patient-Journey-Blutdruckentgleisungen.pptx) · FHIR-R4-Bundle (27 Ressourcen): [Patient-Journey-Blutdruckentgleisungen.bundle.json](./Patient-Journey-Blutdruckentgleisungen.bundle.json)*
+*Teilnehmergruppe 02 · Präsentation (4 Folien): [Patient-Journey-Blutdruckentgleisungen.pptx](./Patient-Journey-Blutdruckentgleisungen.pptx) · FHIR-R4-Bundle (27 Ressourcen): [Patient-Journey-Blutdruckentgleisungen.bundle.json](./Patient-Journey-Blutdruckentgleisungen.bundle.json)*
 
 ## Ausgangsszenario
 
@@ -58,6 +58,29 @@ In dieser Journey treten **drei konkrete Verantwortungs-Überschneidungen** auf,
    - *Live-Befund auf Firely R4:* Hängt `Procedure` am `VK Radiologie (ID 8)`, findet die dokumentierte ISiK-2-Schritt-Suche (`Encounter?account:identifier=...&type=abteilungskontakt` → `Procedure?encounter=...`) **0 Prozeduren**.
 3. **ZNA (`ID 2` / `ID 5`) ↔ aufnehmende bettenführende Fachabteilung (`ID 3` Innere / `ID 6` Kardiologie):**
    - Übergang der Akutverantwortung ohne eigenen §-301-Fachabteilungsschlüssel der ZNA: Je nach KIS entsteht ein eigener ZNA-`AK` oder die ZNA-Stunden werden rückwirkend dem stationären `AK` mit `location = ZNA` zugeschlagen.
+
+## Systeme & Schnittstellen: ISiK (intern) vs. TI / ePA (extern)
+
+### Krankenhaus-intern (ISiK-Scope in KH A & KH B)
+
+| Schritt | Kommunizierende Systeme | Schnittstelle (Ist / Soll) | Modellierungs-Reibungspunkt |
+|---|---|---|---|
+| **S02–S04 / S11–S12** | **ZNA-Subsystem** (z. B. E.Care / PDMS) ↔ **KIS** | **ISiK Basis + Vitalparameter** (`Encounter`, `Observation`) | ZNA startet mit `AMB`, KIS macht später `IMP` + DRG-`Account` daraus (`AK` vs. `Location`). |
+| **S05 / S12** | **KIS** ↔ **Medikations-/Kurvensystem** | **ISiK Medikation** (`MedicationRequest` / `-Statement`) | Verordnungen brauchen einen eindeutigen `Encounter`-Kontext statt nur einer `Account`-Fallnummer. |
+| **S13** | **KIS (Kardiologie)** ↔ **Konsilsystem (Endokrinologie)** | Heute meist HL7 v2 (ORM/ORU) → Soll: **FHIR `ServiceRequest` + `Encounter`** | Unklar, ob eigener `VK`, paralleler `AK` oder kein eigener `Encounter` entsteht. |
+| **S14** | **KIS** ↔ **RIS / PACS (Radiologie)** | Heute HL7 v2 / DICOM → Soll: **ISiK Prozedur / Dokumentenaustausch** | RIS hängt `Procedure` an `VK` (`ID 8`) – ISiK-`AK`-Suche findet sie nicht. |
+| **S08** *(falls Ambulanz)* | **Patientenportal / Terminsystem** ↔ **KIS** | **ISiK Terminplanung** (`Appointment`, `Slot`) | Bei +4 Monaten Vorlauf existiert noch kein Quartals-`Account`. |
+
+### Einrichtungs- & Sektor-übergreifend (außerhalb ISiK-Basis)
+
+| Übergang | Kommunizierende Systeme | Ist | Soll |
+|---|---|---|---|
+| **S06 → S07** | **KIS KH A** → **Hausarzt-PVS** | Papierbrief #1 / PDF per KIM | **ePA / strukturierter eArztbrief (MIO / HDR)** + **eML** |
+| **S07 → S08/S10** | **Hausarzt-PVS** → **Endokrino-PVS / Ambulanz** | Papier-Überweisung + Brief #2 | Digitale Überweisung + **ePA-Zugriff** auf Vorbefunde |
+| **S09** | **Privat-Endokrinologe (GOÄ)** ↔ **Rest** | **Schnittstellen-Abriss** (Privatpraxis ohne TI/KVNR bzw. Chefarzt-Silo → Papier/PDF #3) | TI-/ePA-Anbindung auch für Privatleistungen bzw. strukturierter Upload via ePA-App |
+| **S11** | **KH A + Praxen** → **KIS KH B (ZNA)** | Keine KIS-A ↔ KIS-B-Schnittstelle → Arzt „wühlt“ durch Briefe #1–#4 | **KIS B liest über TI/ePA** eine **Patient Summary / ePA-Kurzakte** (langlebige `Condition` + eML) und reicht sie intern per **ISiK** weiter |
+
+> **Kern-Synthese:** **ISiK** löst die hausinterne System-zu-System-Kette (*KIS ↔ ZNA, Kurve, Konsil, RIS*), **TI / ePA / KIM (künftig EHDS)** löst den einrichtungsübergreifenden Austausch (*KH A ↔ PVS ↔ Privat ↔ KH B*). Beide Seiten brauchen konsistente Kontaktebenen (`EK`/`AK`/`VK`) und langlebige `Condition`s – sonst gehen Daten intern (`RIS-VK`) wie extern (*Arztbrief-Stapel*) verloren.
 
 ## Zentrale Validierungsbefunde & Modellierungsimplikationen (ISiK 6.0.0 → Zielbild 2027)
 
