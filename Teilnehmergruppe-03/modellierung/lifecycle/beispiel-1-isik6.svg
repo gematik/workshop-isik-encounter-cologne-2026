@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="1291" viewBox="0 0 1516 1291" font-family="Helvetica, Arial, sans-serif">
+<rect width="1516" height="1291" fill="#FFFFFF"/>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2C3E50"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#D5D8DC" stroke-width="3"/></pattern></defs>
+<text x="16" y="30" font-size="18" font-weight="bold" fill="#1B2631">Beispiel 1: Atemprobleme – TB-Verdacht, Isolation, Pneumonie, Herzinsuffizienz</text>
+<text x="16" y="52" font-size="14" fill="#2E75B6" font-weight="bold">ISiK 6.0.0</text><text x="106" y="52" font-size="12" fill="#566573"> – Ressourcen-Lifecycle; Spalte = Snapshot-Bundle zum Zeitpunkt; vN = meta.versionId; rot = in diesem Schritt geändert (geänderte Elemente darunter)</text>
+<line x1="280" y1="182" x2="1501" y2="182" stroke="#2C3E50" stroke-width="2" marker-end="url(#arr)"/>
+<text x="304" y="82" font-size="11.5" font-weight="bold" fill="#1B2631">Termin radiologische</text>
+<text x="304" y="96" font-size="11.5" font-weight="bold" fill="#1B2631">Ambulanz</text>
+<text x="304" y="140" font-size="10" font-style="italic" fill="#7F8C8D">Überweisung durch Hausarzt</text>
+<text x="304" y="170" font-size="11" fill="#2E75B6">t1 · 02.11. 09:10</text>
+<circle cx="300" cy="182" r="4" fill="#2C3E50"/>
+<line x1="300" y1="182" x2="300" y2="1181" stroke="#2C3E50" stroke-width="1" stroke-dasharray="6,5" opacity="0.5"/>
+<text x="472" y="82" font-size="11.5" font-weight="bold" fill="#1B2631">Röntgen Thorax, Entlassung</text>
+<text x="472" y="96" font-size="11.5" font-weight="bold" fill="#1B2631">nach Hause</text>
+<text x="472" y="170" font-size="11" fill="#2E75B6">t2 · 02.11. 09:45</text>
+<circle cx="468" cy="182" r="4" fill="#2C3E50"/>
+<line x1="468" y1="182" x2="468" y2="1181" stroke="#2C3E50" stroke-width="1" stroke-dasharray="6,5" opacity="0.5"/>
+<text x="640" y="82" font-size="11.5" font-weight="bold" fill="#1B2631">Direktaufnahme</text>
+<text x="640" y="96" font-size="11.5" font-weight="bold" fill="#1B2631">Isolierstation (Patientin</text>
+<text x="640" y="110" font-size="11.5" font-weight="bold" fill="#1B2631">+ Ehemann)</text>
+<text x="640" y="140" font-size="10" font-style="italic" fill="#7F8C8D">zentrale Aufnahme umgangen</text>
+<text x="640" y="170" font-size="11" fill="#2E75B6">t3 · 02.11. 17:30</text>
+<circle cx="636" cy="182" r="4" fill="#2C3E50"/>
+<line x1="636" y1="182" x2="636" y2="1181" stroke="#2C3E50" stroke-width="1" stroke-dasharray="6,5" opacity="0.5"/>
+<text x="808" y="82" font-size="11.5" font-weight="bold" fill="#1B2631">TB ausgeschlossen, Ehemann</text>
+<text x="808" y="96" font-size="11.5" font-weight="bold" fill="#1B2631">entlassen, Pneumonie</text>
+<text x="808" y="170" font-size="11" fill="#2E75B6">t4 · 04.11. 11:00</text>
+<circle cx="804" cy="182" r="4" fill="#2C3E50"/>
+<line x1="804" y1="182" x2="804" y2="1181" stroke="#2C3E50" stroke-width="1" stroke-dasharray="6,5" opacity="0.5"/>
+<text x="976" y="82" font-size="11.5" font-weight="bold" fill="#1B2631">Verlegung auf</text>
+<text x="976" y="96" font-size="11.5" font-weight="bold" fill="#1B2631">internistische</text>
+<text x="976" y="110" font-size="11.5" font-weight="bold" fill="#1B2631">Normalstation</text>
+<text x="976" y="140" font-size="10" font-style="italic" fill="#7F8C8D">gleiche Fachabteilung: nur</text>
+<text x="976" y="152" font-size="10" font-style="italic" fill="#7F8C8D">Ortswechsel</text>
+<text x="976" y="170" font-size="11" fill="#2E75B6">t5 · 04.11. 14:00</text>
+<circle cx="972" cy="182" r="4" fill="#2C3E50"/>
+<line x1="972" y1="182" x2="972" y2="1181" stroke="#2C3E50" stroke-width="1" stroke-dasharray="6,5" opacity="0.5"/>
+<text x="1144" y="82" font-size="11.5" font-weight="bold" fill="#1B2631">Herzinsuffizienz,</text>
+<text x="1144" y="96" font-size="11.5" font-weight="bold" fill="#1B2631">Verlegung Kardiologie</text>
+<text x="1144" y="140" font-size="10" font-style="italic" fill="#7F8C8D">Fachabteilungswechsel: neuer AK</text>
+<text x="1144" y="170" font-size="11" fill="#2E75B6">t6 · 11.11. 10:00</text>
+<circle cx="1140" cy="182" r="4" fill="#2C3E50"/>
+<line x1="1140" y1="182" x2="1140" y2="1181" stroke="#2C3E50" stroke-width="1" stroke-dasharray="6,5" opacity="0.5"/>
+<text x="1312" y="82" font-size="11.5" font-weight="bold" fill="#1B2631">Abschluss, Entlassung,</text>
+<text x="1312" y="96" font-size="11.5" font-weight="bold" fill="#1B2631">Überweisung an Kardiologen</text>
+<text x="1312" y="170" font-size="11" fill="#2E75B6">t7 · 18.11. 11:00</text>
+<circle cx="1308" cy="182" r="4" fill="#2C3E50"/>
+<line x1="1308" y1="182" x2="1308" y2="1181" stroke="#2C3E50" stroke-width="1" stroke-dasharray="6,5" opacity="0.5"/>
+<rect x="0" y="205" width="1516" height="26" fill="#F2F4F4"/>
+<text x="12" y="222" font-size="12" font-weight="bold" fill="#566573">Kontakte (Encounter)</text>
+<rect x="8" y="236" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="249" font-size="9.5" fill="#7F8C8D">Encounter · ek-1</text>
+<text x="16" y="263" font-size="12" font-weight="bold" fill="#1B2631">EK · ambulant</text>
+<rect x="301" y="236" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<text x="306" y="257" font-size="10.5" fill="#7F8C8D" font-style="italic">nicht abbildbar</text>
+<rect x="469" y="236" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="637" y="236" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="805" y="236" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="973" y="236" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="1141" y="236" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="1309" y="236" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="22" y="280" width="256" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="30" y="293" font-size="9.5" fill="#7F8C8D">ISiKKontaktGesundheitseinrichtung · ak-1</text>
+<text x="30" y="307" font-size="12" font-weight="bold" fill="#1B2631">AK · Radiologie</text>
+<rect x="301" y="280" width="166" height="34" fill="#ABEBC6" stroke="#FFFFFF"/>
+<text x="306" y="295" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · in-progress · neu</text>
+<rect x="469" y="280" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="474" y="295" font-size="10.5" fill="#C0392B" font-weight="bold">v2 · finished</text>
+<text x="474" y="308" font-size="9" fill="#C0392B">location, period, status</text>
+<rect x="637" y="280" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="642" y="295" font-size="10.5" fill="#424949">v2 · finished</text>
+<rect x="805" y="280" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="810" y="295" font-size="10.5" fill="#424949">v2 · finished</text>
+<rect x="973" y="280" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="978" y="295" font-size="10.5" fill="#424949">v2 · finished</text>
+<rect x="1141" y="280" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="1146" y="295" font-size="10.5" fill="#424949">v2 · finished</text>
+<rect x="1309" y="280" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="1314" y="295" font-size="10.5" fill="#424949">v2 · finished</text>
+<rect x="8" y="324" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="337" font-size="9.5" fill="#7F8C8D">Encounter · ek-2</text>
+<text x="16" y="351" font-size="12" font-weight="bold" fill="#1B2631">EK · stationär (Patientin)</text>
+<rect x="637" y="324" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<text x="642" y="345" font-size="10.5" fill="#7F8C8D" font-style="italic">nicht abbildbar</text>
+<rect x="805" y="324" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="973" y="324" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="1141" y="324" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="1309" y="324" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="22" y="368" width="256" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="30" y="381" font-size="9.5" fill="#7F8C8D">ISiKKontaktGesundheitseinrichtung · ak-2</text>
+<text x="30" y="395" font-size="12" font-weight="bold" fill="#1B2631">AK · Innere (Patientin)</text>
+<rect x="637" y="368" width="166" height="34" fill="#ABEBC6" stroke="#FFFFFF"/>
+<text x="642" y="383" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · in-progress · neu</text>
+<rect x="805" y="368" width="166" height="34" fill="#ABEBC6" stroke="#FFFFFF"/>
+<text x="810" y="383" font-size="10.5" fill="#C0392B" font-weight="bold">v2 · in-progress</text>
+<text x="810" y="396" font-size="9" fill="#C0392B">diagnosis</text>
+<rect x="973" y="368" width="166" height="34" fill="#ABEBC6" stroke="#FFFFFF"/>
+<text x="978" y="383" font-size="10.5" fill="#C0392B" font-weight="bold">v3 · in-progress</text>
+<text x="978" y="396" font-size="9" fill="#C0392B">location</text>
+<rect x="1141" y="368" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="1146" y="383" font-size="10.5" fill="#C0392B" font-weight="bold">v4 · finished</text>
+<text x="1146" y="396" font-size="9" fill="#C0392B">diagnosis, location, period, …</text>
+<rect x="1309" y="368" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="1314" y="383" font-size="10.5" fill="#C0392B" font-weight="bold">v5 · finished</text>
+<text x="1314" y="396" font-size="9" fill="#C0392B">diagnosis</text>
+<rect x="22" y="412" width="256" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="30" y="425" font-size="9.5" fill="#7F8C8D">ISiKKontaktGesundheitseinrichtung · ak-4</text>
+<text x="30" y="439" font-size="12" font-weight="bold" fill="#1B2631">AK · Kardiologie</text>
+<rect x="1141" y="412" width="166" height="34" fill="#ABEBC6" stroke="#FFFFFF"/>
+<text x="1146" y="427" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · in-progress · neu</text>
+<rect x="1309" y="412" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="1314" y="427" font-size="10.5" fill="#C0392B" font-weight="bold">v2 · finished</text>
+<text x="1314" y="440" font-size="9" fill="#C0392B">hospitalization, location, pe…</text>
+<rect x="8" y="456" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="469" font-size="9.5" fill="#7F8C8D">Encounter · ek-3</text>
+<text x="16" y="483" font-size="12" font-weight="bold" fill="#1B2631">EK · stationär (Ehemann)</text>
+<rect x="637" y="456" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<text x="642" y="477" font-size="10.5" fill="#7F8C8D" font-style="italic">nicht abbildbar</text>
+<rect x="805" y="456" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="973" y="456" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="1141" y="456" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="1309" y="456" width="166" height="34" fill="url(#hatch)" stroke="#ABB2B9" stroke-dasharray="4,3"/>
+<rect x="22" y="500" width="256" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="30" y="513" font-size="9.5" fill="#7F8C8D">ISiKKontaktGesundheitseinrichtung · ak-3</text>
+<text x="30" y="527" font-size="12" font-weight="bold" fill="#1B2631">AK · Innere (Ehemann)</text>
+<rect x="637" y="500" width="166" height="34" fill="#ABEBC6" stroke="#FFFFFF"/>
+<text x="642" y="515" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · in-progress · neu</text>
+<rect x="805" y="500" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="810" y="515" font-size="10.5" fill="#C0392B" font-weight="bold">v2 · finished</text>
+<text x="810" y="528" font-size="9" fill="#C0392B">hospitalization, location, pe…</text>
+<rect x="973" y="500" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="978" y="515" font-size="10.5" fill="#424949">v2 · finished</text>
+<rect x="1141" y="500" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="1146" y="515" font-size="10.5" fill="#424949">v2 · finished</text>
+<rect x="1309" y="500" width="166" height="34" fill="#EAFAF1" stroke="#FFFFFF"/>
+<text x="1314" y="515" font-size="10.5" fill="#424949">v2 · finished</text>
+<rect x="0" y="539" width="1516" height="26" fill="#F2F4F4"/>
+<text x="12" y="556" font-size="12" font-weight="bold" fill="#566573">Diagnosen (Condition)</text>
+<rect x="8" y="570" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="583" font-size="9.5" fill="#7F8C8D">ISiKDiagnose · cond-tb-1</text>
+<text x="16" y="597" font-size="12" font-weight="bold" fill="#1B2631">V. a. TB (Patientin)</text>
+<rect x="637" y="570" width="166" height="34" fill="#E8DAEF" stroke="#FFFFFF"/>
+<text x="642" y="585" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · provisional · neu</text>
+<rect x="805" y="570" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="810" y="585" font-size="10.5" fill="#C0392B" font-weight="bold" text-decoration="line-through">v2 · refuted</text>
+<text x="810" y="598" font-size="9" fill="#C0392B">clinicalStatus, verificationS…</text>
+<rect x="973" y="570" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="978" y="585" font-size="10.5" fill="#424949" text-decoration="line-through">v2 · refuted</text>
+<rect x="1141" y="570" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="1146" y="585" font-size="10.5" fill="#424949" text-decoration="line-through">v2 · refuted</text>
+<rect x="1309" y="570" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="1314" y="585" font-size="10.5" fill="#424949" text-decoration="line-through">v2 · refuted</text>
+<rect x="8" y="614" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="627" font-size="9.5" fill="#7F8C8D">ISiKDiagnose · cond-tb-2</text>
+<text x="16" y="641" font-size="12" font-weight="bold" fill="#1B2631">TB-Exposition (Ehemann)</text>
+<rect x="637" y="614" width="166" height="34" fill="#E8DAEF" stroke="#FFFFFF"/>
+<text x="642" y="629" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · provisional · neu</text>
+<rect x="805" y="614" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="810" y="629" font-size="10.5" fill="#C0392B" font-weight="bold" text-decoration="line-through">v2 · refuted</text>
+<text x="810" y="642" font-size="9" fill="#C0392B">clinicalStatus, verificationS…</text>
+<rect x="973" y="614" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="978" y="629" font-size="10.5" fill="#424949" text-decoration="line-through">v2 · refuted</text>
+<rect x="1141" y="614" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="1146" y="629" font-size="10.5" fill="#424949" text-decoration="line-through">v2 · refuted</text>
+<rect x="1309" y="614" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="1314" y="629" font-size="10.5" fill="#424949" text-decoration="line-through">v2 · refuted</text>
+<rect x="8" y="658" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="671" font-size="9.5" fill="#7F8C8D">ISiKDiagnose · cond-pneu</text>
+<text x="16" y="685" font-size="12" font-weight="bold" fill="#1B2631">Pneumonie</text>
+<rect x="805" y="658" width="166" height="34" fill="#C39BD3" stroke="#FFFFFF"/>
+<text x="810" y="673" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · confirmed · neu</text>
+<rect x="973" y="658" width="166" height="34" fill="#C39BD3" stroke="#FFFFFF"/>
+<text x="978" y="673" font-size="10.5" fill="#424949">v1 · confirmed</text>
+<rect x="1141" y="658" width="166" height="34" fill="#C39BD3" stroke="#FFFFFF"/>
+<text x="1146" y="673" font-size="10.5" fill="#424949">v1 · confirmed</text>
+<rect x="1309" y="658" width="166" height="34" fill="#C39BD3" stroke="#FFFFFF"/>
+<text x="1314" y="673" font-size="10.5" fill="#424949">v1 · confirmed</text>
+<rect x="8" y="702" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="715" font-size="9.5" fill="#7F8C8D">ISiKDiagnose · cond-hi</text>
+<text x="16" y="729" font-size="12" font-weight="bold" fill="#1B2631">Herzinsuffizienz</text>
+<rect x="1141" y="702" width="166" height="34" fill="#C39BD3" stroke="#FFFFFF"/>
+<text x="1146" y="717" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · confirmed · neu</text>
+<rect x="1309" y="702" width="166" height="34" fill="#C39BD3" stroke="#FFFFFF"/>
+<text x="1314" y="717" font-size="10.5" fill="#424949">v1 · confirmed</text>
+<rect x="0" y="741" width="1516" height="26" fill="#F2F4F4"/>
+<text x="12" y="758" font-size="12" font-weight="bold" fill="#566573">Prozeduren (Procedure)</text>
+<rect x="8" y="772" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="785" font-size="9.5" fill="#7F8C8D">ISiKProzedur · proc-1</text>
+<text x="16" y="799" font-size="12" font-weight="bold" fill="#1B2631">Röntgen Thorax</text>
+<rect x="469" y="772" width="166" height="34" fill="#FAD7A0" stroke="#FFFFFF"/>
+<text x="474" y="787" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · completed · neu</text>
+<rect x="637" y="772" width="166" height="34" fill="#FAD7A0" stroke="#FFFFFF"/>
+<text x="642" y="787" font-size="10.5" fill="#424949">v1 · completed</text>
+<rect x="805" y="772" width="166" height="34" fill="#FAD7A0" stroke="#FFFFFF"/>
+<text x="810" y="787" font-size="10.5" fill="#424949">v1 · completed</text>
+<rect x="973" y="772" width="166" height="34" fill="#FAD7A0" stroke="#FFFFFF"/>
+<text x="978" y="787" font-size="10.5" fill="#424949">v1 · completed</text>
+<rect x="1141" y="772" width="166" height="34" fill="#FAD7A0" stroke="#FFFFFF"/>
+<text x="1146" y="787" font-size="10.5" fill="#424949">v1 · completed</text>
+<rect x="1309" y="772" width="166" height="34" fill="#FAD7A0" stroke="#FFFFFF"/>
+<text x="1314" y="787" font-size="10.5" fill="#424949">v1 · completed</text>
+<rect x="0" y="811" width="1516" height="26" fill="#F2F4F4"/>
+<text x="12" y="828" font-size="12" font-weight="bold" fill="#566573">Abrechnung (Account, Coverage)</text>
+<rect x="8" y="842" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="855" font-size="9.5" fill="#7F8C8D">ISiKAbrechnungsfall · acc-amb-1</text>
+<text x="16" y="869" font-size="12" font-weight="bold" fill="#1B2631">Abrechnungsfall ambulant</text>
+<rect x="301" y="842" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="306" y="857" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · active · neu</text>
+<rect x="469" y="842" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="474" y="857" font-size="10.5" fill="#424949">v1 · active</text>
+<rect x="637" y="842" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="642" y="857" font-size="10.5" fill="#424949">v1 · active</text>
+<rect x="805" y="842" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="810" y="857" font-size="10.5" fill="#424949">v1 · active</text>
+<rect x="973" y="842" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="978" y="857" font-size="10.5" fill="#424949">v1 · active</text>
+<rect x="1141" y="842" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="1146" y="857" font-size="10.5" fill="#424949">v1 · active</text>
+<rect x="1309" y="842" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="1314" y="857" font-size="10.5" fill="#424949">v1 · active</text>
+<rect x="8" y="886" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="899" font-size="9.5" fill="#7F8C8D">ISiKAbrechnungsfall · acc-2</text>
+<text x="16" y="913" font-size="12" font-weight="bold" fill="#1B2631">Abrechnungsfall stationär (Patientin)</text>
+<rect x="637" y="886" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="642" y="901" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · active · neu</text>
+<rect x="805" y="886" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="810" y="901" font-size="10.5" fill="#424949">v1 · active</text>
+<rect x="973" y="886" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="978" y="901" font-size="10.5" fill="#424949">v1 · active</text>
+<rect x="1141" y="886" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="1146" y="901" font-size="10.5" fill="#424949">v1 · active</text>
+<rect x="1309" y="886" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="1314" y="901" font-size="10.5" fill="#C0392B" font-weight="bold">v2 · active</text>
+<text x="1314" y="914" font-size="9" fill="#C0392B">extension</text>
+<rect x="8" y="930" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="943" font-size="9.5" fill="#7F8C8D">ISiKAbrechnungsfall · acc-3</text>
+<text x="16" y="957" font-size="12" font-weight="bold" fill="#1B2631">Abrechnungsfall stationär (Ehemann)</text>
+<rect x="637" y="930" width="166" height="34" fill="#D5D8DC" stroke="#FFFFFF"/>
+<text x="642" y="945" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · active · neu</text>
+<rect x="805" y="930" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="810" y="945" font-size="10.5" fill="#C0392B" font-weight="bold">v2 · inactive</text>
+<text x="810" y="958" font-size="9" fill="#C0392B">status</text>
+<rect x="973" y="930" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="978" y="945" font-size="10.5" fill="#424949">v2 · inactive</text>
+<rect x="1141" y="930" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="1146" y="945" font-size="10.5" fill="#424949">v2 · inactive</text>
+<rect x="1309" y="930" width="166" height="34" fill="#F2F3F4" stroke="#FFFFFF"/>
+<text x="1314" y="945" font-size="10.5" fill="#424949">v2 · inactive</text>
+<rect x="8" y="974" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="987" font-size="9.5" fill="#7F8C8D">ISiKVersicherungsverhaeltnisGesetzlich · cov-1</text>
+<text x="16" y="1001" font-size="12" font-weight="bold" fill="#1B2631">GKV · AOK Rheinland/Hamburg</text>
+<rect x="301" y="974" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="306" y="989" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · neu</text>
+<rect x="469" y="974" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="474" y="989" font-size="10.5" fill="#424949">v1</text>
+<rect x="637" y="974" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="642" y="989" font-size="10.5" fill="#424949">v1</text>
+<rect x="805" y="974" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="810" y="989" font-size="10.5" fill="#424949">v1</text>
+<rect x="973" y="974" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="978" y="989" font-size="10.5" fill="#424949">v1</text>
+<rect x="1141" y="974" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="1146" y="989" font-size="10.5" fill="#424949">v1</text>
+<rect x="1309" y="974" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="1314" y="989" font-size="10.5" fill="#424949">v1</text>
+<rect x="8" y="1018" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="1031" font-size="9.5" fill="#7F8C8D">ISiKVersicherungsverhaeltnisGesetzlich · cov-2</text>
+<text x="16" y="1045" font-size="12" font-weight="bold" fill="#1B2631">GKV · AOK Rheinland/Hamburg</text>
+<rect x="637" y="1018" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="642" y="1033" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · neu</text>
+<rect x="805" y="1018" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="810" y="1033" font-size="10.5" fill="#424949">v1</text>
+<rect x="973" y="1018" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="978" y="1033" font-size="10.5" fill="#424949">v1</text>
+<rect x="1141" y="1018" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="1146" y="1033" font-size="10.5" fill="#424949">v1</text>
+<rect x="1309" y="1018" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="1314" y="1033" font-size="10.5" fill="#424949">v1</text>
+<rect x="0" y="1057" width="1516" height="26" fill="#F2F4F4"/>
+<text x="12" y="1074" font-size="12" font-weight="bold" fill="#566573">Patient</text>
+<rect x="8" y="1088" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="1101" font-size="9.5" fill="#7F8C8D">ISiKPatient · pat-1</text>
+<text x="16" y="1115" font-size="12" font-weight="bold" fill="#1B2631">Erika Musterfrau (KH A)</text>
+<rect x="301" y="1088" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="306" y="1103" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · neu</text>
+<rect x="469" y="1088" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="474" y="1103" font-size="10.5" fill="#424949">v1</text>
+<rect x="637" y="1088" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="642" y="1103" font-size="10.5" fill="#424949">v1</text>
+<rect x="805" y="1088" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="810" y="1103" font-size="10.5" fill="#424949">v1</text>
+<rect x="973" y="1088" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="978" y="1103" font-size="10.5" fill="#424949">v1</text>
+<rect x="1141" y="1088" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="1146" y="1103" font-size="10.5" fill="#424949">v1</text>
+<rect x="1309" y="1088" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="1314" y="1103" font-size="10.5" fill="#424949">v1</text>
+<rect x="8" y="1132" width="270" height="34" rx="4" fill="#FFFFFF" stroke="#98A4AE" stroke-width="1.5"/>
+<text x="16" y="1145" font-size="9.5" fill="#7F8C8D">ISiKPatient · pat-2</text>
+<text x="16" y="1159" font-size="12" font-weight="bold" fill="#1B2631">Hans Mustermann (KH A)</text>
+<rect x="637" y="1132" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="642" y="1147" font-size="10.5" fill="#C0392B" font-weight="bold">v1 · neu</text>
+<rect x="805" y="1132" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="810" y="1147" font-size="10.5" fill="#424949">v1</text>
+<rect x="973" y="1132" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="978" y="1147" font-size="10.5" fill="#424949">v1</text>
+<rect x="1141" y="1132" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="1146" y="1147" font-size="10.5" fill="#424949">v1</text>
+<rect x="1309" y="1132" width="166" height="34" fill="#E5E8E8" stroke="#FFFFFF"/>
+<text x="1314" y="1147" font-size="10.5" fill="#424949">v1</text>
+<text x="16" y="1196" font-size="12" font-weight="bold" fill="#566573">Legende</text>
+<rect x="16" y="1210" width="26" height="14" fill="#AED6F1" stroke="#98A4AE"/>
+<text x="50" y="1221" font-size="11" fill="#424949">Einrichtungskontakt (EK)</text>
+<rect x="251" y="1210" width="26" height="14" fill="#ABEBC6" stroke="#98A4AE"/>
+<text x="285" y="1221" font-size="11" fill="#424949">Abteilungskontakt (AK)</text>
+<rect x="486" y="1210" width="26" height="14" fill="#F5CBA7" stroke="#98A4AE"/>
+<text x="520" y="1221" font-size="11" fill="#424949">Versorgungsstellenkontakt (VK)</text>
+<rect x="721" y="1210" width="26" height="14" fill="#F9E79F" stroke="#98A4AE"/>
+<text x="755" y="1221" font-size="11" fill="#424949">Kontakt onleave</text>
+<rect x="956" y="1210" width="26" height="14" fill="#E8DAEF" stroke="#98A4AE"/>
+<text x="990" y="1221" font-size="11" fill="#424949">Diagnose provisional</text>
+<rect x="16" y="1234" width="26" height="14" fill="#C39BD3" stroke="#98A4AE"/>
+<text x="50" y="1245" font-size="11" fill="#424949">Diagnose confirmed</text>
+<rect x="251" y="1234" width="26" height="14" fill="#F2F3F4" stroke="#98A4AE"/>
+<text x="285" y="1245" font-size="11" fill="#424949">refuted / inactive</text>
+<rect x="486" y="1234" width="26" height="14" fill="#FAD7A0" stroke="#98A4AE"/>
+<text x="520" y="1245" font-size="11" fill="#424949">Prozedur</text>
+<rect x="721" y="1234" width="26" height="14" fill="#D5D8DC" stroke="#98A4AE"/>
+<text x="755" y="1245" font-size="11" fill="#424949">Account active</text>
+<rect x="956" y="1234" width="26" height="14" fill="url(#hatch)" stroke="#98A4AE"/>
+<text x="990" y="1245" font-size="11" fill="#424949">im Standard nicht abbildbar</text>
+<text x="16" y="1269" font-size="10" fill="#7F8C8D">Helle Farbtöne = Kontakt finished. Spalten sind gleich breit, nicht zeitproportional. Codes sind Beispielcodes.</text>
+</svg>

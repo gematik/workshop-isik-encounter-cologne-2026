@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1632" height="987" viewBox="0 0 1632 987" font-family="Helvetica, Arial, sans-serif">
+<rect width="1632" height="987" fill="#FFFFFF"/>
+<text x="20" y="34" font-size="21" font-weight="bold" fill="#1B2631">Brustzentrum: rund 15 Expertensysteme entlang des Behandlungspfads Mammakarzinom</text>
+<text x="20" y="56" font-size="12.5" fill="#566573">Praxisbeispiel, Rollen statt Produkte · dunkel = erzeugt Kontakt/Ereignis · hell = nutzt bzw. dokumentiert am Kontakt · weiß gestrichelt = extern, ohne Kontaktbezug</text>
+<rect x="566" y="70" width="296" height="812" fill="#FEF9E7" stroke="#F1C40F" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="714" y="86" font-size="12" font-weight="bold" fill="#B7950B" text-anchor="middle">Beispiel 3 (t1–t7)</text>
+<rect x="273" y="96" width="142" height="46" rx="6" fill="#2E75B6"/>
+<text x="344.0" y="115" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Abklärung</text>
+<text x="344.0" y="132" font-size="9.5" fill="#EAF2F8" text-anchor="middle">Bildgebung, Stanzbiopsie</text>
+<rect x="421" y="96" width="142" height="46" rx="6" fill="#2E75B6"/>
+<text x="492.0" y="115" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Tumorkonferenz</text>
+<text x="492.0" y="132" font-size="9.5" fill="#EAF2F8" text-anchor="middle">prätherapeutisch</text>
+<rect x="569" y="96" width="142" height="46" rx="6" fill="#2E75B6"/>
+<text x="640.0" y="115" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Vorbereitung</text>
+<text x="640.0" y="132" font-size="9.5" fill="#EAF2F8" text-anchor="middle">Aufklärung, Markierung</text>
+<rect x="717" y="96" width="142" height="46" rx="6" fill="#2E75B6"/>
+<text x="788.0" y="115" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Stationär</text>
+<text x="788.0" y="132" font-size="9.5" fill="#EAF2F8" text-anchor="middle">Aufnahme bis Entlassung</text>
+<rect x="865" y="96" width="142" height="46" rx="6" fill="#2E75B6"/>
+<text x="936.0" y="115" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Tumorkonferenz</text>
+<text x="936.0" y="132" font-size="9.5" fill="#EAF2F8" text-anchor="middle">postoperativ (R-Status)</text>
+<rect x="1013" y="96" width="142" height="46" rx="6" fill="#2E75B6"/>
+<text x="1084.0" y="115" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Genexpressionstest</text>
+<text x="1084.0" y="132" font-size="9.5" fill="#EAF2F8" text-anchor="middle">extern, am Präparat</text>
+<rect x="1161" y="96" width="142" height="46" rx="6" fill="#2E75B6"/>
+<text x="1232.0" y="115" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Chemotherapie</text>
+<text x="1232.0" y="132" font-size="9.5" fill="#EAF2F8" text-anchor="middle">Zyklen, ambulant</text>
+<rect x="1309" y="96" width="142" height="46" rx="6" fill="#2E75B6"/>
+<text x="1380.0" y="115" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Strahlentherapie</text>
+<text x="1380.0" y="132" font-size="9.5" fill="#EAF2F8" text-anchor="middle">Fraktionen</text>
+<rect x="1457" y="96" width="142" height="46" rx="6" fill="#2E75B6"/>
+<text x="1528.0" y="115" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Nachsorge</text>
+<text x="1528.0" y="132" font-size="9.5" fill="#EAF2F8" text-anchor="middle">Jahre, PROM-Follow-up</text>
+<line x1="270" y1="145" x2="1620" y2="145" stroke="#2C3E50" stroke-width="2"/><path d="M1620,140 L1630,145 L1620,150 z" fill="#2C3E50"/>
+<rect x="0" y="150" width="1632" height="22" fill="#F2F4F4"/><text x="12" y="165" font-size="11.5" font-weight="bold" fill="#566573">Kontaktführung</text>
+<text x="16" y="192" font-size="12.5" fill="#1B2631">KIS / Patientenverwaltung</text>
+<line x1="270" y1="187.0" x2="1602" y2="187.0" stroke="#E5E8E8"/>
+<rect x="274" y="176" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="344.0" y="191" font-size="10" fill="#FFFFFF" text-anchor="middle">amb. Kontakte</text>
+<rect x="570" y="176" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="640.0" y="191" font-size="10" fill="#FFFFFF" text-anchor="middle">prästationär?</text>
+<rect x="718" y="176" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="788.0" y="191" font-size="10" fill="#FFFFFF" text-anchor="middle">EK + AK</text>
+<rect x="1162" y="176" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="1232.0" y="191" font-size="10" fill="#FFFFFF" text-anchor="middle">je Zyklus</text>
+<rect x="1310" y="176" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="1380.0" y="191" font-size="10" fill="#FFFFFF" text-anchor="middle">Serie</text>
+<rect x="1458" y="176" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="1528.0" y="191" font-size="10" fill="#FFFFFF" text-anchor="middle">amb. Kontakte</text>
+<text x="16" y="222" font-size="12.5" fill="#1B2631">Aufrufleitsystem</text>
+<line x1="270" y1="217.0" x2="1602" y2="217.0" stroke="#E5E8E8"/>
+<rect x="274" y="206" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="344.0" y="221" font-size="10" fill="#FFFFFF" text-anchor="middle">Raum + Zeit</text>
+<rect x="570" y="206" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="640.0" y="221" font-size="10" fill="#FFFFFF" text-anchor="middle">Raum + Zeit</text>
+<rect x="1162" y="206" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="1232.0" y="221" font-size="10" fill="#FFFFFF" text-anchor="middle">Raum + Zeit</text>
+<rect x="1458" y="206" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="1528.0" y="221" font-size="10" fill="#FFFFFF" text-anchor="middle">Raum + Zeit</text>
+<text x="16" y="252" font-size="12.5" fill="#1B2631">PDMS (OP, ITS)</text>
+<line x1="270" y1="247.0" x2="1602" y2="247.0" stroke="#E5E8E8"/>
+<rect x="570" y="236" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="640.0" y="251" font-size="10" fill="#1B2631" text-anchor="middle">Prämedikation?</text>
+<rect x="718" y="236" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="788.0" y="251" font-size="10" fill="#FFFFFF" text-anchor="middle">OP-Aufenthalt</text>
+<rect x="0" y="262" width="1632" height="22" fill="#F2F4F4"/><text x="12" y="277" font-size="11.5" font-weight="bold" fill="#566573">Diagnostik</text>
+<text x="16" y="304" font-size="12.5" fill="#1B2631">Radiologie</text>
+<line x1="270" y1="299.0" x2="1602" y2="299.0" stroke="#E5E8E8"/>
+<rect x="274" y="288" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="344.0" y="303" font-size="10" fill="#1B2631" text-anchor="middle">Mammo, Sono, MRT</text>
+<rect x="570" y="288" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="640.0" y="303" font-size="10" fill="#1B2631" text-anchor="middle">Markierung</text>
+<rect x="1458" y="288" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="1528.0" y="303" font-size="10" fill="#1B2631" text-anchor="middle">Kontrollen</text>
+<text x="16" y="334" font-size="12.5" fill="#1B2631">Pathologie</text>
+<line x1="270" y1="329.0" x2="1602" y2="329.0" stroke="#E5E8E8"/>
+<rect x="274" y="318" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="344.0" y="333" font-size="10" fill="#1B2631" text-anchor="middle">Stanze</text>
+<rect x="718" y="318" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="788.0" y="333" font-size="10" fill="#1B2631" text-anchor="middle">Präparat, R1</text>
+<rect x="1014" y="318" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="1084.0" y="333" font-size="10" fill="#1B2631" text-anchor="middle">Präparat versenden</text>
+<text x="16" y="364" font-size="12.5" fill="#1B2631">Labor</text>
+<line x1="270" y1="359.0" x2="1602" y2="359.0" stroke="#E5E8E8"/>
+<rect x="570" y="348" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="640.0" y="363" font-size="10" fill="#1B2631" text-anchor="middle">präop.</text>
+<rect x="718" y="348" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="1162" y="348" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="1232.0" y="363" font-size="10" fill="#1B2631" text-anchor="middle">vor jedem Zyklus</text>
+<text x="16" y="394" font-size="12.5" fill="#1B2631">Portal des Testherstellers</text>
+<line x1="270" y1="389.0" x2="1602" y2="389.0" stroke="#E5E8E8"/>
+<rect x="1014" y="378" width="140" height="22" rx="5" fill="#FFFFFF" stroke="#7F8C8D" stroke-dasharray="4,3"/>
+<text x="1084.0" y="393" font-size="10" fill="#7F8C8D" text-anchor="middle">Auftrag + Befund</text>
+<rect x="0" y="404" width="1632" height="22" fill="#F2F4F4"/><text x="12" y="419" font-size="11.5" font-weight="bold" fill="#566573">Onkologie</text>
+<text x="16" y="446" font-size="12.5" fill="#1B2631">Tumorkonferenz-System</text>
+<line x1="270" y1="441.0" x2="1602" y2="441.0" stroke="#E5E8E8"/>
+<rect x="422" y="430" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="492.0" y="445" font-size="10" fill="#FFFFFF" text-anchor="middle">Fallbesprechung</text>
+<rect x="866" y="430" width="140" height="22" rx="5" fill="#1F4E79" stroke="#FFFFFF"/>
+<text x="936.0" y="445" font-size="10" fill="#FFFFFF" text-anchor="middle">Fallbesprechung</text>
+<text x="16" y="476" font-size="12.5" fill="#1B2631">Tumordokumentation</text>
+<line x1="270" y1="471.0" x2="1602" y2="471.0" stroke="#E5E8E8"/>
+<rect x="274" y="460" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="344.0" y="475" font-size="10" fill="#1B2631" text-anchor="middle">Diagnose</text>
+<rect x="422" y="460" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="718" y="460" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="788.0" y="475" font-size="10" fill="#1B2631" text-anchor="middle">OP, Histo</text>
+<rect x="866" y="460" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="1162" y="460" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="1232.0" y="475" font-size="10" fill="#1B2631" text-anchor="middle">Therapie</text>
+<rect x="1310" y="460" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="1380.0" y="475" font-size="10" fill="#1B2631" text-anchor="middle">Therapie</text>
+<rect x="1458" y="460" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="1528.0" y="475" font-size="10" fill="#1B2631" text-anchor="middle">Verlauf → Register</text>
+<text x="16" y="506" font-size="12.5" fill="#1B2631">QS-Dokumentationssoftware</text>
+<line x1="270" y1="501.0" x2="1602" y2="501.0" stroke="#E5E8E8"/>
+<rect x="274" y="490" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="344.0" y="505" font-size="10" fill="#1B2631" text-anchor="middle">Biopsie zählt mit</text>
+<rect x="718" y="490" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="788.0" y="505" font-size="10" fill="#1B2631" text-anchor="middle">QS Mammachirurgie</text>
+<rect x="0" y="516" width="1632" height="22" fill="#F2F4F4"/><text x="12" y="531" font-size="11.5" font-weight="bold" fill="#566573">Therapie</text>
+<text x="16" y="558" font-size="12.5" fill="#1B2631">Medikationssystem (AMTS)</text>
+<line x1="270" y1="553.0" x2="1602" y2="553.0" stroke="#E5E8E8"/>
+<rect x="718" y="542" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="788.0" y="557" font-size="10" fill="#1B2631" text-anchor="middle">stationär</text>
+<text x="16" y="588" font-size="12.5" fill="#1B2631">Zytostatika-System</text>
+<line x1="270" y1="583.0" x2="1602" y2="583.0" stroke="#E5E8E8"/>
+<rect x="1162" y="572" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="1232.0" y="587" font-size="10" fill="#1B2631" text-anchor="middle">Anforderung, Gabe</text>
+<text x="16" y="618" font-size="12.5" fill="#1B2631">Strahlentherapie-System</text>
+<line x1="270" y1="613.0" x2="1602" y2="613.0" stroke="#E5E8E8"/>
+<rect x="1310" y="602" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="1380.0" y="617" font-size="10" fill="#1B2631" text-anchor="middle">Plan, Fraktionen</text>
+<rect x="0" y="628" width="1632" height="22" fill="#F2F4F4"/><text x="12" y="643" font-size="11.5" font-weight="bold" fill="#566573">Patient</text>
+<text x="16" y="670" font-size="12.5" fill="#1B2631">PROM-Plattform</text>
+<line x1="270" y1="665.0" x2="1602" y2="665.0" stroke="#E5E8E8"/>
+<rect x="570" y="654" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="640.0" y="669" font-size="10" fill="#1B2631" text-anchor="middle">Baseline</text>
+<rect x="718" y="654" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="788.0" y="669" font-size="10" fill="#1B2631" text-anchor="middle">nach OP, Entlassung</text>
+<rect x="1162" y="654" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="1458" y="654" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="1528.0" y="669" font-size="10" fill="#1B2631" text-anchor="middle">Follow-up</text>
+<rect x="0" y="680" width="1632" height="22" fill="#F2F4F4"/><text x="12" y="695" font-size="11.5" font-weight="bold" fill="#566573">Querschnitt</text>
+<text x="16" y="722" font-size="12.5" fill="#1B2631">Archiv- und Viewer-System</text>
+<line x1="270" y1="717.0" x2="1602" y2="717.0" stroke="#E5E8E8"/>
+<rect x="274" y="706" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="422" y="706" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="570" y="706" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="718" y="706" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="866" y="706" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="1014" y="706" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="1162" y="706" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="1310" y="706" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<rect x="1458" y="706" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="16" y="752" font-size="12.5" fill="#1B2631">ePA-Anbindung</text>
+<line x1="270" y1="747.0" x2="1602" y2="747.0" stroke="#E5E8E8"/>
+<rect x="718" y="736" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="788.0" y="751" font-size="10" fill="#1B2631" text-anchor="middle">Entlassbrief</text>
+<rect x="1458" y="736" width="140" height="22" rx="5" fill="#BDD7EE" stroke="#FFFFFF"/>
+<text x="1528.0" y="751" font-size="10" fill="#1B2631" text-anchor="middle">Befunde</text>
+<text x="16" y="792" font-size="12.5" font-weight="bold" fill="#1B2631">Kontakte (MII-Logik)</text>
+<text x="344.0" y="792" font-size="10.5" fill="#424949" text-anchor="middle">amb. EK/AK, VK je Raum</text>
+<text x="492.0" y="792" font-size="10.5" fill="#424949" text-anchor="middle">– (ohne Patientin)</text>
+<text x="640.0" y="792" font-size="10.5" fill="#424949" text-anchor="middle">prästat. oder VK</text>
+<text x="788.0" y="792" font-size="10.5" fill="#424949" text-anchor="middle">EK + AK + VK OP</text>
+<text x="936.0" y="792" font-size="10.5" fill="#424949" text-anchor="middle">– (ohne Patientin)</text>
+<text x="1084.0" y="792" font-size="10.5" fill="#424949" text-anchor="middle">– (extern)</text>
+<text x="1232.0" y="792" font-size="10.5" fill="#424949" text-anchor="middle">Serie amb. EK</text>
+<text x="1380.0" y="792" font-size="10.5" fill="#424949" text-anchor="middle">Serie (Fraktionen)</text>
+<text x="1528.0" y="792" font-size="10.5" fill="#424949" text-anchor="middle">amb. EK über Jahre</text>
+<rect x="718" y="810" width="140" height="26" rx="6" fill="#AED6F1" stroke="#2E75B6" stroke-width="2"/>
+<text x="872" y="827" font-size="11.5" fill="#2E75B6" font-weight="bold">stationärer Aufenthalt = EK, Abrechnungsfall</text>
+<rect x="718" y="844" width="140" height="26" rx="6" fill="#ABEBC6" stroke="#27AE60" stroke-width="2"/>
+<text x="872" y="861" font-size="11.5" fill="#27AE60" font-weight="bold">ISiK 6: nur Abteilungskontakte</text>
+<rect x="274" y="878" width="1324" height="26" rx="6" fill="#FDEDEC" stroke="#C0392B" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="284" y="895" font-size="11.5" fill="#C0392B" font-weight="bold">Behandlungsepisode Mammakarzinom (EpisodeOfCare) – weder in ISiK noch in MII abgebildet; gebraucht von Tumordoku, QS, Tumorkonferenz, PROM, Portal</text>
+<text x="16" y="922" font-size="12" fill="#424949">• Der stationäre Aufenthalt ist ein Ausschnitt; die meisten Kontakte sind ambulant, in Serien oder ohne Patientin.</text>
+<text x="16" y="941" font-size="12" fill="#424949">• Das Aufrufleitsystem kennt Raum und Zeit, also Versorgungsstellenkontakte. In ISiK gibt es dafür kein Ziel (A5, A11).</text>
+<text x="16" y="960" font-size="12" fill="#424949">• Tumorkonferenzen und der externe Gentest haben keinen Kontaktbezug; Zytostatika laufen über viele Kontakte (A13).</text>
+</svg>

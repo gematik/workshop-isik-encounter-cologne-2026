@@ -1,0 +1,547 @@
+{
+  "resourceType": "Bundle",
+  "type": "searchset",
+  "timestamp": "2026-11-04T11:00:00+01:00",
+  "total": 3,
+  "link": [
+    {
+      "relation": "self",
+      "url": "https://kis.klinikum-beispielstadt.de/fhir/Condition?encounter=Encounter/ak-2,Encounter/ak-3&_include=Condition:encounter"
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Condition/cond-tb-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-tb-1",
+        "meta": {
+          "versionId": "2",
+          "lastUpdated": "2026-11-04T11:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKDiagnose"
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "refuted"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+              "version": "2026",
+              "code": "A16.2",
+              "display": "Lungentuberkulose ohne Angabe einer bakteriologischen, molekularbiologischen oder histologischen Sicherung"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "encounter": {
+          "reference": "Encounter/ak-2"
+        },
+        "recordedDate": "2026-11-02T17:30:00+01:00"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Condition/cond-tb-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-tb-2",
+        "meta": {
+          "versionId": "2",
+          "lastUpdated": "2026-11-04T11:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKDiagnose"
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "refuted"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+              "version": "2026",
+              "code": "Z20.1",
+              "display": "Kontakt mit und Exposition gegenüber Tuberkulose"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-2"
+        },
+        "encounter": {
+          "reference": "Encounter/ak-3"
+        },
+        "recordedDate": "2026-11-02T17:30:00+01:00"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Condition/cond-pneu",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-pneu",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-04T11:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKDiagnose"
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+              "version": "2026",
+              "code": "J18.9",
+              "display": "Pneumonie, nicht näher bezeichnet"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "encounter": {
+          "reference": "Encounter/ak-2"
+        },
+        "recordedDate": "2026-11-04T11:00:00+01:00"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Encounter/ak-2",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "ak-2",
+        "meta": {
+          "versionId": "2",
+          "lastUpdated": "2026-11-04T11:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKKontaktGesundheitseinrichtung"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://fhir.de/StructureDefinition/Aufnahmegrund",
+            "extension": [
+              {
+                "url": "ErsteUndZweiteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle",
+                  "code": "01"
+                }
+              },
+              {
+                "url": "DritteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundDritteStelle",
+                  "code": "0"
+                }
+              },
+              {
+                "url": "VierteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundVierteStelle",
+                  "code": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "VN"
+                }
+              ]
+            },
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/aufnahmenummer",
+            "value": "A-26-1730"
+          }
+        ],
+        "status": "in-progress",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "IMP"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/Kontaktebene",
+                "code": "abteilungskontakt",
+                "display": "Abteilungskontakt"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/kontaktart-de",
+                "code": "normalstationaer",
+                "display": "Normalstationär"
+              }
+            ]
+          }
+        ],
+        "serviceType": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel",
+              "code": "0100",
+              "display": "Innere Medizin"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "period": {
+          "start": "2026-11-02T17:30:00+01:00"
+        },
+        "diagnosis": [
+          {
+            "condition": {
+              "reference": "Condition/cond-tb-1"
+            },
+            "use": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/KontaktDiagnoseProzedur",
+                  "code": "referral-diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "condition": {
+              "reference": "Condition/cond-pneu"
+            },
+            "use": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/KontaktDiagnoseProzedur",
+                  "code": "treatment-diagnosis"
+                }
+              ]
+            }
+          }
+        ],
+        "account": [
+          {
+            "reference": "Account/acc-2",
+            "identifier": {
+              "system": "https://fhir.klinikum-beispielstadt.de/sid/abrechnungsnummer",
+              "value": "F-2026-17300"
+            }
+          }
+        ],
+        "hospitalization": {
+          "admitSource": {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/dgkev/Aufnahmeanlass",
+                "code": "E"
+              }
+            ]
+          }
+        },
+        "location": [
+          {
+            "location": {
+              "reference": "Location/loc-iso",
+              "identifier": {
+                "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+                "value": "ISO"
+              },
+              "display": "Isolierstation"
+            },
+            "status": "active",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "wa"
+                }
+              ]
+            }
+          },
+          {
+            "location": {
+              "reference": "Location/loc-iso-01",
+              "identifier": {
+                "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+                "value": "ISO-01"
+              },
+              "display": "Isolierzimmer 1"
+            },
+            "status": "active",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "ro"
+                }
+              ]
+            }
+          }
+        ],
+        "serviceProvider": {
+          "reference": "Organization/org-a-0100",
+          "identifier": {
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/abteilung",
+            "value": "0100"
+          },
+          "display": "Innere Medizin"
+        }
+      },
+      "search": {
+        "mode": "include"
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Encounter/ak-3",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "ak-3",
+        "meta": {
+          "versionId": "2",
+          "lastUpdated": "2026-11-04T11:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKKontaktGesundheitseinrichtung"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://fhir.de/StructureDefinition/Aufnahmegrund",
+            "extension": [
+              {
+                "url": "ErsteUndZweiteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle",
+                  "code": "01"
+                }
+              },
+              {
+                "url": "DritteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundDritteStelle",
+                  "code": "0"
+                }
+              },
+              {
+                "url": "VierteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundVierteStelle",
+                  "code": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "VN"
+                }
+              ]
+            },
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/aufnahmenummer",
+            "value": "A-26-1731"
+          }
+        ],
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "IMP"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/Kontaktebene",
+                "code": "abteilungskontakt",
+                "display": "Abteilungskontakt"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/kontaktart-de",
+                "code": "normalstationaer",
+                "display": "Normalstationär"
+              }
+            ]
+          }
+        ],
+        "serviceType": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel",
+              "code": "0100",
+              "display": "Innere Medizin"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-2"
+        },
+        "period": {
+          "start": "2026-11-02T17:30:00+01:00",
+          "end": "2026-11-04T11:00:00+01:00"
+        },
+        "diagnosis": [
+          {
+            "condition": {
+              "reference": "Condition/cond-tb-2"
+            },
+            "use": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/KontaktDiagnoseProzedur",
+                  "code": "referral-diagnosis"
+                }
+              ]
+            }
+          }
+        ],
+        "account": [
+          {
+            "reference": "Account/acc-3",
+            "identifier": {
+              "system": "https://fhir.klinikum-beispielstadt.de/sid/abrechnungsnummer",
+              "value": "F-2026-17310"
+            }
+          }
+        ],
+        "hospitalization": {
+          "admitSource": {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/dgkev/Aufnahmeanlass",
+                "code": "E"
+              }
+            ]
+          },
+          "dischargeDisposition": {
+            "extension": [
+              {
+                "url": "http://fhir.de/StructureDefinition/Entlassungsgrund",
+                "extension": [
+                  {
+                    "url": "ErsteUndZweiteStelle",
+                    "valueCoding": {
+                      "system": "http://fhir.de/CodeSystem/dkgev/EntlassungsgrundErsteUndZweiteStelle",
+                      "code": "01"
+                    }
+                  },
+                  {
+                    "url": "DritteStelle",
+                    "valueCoding": {
+                      "system": "http://fhir.de/CodeSystem/dkgev/EntlassungsgrundDritteStelle",
+                      "code": "1"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "location": [
+          {
+            "location": {
+              "reference": "Location/loc-iso",
+              "identifier": {
+                "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+                "value": "ISO"
+              },
+              "display": "Isolierstation"
+            },
+            "status": "completed",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "wa"
+                }
+              ]
+            }
+          },
+          {
+            "location": {
+              "reference": "Location/loc-iso-02",
+              "identifier": {
+                "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+                "value": "ISO-02"
+              },
+              "display": "Isolierzimmer 2"
+            },
+            "status": "completed",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "ro"
+                }
+              ]
+            }
+          }
+        ],
+        "serviceProvider": {
+          "reference": "Organization/org-a-0100",
+          "identifier": {
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/abteilung",
+            "value": "0100"
+          },
+          "display": "Innere Medizin"
+        }
+      },
+      "search": {
+        "mode": "include"
+      }
+    }
+  ]
+}

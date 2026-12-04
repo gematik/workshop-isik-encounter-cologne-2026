@@ -1,0 +1,918 @@
+{
+  "resourceType": "Bundle",
+  "id": "beispiel-2-isik-t03",
+  "meta": {
+    "lastUpdated": "2026-11-12T02:40:00+01:00"
+  },
+  "type": "collection",
+  "timestamp": "2026-11-12T02:40:00+01:00",
+  "entry": [
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Patient/pat-a",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-a",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKPatient"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR"
+                }
+              ]
+            },
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/patientennummer",
+            "value": "P-200001"
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+                  "code": "KVZ10"
+                }
+              ]
+            },
+            "system": "http://fhir.de/sid/gkv/kvid-10",
+            "value": "Z310411315"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Beispiel",
+            "given": [
+              "Karl"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1941-02-03"
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Coverage/cov-a",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-a",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKVersicherungsverhaeltnisGesetzlich"
+          ]
+        },
+        "status": "active",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/versicherungsart-de-basis",
+              "code": "GKV"
+            }
+          ]
+        },
+        "beneficiary": {
+          "reference": "Patient/pat-a"
+        },
+        "payor": [
+          {
+            "display": "Techniker Krankenkasse",
+            "identifier": {
+              "system": "http://fhir.de/sid/arge-ik/iknr",
+              "value": "101575519"
+            }
+          }
+        ],
+        "subscriber": {
+          "identifier": {
+            "system": "http://fhir.de/sid/gkv/kvid-10",
+            "value": "Z310411315"
+          }
+        }
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Account/acc-a",
+      "resource": {
+        "resourceType": "Account",
+        "id": "acc-a",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKAbrechnungsfall"
+          ]
+        },
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "AN"
+                }
+              ]
+            },
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/abrechnungsnummer",
+            "value": "F-2026-61000"
+          }
+        ],
+        "status": "active",
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+              "code": "IMP"
+            }
+          ]
+        },
+        "subject": [
+          {
+            "reference": "Patient/pat-a"
+          }
+        ],
+        "coverage": [
+          {
+            "extension": [
+              {
+                "url": "http://fhir.de/StructureDefinition/ExtensionAbrechnungsart",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/Abrechnungsart",
+                  "code": "DRG"
+                }
+              }
+            ],
+            "coverage": {
+              "reference": "Coverage/cov-a"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Encounter/ak-a",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "ak-a",
+        "meta": {
+          "versionId": "3",
+          "lastUpdated": "2026-11-12T02:40:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKKontaktGesundheitseinrichtung"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://fhir.de/StructureDefinition/Aufnahmegrund",
+            "extension": [
+              {
+                "url": "ErsteUndZweiteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle",
+                  "code": "01"
+                }
+              },
+              {
+                "url": "DritteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundDritteStelle",
+                  "code": "0"
+                }
+              },
+              {
+                "url": "VierteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundVierteStelle",
+                  "code": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "VN"
+                }
+              ]
+            },
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/aufnahmenummer",
+            "value": "A-26-6100"
+          }
+        ],
+        "status": "onleave",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "IMP"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/Kontaktebene",
+                "code": "abteilungskontakt",
+                "display": "Abteilungskontakt"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/kontaktart-de",
+                "code": "normalstationaer",
+                "display": "Normalstationär"
+              }
+            ]
+          }
+        ],
+        "serviceType": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel",
+              "code": "0400",
+              "display": "Nephrologie"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-a"
+        },
+        "period": {
+          "start": "2026-11-09T10:00:00+01:00"
+        },
+        "diagnosis": [
+          {
+            "condition": {
+              "reference": "Condition/cond-ckd"
+            },
+            "use": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/KontaktDiagnoseProzedur",
+                  "code": "referral-diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "condition": {
+              "reference": "Condition/cond-ckd"
+            },
+            "use": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/KontaktDiagnoseProzedur",
+                  "code": "treatment-diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "condition": {
+              "reference": "Condition/cond-ich"
+            },
+            "use": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/KontaktDiagnoseProzedur",
+                  "code": "treatment-diagnosis"
+                }
+              ]
+            }
+          }
+        ],
+        "account": [
+          {
+            "reference": "Account/acc-a",
+            "identifier": {
+              "system": "https://fhir.klinikum-beispielstadt.de/sid/abrechnungsnummer",
+              "value": "F-2026-61000"
+            }
+          }
+        ],
+        "hospitalization": {
+          "admitSource": {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/dgkev/Aufnahmeanlass",
+                "code": "E"
+              }
+            ]
+          }
+        },
+        "location": [
+          {
+            "location": {
+              "reference": "Location/loc-nep-2",
+              "identifier": {
+                "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+                "value": "NEP-2"
+              },
+              "display": "Nephrologie Station 2"
+            },
+            "status": "reserved",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "wa"
+                }
+              ]
+            }
+          },
+          {
+            "location": {
+              "reference": "Location/loc-nep-2-07",
+              "identifier": {
+                "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+                "value": "NEP-2-07"
+              },
+              "display": "Zimmer 2.07"
+            },
+            "status": "reserved",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "ro"
+                }
+              ]
+            }
+          },
+          {
+            "location": {
+              "reference": "Location/loc-nep-2-07-b",
+              "identifier": {
+                "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+                "value": "NEP-2-07-B"
+              },
+              "display": "Bett 2.07 B"
+            },
+            "status": "reserved",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "bd"
+                }
+              ]
+            }
+          }
+        ],
+        "serviceProvider": {
+          "reference": "Organization/org-a-0400",
+          "identifier": {
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/abteilung",
+            "value": "0400"
+          },
+          "display": "Nephrologie"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Condition/cond-ckd",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-ckd",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKDiagnose"
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+              "version": "2026",
+              "code": "N18.4",
+              "display": "Chronische Nierenkrankheit, Stadium 4"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-a"
+        },
+        "encounter": {
+          "reference": "Encounter/ak-a"
+        },
+        "recordedDate": "2026-11-09T10:00:00+01:00"
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Condition/cond-ich",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-ich",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-12T02:10:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKDiagnose"
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "provisional"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+              "version": "2026",
+              "code": "S06.9",
+              "display": "Intrakranielle Verletzung, nicht näher bezeichnet"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-a"
+        },
+        "encounter": {
+          "reference": "Encounter/ak-a"
+        },
+        "recordedDate": "2026-11-12T02:10:00+01:00"
+      }
+    },
+    {
+      "fullUrl": "https://kis.kh-nachbarort.de/fhir/Patient/pat-b",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-b",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-12T02:40:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKPatient"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR"
+                }
+              ]
+            },
+            "system": "https://fhir.kh-nachbarort.de/sid/patientennummer",
+            "value": "P-900077"
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+                  "code": "KVZ10"
+                }
+              ]
+            },
+            "system": "http://fhir.de/sid/gkv/kvid-10",
+            "value": "Z310411315"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Beispiel",
+            "given": [
+              "Karl"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1941-02-03"
+      }
+    },
+    {
+      "fullUrl": "https://kis.kh-nachbarort.de/fhir/Coverage/cov-b",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "cov-b",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-12T02:40:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKVersicherungsverhaeltnisSelbstzahler"
+          ]
+        },
+        "status": "active",
+        "type": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/versicherungsart-de-basis",
+              "code": "SEL"
+            }
+          ]
+        },
+        "beneficiary": {
+          "reference": "Patient/pat-b"
+        },
+        "payor": [
+          {
+            "display": "Klinikum Beispielstadt",
+            "identifier": {
+              "system": "http://fhir.de/sid/arge-ik/iknr",
+              "value": "260500001"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://kis.kh-nachbarort.de/fhir/Account/acc-b",
+      "resource": {
+        "resourceType": "Account",
+        "id": "acc-b",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-12T02:40:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKAbrechnungsfall"
+          ]
+        },
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "AN"
+                }
+              ]
+            },
+            "system": "https://fhir.kh-nachbarort.de/sid/abrechnungsnummer",
+            "value": "F-B-2026-0042"
+          }
+        ],
+        "status": "active",
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+              "code": "AMB"
+            }
+          ]
+        },
+        "subject": [
+          {
+            "reference": "Patient/pat-b"
+          }
+        ],
+        "coverage": [
+          {
+            "extension": [
+              {
+                "url": "http://fhir.de/StructureDefinition/ExtensionAbrechnungsart",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/Abrechnungsart",
+                  "code": "KEK"
+                }
+              }
+            ],
+            "coverage": {
+              "reference": "Coverage/cov-b"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://kis.kh-nachbarort.de/fhir/Encounter/ak-b",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "ak-b",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-12T02:40:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKKontaktGesundheitseinrichtung"
+          ]
+        },
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "VN"
+                }
+              ]
+            },
+            "system": "https://fhir.kh-nachbarort.de/sid/aufnahmenummer",
+            "value": "B-26-0042"
+          }
+        ],
+        "status": "in-progress",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/Kontaktebene",
+                "code": "abteilungskontakt",
+                "display": "Abteilungskontakt"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/kontaktart-de",
+                "code": "ub",
+                "display": "Untersuchung und Behandlung"
+              }
+            ]
+          }
+        ],
+        "serviceType": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel-erweitert",
+              "code": "3751",
+              "display": "Radiologie"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-b"
+        },
+        "period": {
+          "start": "2026-11-12T02:40:00+01:00"
+        },
+        "account": [
+          {
+            "reference": "Account/acc-b",
+            "identifier": {
+              "system": "https://fhir.kh-nachbarort.de/sid/abrechnungsnummer",
+              "value": "F-B-2026-0042"
+            }
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "reference": "Location/loc-b-ct",
+              "identifier": {
+                "system": "https://fhir.kh-nachbarort.de/sid/standort",
+                "value": "B-CT"
+              },
+              "display": "CT KH B"
+            },
+            "status": "active",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "wa"
+                }
+              ]
+            }
+          }
+        ],
+        "serviceProvider": {
+          "reference": "Organization/org-b-3751",
+          "identifier": {
+            "system": "https://fhir.kh-nachbarort.de/sid/abteilung",
+            "value": "3751"
+          },
+          "display": "Radiologie"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Location/loc-nep-2",
+      "resource": {
+        "resourceType": "Location",
+        "id": "loc-nep-2",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKStandort"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+            "value": "NEP-2"
+          }
+        ],
+        "status": "active",
+        "name": "Nephrologie Station 2",
+        "mode": "instance",
+        "physicalType": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+              "code": "wa"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Location/loc-nep-2-07",
+      "resource": {
+        "resourceType": "Location",
+        "id": "loc-nep-2-07",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKStandort"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+            "value": "NEP-2-07"
+          }
+        ],
+        "status": "active",
+        "name": "Zimmer 2.07",
+        "mode": "instance",
+        "physicalType": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+              "code": "ro"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Location/loc-nep-2-07-b",
+      "resource": {
+        "resourceType": "Location",
+        "id": "loc-nep-2-07-b",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKStandort"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+            "value": "NEP-2-07-B"
+          }
+        ],
+        "status": "active",
+        "name": "Bett 2.07 B",
+        "mode": "instance",
+        "physicalType": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+              "code": "bd"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Organization/org-a-0400",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "org-a-0400",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKOrganisationFachabteilung"
+          ]
+        },
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "225746001"
+                }
+              ]
+            },
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/abteilung",
+            "value": "0400"
+          }
+        ],
+        "active": true,
+        "name": "Nephrologie"
+      }
+    },
+    {
+      "fullUrl": "https://kis.kh-nachbarort.de/fhir/Location/loc-b-ct",
+      "resource": {
+        "resourceType": "Location",
+        "id": "loc-b-ct",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-12T02:40:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKStandort"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://fhir.kh-nachbarort.de/sid/standort",
+            "value": "B-CT"
+          }
+        ],
+        "status": "active",
+        "name": "CT KH B",
+        "mode": "instance",
+        "physicalType": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+              "code": "wa"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://kis.kh-nachbarort.de/fhir/Organization/org-b-3751",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "org-b-3751",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-12T02:40:00+01:00",
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKOrganisationFachabteilung"
+          ]
+        },
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "225746001"
+                }
+              ]
+            },
+            "system": "https://fhir.kh-nachbarort.de/sid/abteilung",
+            "value": "3751"
+          }
+        ],
+        "active": true,
+        "name": "Radiologie"
+      }
+    }
+  ]
+}

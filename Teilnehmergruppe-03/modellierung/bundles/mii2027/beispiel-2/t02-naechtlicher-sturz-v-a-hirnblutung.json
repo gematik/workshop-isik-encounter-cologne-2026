@@ -1,0 +1,438 @@
+{
+  "resourceType": "Bundle",
+  "id": "beispiel-2-mii-t02",
+  "meta": {
+    "lastUpdated": "2026-11-12T02:10:00+01:00"
+  },
+  "type": "collection",
+  "timestamp": "2026-11-12T02:10:00+01:00",
+  "entry": [
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Patient/pat-a",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-a",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR"
+                }
+              ]
+            },
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/patientennummer",
+            "value": "P-200001"
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+                  "code": "KVZ10"
+                }
+              ]
+            },
+            "system": "http://fhir.de/sid/gkv/kvid-10",
+            "value": "Z310411315",
+            "assigner": {
+              "identifier": {
+                "use": "official",
+                "system": "http://fhir.de/sid/arge-ik/iknr",
+                "value": "101575519"
+              }
+            }
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "family": "Beispiel",
+            "given": [
+              "Karl"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1941-02-03"
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Encounter/ek-a",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "ek-a",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://fhir.de/StructureDefinition/Aufnahmegrund",
+            "extension": [
+              {
+                "url": "ErsteUndZweiteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle",
+                  "code": "01"
+                }
+              },
+              {
+                "url": "DritteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundDritteStelle",
+                  "code": "0"
+                }
+              },
+              {
+                "url": "VierteStelle",
+                "valueCoding": {
+                  "system": "http://fhir.de/CodeSystem/dkgev/AufnahmegrundVierteStelle",
+                  "code": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "VN"
+                }
+              ]
+            },
+            "system": "https://fhir.klinikum-beispielstadt.de/sid/aufnahmenummer",
+            "value": "A-26-6100"
+          }
+        ],
+        "status": "in-progress",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "IMP"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/Kontaktebene",
+                "code": "einrichtungskontakt",
+                "display": "Einrichtungskontakt"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/kontaktart-de",
+                "code": "normalstationaer",
+                "display": "Normalstationär"
+              }
+            ]
+          }
+        ],
+        "subject": {
+          "reference": "Patient/pat-a"
+        },
+        "period": {
+          "start": "2026-11-09T10:00:00+01:00"
+        },
+        "account": [
+          {
+            "identifier": {
+              "system": "https://fhir.klinikum-beispielstadt.de/sid/abrechnungsnummer",
+              "value": "F-2026-61000"
+            }
+          }
+        ],
+        "hospitalization": {
+          "admitSource": {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/dgkev/Aufnahmeanlass",
+                "code": "E"
+              }
+            ]
+          }
+        },
+        "serviceProvider": {
+          "identifier": {
+            "system": "http://fhir.de/sid/arge-ik/iknr",
+            "value": "260500001"
+          },
+          "display": "Klinikum Beispielstadt"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Encounter/ak-a",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "ak-a",
+        "meta": {
+          "versionId": "2",
+          "lastUpdated": "2026-11-12T02:10:00+01:00",
+          "profile": [
+            "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung"
+          ]
+        },
+        "status": "in-progress",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "IMP"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/Kontaktebene",
+                "code": "abteilungskontakt",
+                "display": "Abteilungskontakt"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/kontaktart-de",
+                "code": "normalstationaer",
+                "display": "Normalstationär"
+              }
+            ]
+          }
+        ],
+        "serviceType": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel",
+              "code": "0400",
+              "display": "Nephrologie"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-a"
+        },
+        "period": {
+          "start": "2026-11-09T10:00:00+01:00"
+        },
+        "diagnosis": [
+          {
+            "condition": {
+              "reference": "Condition/cond-ckd"
+            },
+            "use": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/KontaktDiagnoseProzedur",
+                  "code": "referral-diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "condition": {
+              "reference": "Condition/cond-ckd"
+            },
+            "use": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/KontaktDiagnoseProzedur",
+                  "code": "treatment-diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "condition": {
+              "reference": "Condition/cond-ich"
+            },
+            "use": {
+              "coding": [
+                {
+                  "system": "http://fhir.de/CodeSystem/KontaktDiagnoseProzedur",
+                  "code": "treatment-diagnosis"
+                }
+              ]
+            }
+          }
+        ],
+        "location": [
+          {
+            "location": {
+              "identifier": {
+                "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+                "value": "NEP-2"
+              },
+              "display": "Nephrologie Station 2"
+            },
+            "status": "active",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "wa"
+                }
+              ]
+            }
+          },
+          {
+            "location": {
+              "identifier": {
+                "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+                "value": "NEP-2-07"
+              },
+              "display": "Zimmer 2.07"
+            },
+            "status": "active",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "ro"
+                }
+              ]
+            }
+          },
+          {
+            "location": {
+              "identifier": {
+                "system": "https://fhir.klinikum-beispielstadt.de/sid/standort",
+                "value": "NEP-2-07-B"
+              },
+              "display": "Bett 2.07 B"
+            },
+            "status": "active",
+            "physicalType": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+                  "code": "bd"
+                }
+              ]
+            }
+          }
+        ],
+        "serviceProvider": {
+          "identifier": {
+            "system": "http://fhir.de/sid/arge-ik/iknr",
+            "value": "260500001"
+          },
+          "display": "Klinikum Beispielstadt"
+        },
+        "partOf": {
+          "reference": "Encounter/ek-a"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Condition/cond-ckd",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-ckd",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-09T10:00:00+01:00",
+          "profile": [
+            "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose"
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+              "version": "2026",
+              "code": "N18.4",
+              "display": "Chronische Nierenkrankheit, Stadium 4"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-a"
+        },
+        "encounter": {
+          "reference": "Encounter/ak-a"
+        },
+        "recordedDate": "2026-11-09T10:00:00+01:00"
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Condition/cond-ich",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-ich",
+        "meta": {
+          "versionId": "1",
+          "lastUpdated": "2026-11-12T02:10:00+01:00",
+          "profile": [
+            "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose"
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "provisional"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+              "version": "2026",
+              "code": "S06.9",
+              "display": "Intrakranielle Verletzung, nicht näher bezeichnet"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/pat-a"
+        },
+        "encounter": {
+          "reference": "Encounter/ak-a"
+        },
+        "recordedDate": "2026-11-12T02:10:00+01:00"
+      }
+    }
+  ]
+}

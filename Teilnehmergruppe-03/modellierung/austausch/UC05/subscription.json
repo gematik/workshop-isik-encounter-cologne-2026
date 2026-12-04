@@ -1,0 +1,33 @@
+{
+  "resourceType": "Subscription",
+  "id": "sub-UC05",
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/isik/StructureDefinition/ISiKSubscription"
+    ]
+  },
+  "status": "active",
+  "reason": "Anwendungsfall UC05",
+  "criteria": "https://gematik.de/fhir/isik/SubscriptionTopic/Resource/Encounter",
+  "_criteria": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/uv/subscriptions-backport/StructureDefinition/backport-filter-criteria",
+        "valueString": "Encounter?patient=Patient/pat-a"
+      }
+    ]
+  },
+  "channel": {
+    "type": "rest-hook",
+    "endpoint": "https://uc05.subsystem.de/fhir/notify",
+    "payload": "application/fhir+json",
+    "_payload": {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/uv/subscriptions-backport/StructureDefinition/backport-payload-content",
+          "valueCode": "id-only"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "resourceType": "Bundle",
+  "id": "UC06b-notification-1",
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/isik/StructureDefinition/ISiKSubscriptionNotification"
+    ]
+  },
+  "type": "history",
+  "timestamp": "2026-11-16T07:30:00+01:00",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:00000000-0000-4000-8000-000000000001",
+      "resource": {
+        "resourceType": "Parameters",
+        "id": "UC06b-status-1",
+        "meta": {
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKSubscriptionStatus"
+          ]
+        },
+        "parameter": [
+          {
+            "name": "subscription",
+            "valueReference": {
+              "reference": "https://kis.klinikum-beispielstadt.de/fhir/Subscription/sub-UC06b"
+            }
+          },
+          {
+            "name": "topic",
+            "valueCanonical": "https://gematik.de/fhir/isik/SubscriptionTopic/Resource/Encounter"
+          },
+          {
+            "name": "status",
+            "valueCode": "active"
+          },
+          {
+            "name": "type",
+            "valueCode": "event-notification"
+          },
+          {
+            "name": "events-since-subscription-start",
+            "valueString": "1"
+          },
+          {
+            "name": "notification-event",
+            "part": [
+              {
+                "name": "event-number",
+                "valueString": "1"
+              },
+              {
+                "name": "timestamp",
+                "valueInstant": "2026-11-16T07:30:00+01:00"
+              },
+              {
+                "name": "focus",
+                "valueReference": {
+                  "reference": "https://kis.klinikum-beispielstadt.de/fhir/Encounter/ak-3"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "GET",
+        "url": "https://kis.klinikum-beispielstadt.de/fhir/Subscription/sub-UC06b/$status"
+      },
+      "response": {
+        "status": "200"
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Encounter/ak-3",
+      "request": {
+        "method": "POST",
+        "url": "Encounter/ak-3"
+      },
+      "response": {
+        "status": "201"
+      }
+    }
+  ]
+}

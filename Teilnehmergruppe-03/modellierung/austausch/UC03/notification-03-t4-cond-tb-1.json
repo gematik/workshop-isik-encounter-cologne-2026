@@ -1,0 +1,85 @@
+{
+  "resourceType": "Bundle",
+  "id": "UC03-notification-3",
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/isik/StructureDefinition/ISiKSubscriptionNotification"
+    ]
+  },
+  "type": "history",
+  "timestamp": "2026-11-04T11:00:00+01:00",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:00000000-0000-4000-8000-000000000003",
+      "resource": {
+        "resourceType": "Parameters",
+        "id": "UC03-status-3",
+        "meta": {
+          "profile": [
+            "https://gematik.de/fhir/isik/StructureDefinition/ISiKSubscriptionStatus"
+          ]
+        },
+        "parameter": [
+          {
+            "name": "subscription",
+            "valueReference": {
+              "reference": "https://kis.klinikum-beispielstadt.de/fhir/Subscription/sub-UC03"
+            }
+          },
+          {
+            "name": "topic",
+            "valueCanonical": "https://gematik.de/fhir/isik/SubscriptionTopic/Resource/Condition"
+          },
+          {
+            "name": "status",
+            "valueCode": "active"
+          },
+          {
+            "name": "type",
+            "valueCode": "event-notification"
+          },
+          {
+            "name": "events-since-subscription-start",
+            "valueString": "3"
+          },
+          {
+            "name": "notification-event",
+            "part": [
+              {
+                "name": "event-number",
+                "valueString": "3"
+              },
+              {
+                "name": "timestamp",
+                "valueInstant": "2026-11-04T11:00:00+01:00"
+              },
+              {
+                "name": "focus",
+                "valueReference": {
+                  "reference": "https://kis.klinikum-beispielstadt.de/fhir/Condition/cond-tb-1"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "GET",
+        "url": "https://kis.klinikum-beispielstadt.de/fhir/Subscription/sub-UC03/$status"
+      },
+      "response": {
+        "status": "200"
+      }
+    },
+    {
+      "fullUrl": "https://kis.klinikum-beispielstadt.de/fhir/Condition/cond-tb-1",
+      "request": {
+        "method": "PUT",
+        "url": "Condition/cond-tb-1"
+      },
+      "response": {
+        "status": "200"
+      }
+    }
+  ]
+}

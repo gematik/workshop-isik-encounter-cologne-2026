@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1180" viewBox="0 0 1560 1180" font-family="Helvetica, Arial, sans-serif">
+<rect width="1560" height="1180" fill="#FFFFFF"/>
+<text x="24" y="38" font-size="22" font-weight="bold" fill="#1B2631">Wer braucht die Kontaktstruktur? – Systeme im Krankenhaus und ISiK 6</text>
+<text x="24" y="62" font-size="13" fill="#566573">Teilnehmergruppe 03 · aus den vier Fallbeispielen abgeleitet · Abdeckung = was ISiK 6.0.0 heute liefert · rot = Anforderungen A1–A19 (anwendungsfaelle.md)</text>
+<line x1="490" y1="303.0" x2="575" y2="380.0" stroke="#5D6D7E" stroke-width="1.6"/>
+<line x1="490" y1="379.0" x2="575" y2="435.7142857142857" stroke="#5D6D7E" stroke-width="3"/>
+<line x1="490" y1="455.0" x2="575" y2="491.42857142857144" stroke="#5D6D7E" stroke-width="1.6"/>
+<line x1="490" y1="531.0" x2="575" y2="547.1428571428571" stroke="#5D6D7E" stroke-width="1.6" stroke-dasharray="7,5"/>
+<line x1="490" y1="607.0" x2="575" y2="602.8571428571429" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="2,5"/>
+<line x1="490" y1="683.0" x2="575" y2="658.5714285714286" stroke="#5D6D7E" stroke-width="1.6"/>
+<line x1="490" y1="759.0" x2="575" y2="714.2857142857142" stroke="#5D6D7E" stroke-width="1.6"/>
+<line x1="490" y1="835.0" x2="575" y2="770.0" stroke="#5D6D7E" stroke-width="1.6"/>
+<line x1="1070" y1="303.0" x2="985" y2="380.0" stroke="#5D6D7E" stroke-width="3"/>
+<line x1="1070" y1="379.0" x2="985" y2="445.0" stroke="#5D6D7E" stroke-width="1.6" stroke-dasharray="7,5"/>
+<line x1="1070" y1="455.0" x2="985" y2="510.0" stroke="#5D6D7E" stroke-width="1.6" stroke-dasharray="7,5"/>
+<line x1="1070" y1="531.0" x2="985" y2="575.0" stroke="#5D6D7E" stroke-width="1.6" stroke-dasharray="7,5"/>
+<line x1="1070" y1="607.0" x2="985" y2="640.0" stroke="#5D6D7E" stroke-width="1.6"/>
+<line x1="1070" y1="683.0" x2="985" y2="705.0" stroke="#5D6D7E" stroke-width="1.6"/>
+<line x1="1070" y1="759.0" x2="985" y2="770.0" stroke="#5D6D7E" stroke-width="1.6"/>
+<line x1="535.0" y1="176" x2="700.0" y2="340" stroke="#5D6D7E" stroke-width="3"/>
+<line x1="1025.0" y1="176" x2="860.0" y2="340" stroke="#5D6D7E" stroke-width="1.6" stroke-dasharray="7,5"/>
+<line x1="275.0" y1="960" x2="630.0" y2="810" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="2,5"/>
+<line x1="760.0" y1="960" x2="780.0" y2="810" stroke="#95A5A6" stroke-width="1.6" stroke-dasharray="2,5"/>
+<line x1="1245.0" y1="960" x2="930.0" y2="810" stroke="#95A5A6" stroke-width="1.6" stroke-dasharray="2,5"/>
+<text x="40" y="256" font-size="15" font-weight="bold" fill="#2E75B6">Klinische Systeme</text>
+<text x="1070" y="256" font-size="15" font-weight="bold" fill="#2E75B6">Administration und Logistik</text>
+<text x="310.0" y="98" font-size="15" font-weight="bold" fill="#2E75B6">Patient</text>
+<rect x="575" y="340" width="410" height="470" rx="12" fill="#EBF5FB" stroke="#2E75B6" stroke-width="3"/>
+<text x="595" y="374" font-size="18" font-weight="bold" fill="#1B2631">KIS / Patientenverwaltung</text>
+<text x="595" y="401" font-size="14" font-weight="bold" fill="#2E75B6">ISiK-6-Server</text>
+<text x="595" y="430" font-size="13" font-weight="normal" fill="#1B2631">Encounter – nur Abteilungskontakt</text>
+<text x="595" y="452" font-size="12" font-weight="normal" fill="#C0392B">  kein Einrichtungs-/Versorgungsstellenkontakt</text>
+<text x="595" y="473" font-size="13" font-weight="normal" fill="#1B2631">Account (Fallnummer) · Condition · Procedure</text>
+<text x="595" y="495" font-size="13" font-weight="normal" fill="#1B2631">Location mit Bettstatus · Medikation</text>
+<text x="595" y="517" font-size="12" font-weight="normal" fill="#C0392B">  kein ServiceRequest-Profil</text>
+<text x="595" y="544" font-size="13" font-weight="bold" fill="#1B2631">Suche (GET)</text>
+<text x="595" y="566" font-size="12" font-weight="normal" fill="#424949">  patient, status, class, type, account, date</text>
+<text x="595" y="587" font-size="12" font-weight="normal" fill="#C0392B">  nicht: location, service-type, part-of</text>
+<text x="595" y="608" font-size="12" font-weight="normal" fill="#C0392B">  Ort ohne Zeitraum, Abwesenheit ohne Zeitraum</text>
+<text x="595" y="635" font-size="13" font-weight="bold" fill="#1B2631">Subscription (SUB)</text>
+<text x="595" y="657" font-size="12" font-weight="normal" fill="#424949">  Topic „Encounter geändert“, id-only</text>
+<text x="595" y="678" font-size="12" font-weight="normal" fill="#C0392B">  keine Ereignisse Aufnahme / Verlegung /</text>
+<text x="595" y="699" font-size="12" font-weight="normal" fill="#C0392B">  Abwesenheit / Entlassung, keine Historie</text>
+<text x="595" y="720" font-size="12" font-weight="normal" fill="#27AE60">  patient-merge vorhanden</text>
+<rect x="40" y="270" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="52" y="292" font-size="14" font-weight="bold" fill="#1B2631">PDMS Anästhesie / OP</text>
+<text x="52" y="312" font-size="11.5" fill="#424949">aktiver Kontakt, OP als eigener Kontakt</text>
+<text x="52" y="329" font-size="10.5" fill="#7F8C8D">UC02 · GET</text>
+<text x="480" y="292" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="480" y="329" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A5</text>
+<rect x="440.0" y="300" width="40.0" height="16" rx="8" fill="#1F4E79"/><text x="460.0" y="312" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 3</text>
+<rect x="40" y="346" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="52" y="368" font-size="14" font-weight="bold" fill="#1B2631">CDS Hygiene / Infektionsschutz</text>
+<text x="52" y="388" font-size="11.5" fill="#424949">Verdacht / ausgeräumt, Ort</text>
+<text x="52" y="405" font-size="10.5" fill="#7F8C8D">UC03 · SUB+GET</text>
+<text x="480" y="368" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="480" y="405" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A2 A7</text>
+<rect x="440.0" y="376" width="40.0" height="16" rx="8" fill="#1F4E79"/><text x="460.0" y="388" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 4</text>
+<rect x="40" y="422" width="450" height="66" rx="8" fill="#EAFAF1" stroke="#27AE60" stroke-width="2"/>
+<text x="52" y="444" font-size="14" font-weight="bold" fill="#1B2631">CDS AMTS / Nierendosierung</text>
+<text x="52" y="464" font-size="11.5" fill="#424949">aktiver Kontakt + Diagnosen</text>
+<text x="52" y="481" font-size="10.5" fill="#7F8C8D">UC04 · GET</text>
+<text x="480" y="444" font-size="11" font-weight="bold" fill="#27AE60" text-anchor="end">geht</text>
+<rect x="427.2" y="452" width="52.800000000000004" height="16" rx="8" fill="#1F4E79"/><text x="453.59999999999997" y="464" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 4 5</text>
+<rect x="40" y="498" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="52" y="520" font-size="14" font-weight="bold" fill="#1B2631">Medikation / eMAR (Closed Loop)</text>
+<text x="52" y="540" font-size="11.5" fill="#424949">Verordnung über Verlegung, Abwesenheit</text>
+<text x="52" y="557" font-size="10.5" fill="#7F8C8D">UC05 · SUB</text>
+<text x="480" y="520" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="480" y="557" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A12 A13–A16</text>
+<rect x="440.0" y="528" width="40.0" height="16" rx="8" fill="#1F4E79"/><text x="460.0" y="540" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 5</text>
+<rect x="40" y="574" width="450" height="66" rx="8" fill="#FDEDEC" stroke="#C0392B" stroke-width="2"/>
+<text x="52" y="596" font-size="14" font-weight="bold" fill="#1B2631">Leistungsanforderung (RIS, Patho)</text>
+<text x="52" y="616" font-size="11.5" fill="#424949">Auftrag → durchführender Kontakt → Befund</text>
+<text x="52" y="633" font-size="10.5" fill="#7F8C8D"></text>
+<text x="480" y="596" font-size="11" font-weight="bold" fill="#C0392B" text-anchor="end">fehlt</text>
+<text x="480" y="633" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A5 A17</text>
+<rect x="440.0" y="604" width="40.0" height="16" rx="8" fill="#1F4E79"/><text x="460.0" y="616" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 6</text>
+<rect x="40" y="650" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="52" y="672" font-size="14" font-weight="bold" fill="#1B2631">LIS Labor / Toxikologie</text>
+<text x="52" y="692" font-size="11.5" fill="#424949">Auftragszuordnung, Sichtbarkeit</text>
+<text x="52" y="709" font-size="10.5" fill="#7F8C8D">UC10 · GET</text>
+<text x="480" y="672" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="480" y="709" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A8</text>
+<rect x="440.0" y="680" width="40.0" height="16" rx="8" fill="#1F4E79"/><text x="460.0" y="692" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 6</text>
+<rect x="40" y="726" width="450" height="66" rx="8" fill="#EAFAF1" stroke="#27AE60" stroke-width="2"/>
+<text x="52" y="748" font-size="14" font-weight="bold" fill="#1B2631">Tumordokumentation</text>
+<text x="52" y="768" font-size="11.5" fill="#424949">OP ↔ Aufenthalt, Reoperation</text>
+<text x="52" y="785" font-size="10.5" fill="#7F8C8D">UC08 · GET</text>
+<text x="480" y="748" font-size="11" font-weight="bold" fill="#27AE60" text-anchor="end">geht</text>
+<text x="480" y="785" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A5</text>
+<rect x="440.0" y="756" width="40.0" height="16" rx="8" fill="#1F4E79"/><text x="460.0" y="768" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 3</text>
+<rect x="40" y="802" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="52" y="824" font-size="14" font-weight="bold" fill="#1B2631">Entlassmanagement / eArztbrief</text>
+<text x="52" y="844" font-size="11.5" fill="#424949">alle Kontakte des Aufenthalts</text>
+<text x="52" y="861" font-size="10.5" fill="#7F8C8D">UC07 · GET</text>
+<text x="480" y="824" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="480" y="861" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A1</text>
+<rect x="427.2" y="832" width="52.800000000000004" height="16" rx="8" fill="#1F4E79"/><text x="453.59999999999997" y="844" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 2 3</text>
+<rect x="1070" y="270" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="1082" y="292" font-size="14" font-weight="bold" fill="#1B2631">Bettenmanagement / Stationsboard</text>
+<text x="1082" y="312" font-size="11.5" fill="#424949">wer liegt jetzt wo, wer ist abwesend</text>
+<text x="1082" y="329" font-size="10.5" fill="#7F8C8D">UC01 · SUB+GET</text>
+<text x="1510" y="292" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="1510" y="329" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A3 A11</text>
+<rect x="1470.0" y="300" width="40.0" height="16" rx="8" fill="#FFFFFF" stroke="#1F4E79"/><text x="1490.0" y="312" font-size="10" fill="#1F4E79" text-anchor="middle">FTB 8</text>
+<rect x="1070" y="346" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="1082" y="368" font-size="14" font-weight="bold" fill="#1B2631">Küche / Speisenversorgung</text>
+<text x="1082" y="388" font-size="11.5" fill="#424949">Zimmer, Verlegung, nüchtern vor OP</text>
+<text x="1082" y="405" font-size="10.5" fill="#7F8C8D">SUB</text>
+<text x="1510" y="368" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="1510" y="405" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A2 A3 A6</text>
+<rect x="1070" y="422" width="450" height="66" rx="8" fill="#EAFAF1" stroke="#27AE60" stroke-width="2"/>
+<text x="1082" y="444" font-size="14" font-weight="bold" fill="#1B2631">Reinigung / Bettenaufbereitung</text>
+<text x="1082" y="464" font-size="11.5" fill="#424949">Bett frei, Schlussdesinfektion</text>
+<text x="1082" y="481" font-size="10.5" fill="#7F8C8D">SUB</text>
+<text x="1510" y="444" font-size="11" font-weight="bold" fill="#27AE60" text-anchor="end">geht</text>
+<rect x="1450.8" y="452" width="59.2" height="16" rx="8" fill="#FFFFFF" stroke="#1F4E79"/><text x="1480.3999999999999" y="464" font-size="10" fill="#1F4E79" text-anchor="middle">FTB 8 11</text>
+<rect x="1070" y="498" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="1082" y="520" font-size="14" font-weight="bold" fill="#1B2631">Patiententransport</text>
+<text x="1082" y="540" font-size="11.5" fill="#424949">Wege zu Untersuchungen ohne Verlegung</text>
+<text x="1082" y="557" font-size="10.5" fill="#7F8C8D">SUB</text>
+<text x="1510" y="520" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="1510" y="557" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A5</text>
+<rect x="1070" y="574" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="1082" y="596" font-size="14" font-weight="bold" fill="#1B2631">PpUGV · PPR 2.0 · Dienstplanung</text>
+<text x="1082" y="616" font-size="11.5" fill="#424949">Station je Schicht mit Zeitraum</text>
+<text x="1082" y="633" font-size="10.5" fill="#7F8C8D">GET</text>
+<text x="1510" y="596" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="1510" y="633" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A11 A12</text>
+<rect x="1470.0" y="604" width="40.0" height="16" rx="8" fill="#1F4E79"/><text x="1490.0" y="616" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 3</text>
+<rect x="1070" y="650" width="450" height="66" rx="8" fill="#EAFAF1" stroke="#27AE60" stroke-width="2"/>
+<text x="1082" y="672" font-size="14" font-weight="bold" fill="#1B2631">Medizincontrolling / Grouper</text>
+<text x="1082" y="692" font-size="11.5" fill="#424949">Verweildauer je Fachabteilung, HD</text>
+<text x="1082" y="709" font-size="10.5" fill="#7F8C8D">UC09 · GET</text>
+<text x="1510" y="672" font-size="11" font-weight="bold" fill="#27AE60" text-anchor="end">geht</text>
+<rect x="1070" y="726" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="1082" y="748" font-size="14" font-weight="bold" fill="#1B2631">Pforte / Patientenauskunft</text>
+<text x="1082" y="768" font-size="11.5" fill="#424949">aktuelle Station, Auskunftssperre</text>
+<text x="1082" y="785" font-size="10.5" fill="#7F8C8D">GET</text>
+<text x="1510" y="748" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="1510" y="785" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A8</text>
+<rect x="1463.6" y="756" width="46.400000000000006" height="16" rx="8" fill="#FFFFFF" stroke="#1F4E79"/><text x="1486.8" y="768" font-size="10" fill="#1F4E79" text-anchor="middle">FTB 10</text>
+<rect x="310.0" y="110" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="322.0" y="132" font-size="14" font-weight="bold" fill="#1B2631">Patientenportal</text>
+<text x="322.0" y="152" font-size="11.5" fill="#424949">geplanter Kontakt, Entlassung, Freigabe</text>
+<text x="322.0" y="169" font-size="10.5" fill="#7F8C8D">UC13 · SUB+GET</text>
+<text x="750.0" y="132" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="750.0" y="169" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A6 A18 A19</text>
+<rect x="710.0" y="140" width="40.0" height="16" rx="8" fill="#1F4E79"/><text x="730.0" y="152" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 2</text>
+<rect x="800.0" y="110" width="450" height="66" rx="8" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/>
+<text x="812.0" y="132" font-size="14" font-weight="bold" fill="#1B2631">PROM-Plattform</text>
+<text x="812.0" y="152" font-size="11.5" fill="#424949">Aufnahme vs. Verlegung vs. Entlassung</text>
+<text x="812.0" y="169" font-size="10.5" fill="#7F8C8D">UC06 · SUB</text>
+<text x="1240.0" y="132" font-size="11" font-weight="bold" fill="#E67E22" text-anchor="end">Umweg</text>
+<text x="1240.0" y="169" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A2 A4 A6</text>
+<rect x="1200.0" y="140" width="40.0" height="16" rx="8" fill="#1F4E79"/><text x="1220.0" y="152" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 2</text>
+<line x1="20" y1="920" x2="1540" y2="920" stroke="#95A5A6" stroke-width="2" stroke-dasharray="12,6"/>
+<text x="24" y="912" font-size="12" font-style="italic" fill="#7F8C8D">Hausgrenze – ISiK endet hier</text>
+<text x="24" y="946" font-size="15" font-weight="bold" fill="#2E75B6">Außerhalb des Hauses</text>
+<rect x="50" y="960" width="450" height="66" rx="8" fill="#FDEDEC" stroke="#C0392B" stroke-width="2"/>
+<text x="62" y="982" font-size="14" font-weight="bold" fill="#1B2631">KH B (Verbringung)</text>
+<text x="62" y="1002" font-size="11.5" fill="#424949">Kontakt + Befund im Partnerhaus</text>
+<text x="62" y="1019" font-size="10.5" fill="#7F8C8D">UC12</text>
+<text x="490" y="982" font-size="11" font-weight="bold" fill="#C0392B" text-anchor="end">fehlt</text>
+<text x="490" y="1019" font-size="10.5" font-weight="bold" fill="#C0392B" text-anchor="end">A10</text>
+<rect x="437.2" y="990" width="52.800000000000004" height="16" rx="8" fill="#FFFFFF" stroke="#1F4E79"/><text x="463.59999999999997" y="1002" font-size="10" fill="#1F4E79" text-anchor="middle">FTB 7 9</text>
+<rect x="535" y="960" width="450" height="66" rx="8" fill="#F2F3F4" stroke="#95A5A6" stroke-width="2"/>
+<text x="547" y="982" font-size="14" font-weight="bold" fill="#1B2631">Niedergelassene / ePA</text>
+<text x="547" y="1002" font-size="11.5" fill="#424949">Entlassbrief, Medikationsplan</text>
+<text x="547" y="1019" font-size="10.5" fill="#7F8C8D">KIM/ePA</text>
+<text x="975" y="982" font-size="11" font-weight="bold" fill="#95A5A6" text-anchor="end">außerhalb ISiK</text>
+<rect x="935.0" y="990" width="40.0" height="16" rx="8" fill="#1F4E79"/><text x="955.0" y="1002" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB 2</text>
+<rect x="1020" y="960" width="450" height="66" rx="8" fill="#F2F3F4" stroke="#95A5A6" stroke-width="2"/>
+<text x="1032" y="982" font-size="14" font-weight="bold" fill="#1B2631">DIZ / MII-Kerndatensatz</text>
+<text x="1032" y="1002" font-size="11.5" fill="#424949">EK/AK/VK mit partOf (vollständig)</text>
+<text x="1032" y="1019" font-size="10.5" fill="#7F8C8D">ETL</text>
+<text x="1460" y="982" font-size="11" font-weight="bold" fill="#95A5A6" text-anchor="end">außerhalb ISiK</text>
+<text x="24" y="1070" font-size="13" font-weight="bold" fill="#566573">Legende</text>
+<rect x="24" y="1082" width="28" height="16" rx="4" fill="#EAFAF1" stroke="#27AE60" stroke-width="2"/><text x="60" y="1095" font-size="12" fill="#424949">geht</text>
+<rect x="184" y="1082" width="28" height="16" rx="4" fill="#FEF5E7" stroke="#E67E22" stroke-width="2"/><text x="220" y="1095" font-size="12" fill="#424949">Umweg</text>
+<rect x="344" y="1082" width="28" height="16" rx="4" fill="#FDEDEC" stroke="#C0392B" stroke-width="2"/><text x="380" y="1095" font-size="12" fill="#424949">fehlt</text>
+<rect x="504" y="1082" width="28" height="16" rx="4" fill="#F2F3F4" stroke="#95A5A6" stroke-width="2"/><text x="540" y="1095" font-size="12" fill="#424949">außerhalb ISiK</text>
+<line x1="664" y1="1090" x2="704" y2="1090" stroke="#5D6D7E" stroke-width="1.6"/><text x="712" y="1095" font-size="12" fill="#424949">GET (Suche)</text>
+<line x1="839" y1="1090" x2="879" y2="1090" stroke="#5D6D7E" stroke-width="1.6" stroke-dasharray="7,5"/><text x="887" y="1095" font-size="12" fill="#424949">SUB (Subscription)</text>
+<line x1="1014" y1="1090" x2="1054" y2="1090" stroke="#5D6D7E" stroke-width="3"/><text x="1062" y="1095" font-size="12" fill="#424949">GET + SUB</text>
+<line x1="1189" y1="1090" x2="1229" y2="1090" stroke="#5D6D7E" stroke-width="1.6" stroke-dasharray="2,5"/><text x="1237" y="1095" font-size="12" fill="#424949">kein Weg</text>
+<rect x="24" y="1112" width="52" height="16" rx="8" fill="#1F4E79"/><text x="50" y="1124" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">FTB n</text><text x="86" y="1125" font-size="12" fill="#424949">KHZG-Fördertatbestand 2–6: Abschlag bis 2 % nach § 5 Abs. 3h KHEntgG, wenn nicht bereitgestellt</text>
+<rect x="760" y="1112" width="52" height="16" rx="8" fill="#FFFFFF" stroke="#1F4E79"/><text x="786" y="1124" font-size="10" fill="#1F4E79" text-anchor="middle">FTB n</text><text x="822" y="1125" font-size="12" fill="#424949">übrige Fördertatbestände</text>
+<text x="24" y="1154" font-size="11" fill="#7F8C8D">UCxx = Anwendungsfall in anwendungsfaelle.md · Requests und Notifications der UCs liegen validiert in austausch/</text>
+</svg>
