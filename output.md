@@ -2,7 +2,7 @@
 
 Diese Datei dient der zentralen Dokumentation der Workshop-Ergebnisse. Sie wird im Verlauf und im Nachgang des Workshops gemeinsam ausgefüllt und ergänzt.
 
-Ergänzende Beiträge der einzelnen Teilnehmergruppen finden sich in den jeweiligen Ordnern unter [content/](content/) bzw. den Gruppenordnern [Teilnehmergruppe-01](Teilnehmergruppe-01/README.md) bis [Teilnehmergruppe-10](Teilnehmergruppe-10/README.md).
+Ergänzende Beiträge der einzelnen Teilnehmergruppen finden sich in den jeweiligen Ordnern unter [content/](content/) bzw. den Gruppenordnern - z.B.[Teilnehmergruppe-01](Teilnehmergruppe-01/README.md).
 
 ## Zusammenfassung und Workshop-Ergebnisse
 
