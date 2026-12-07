@@ -6,6 +6,10 @@ Ergänzende Beiträge der einzelnen Teilnehmergruppen finden sich in den jeweili
 
 ## Zusammenfassung und Workshop-Ergebnisse
 
+Ca. 30 Personen haben in sechs Kleingruppen verschiedene Journeys im Krankenhaus identifiziert. Jenseits der geforderten Analyse zum Encounter und dessen Instanziierung haben die Gruppen auf Grundlage der zahlreichen Journeys fachlich und spezifikatorisch relevante Fragen konkretisiert.
+
+Es wurde darauf hingewiesen, dass die Abfrage-Perspektive nicht vernachlässigbar sei und das insbesondere dafür ITler und Praktiker aus der Klinik einzubinden seien.
+
 ### Administrativer Fokus von Encounter-Kontext-Abfragen
 
 These: Encounter-Abfragen entsprächen einem administrativen Bedarf. In klinischen Abfragen sei der Fallkontext zum Teil weniger relevant.
@@ -28,7 +32,9 @@ These: Transitphasen zwischen Versorgungsstellen bzw. Abteilungen seien möglich
 
 - Die erarbeiteten Journeys und Sequenz-Modelle sollten durch IT-Verantwortliche aus Kliniken geprüft werden.
 
-- Bei der Modellierung von Sequenzen sollte auf Einheitlichkeit der Syntax geachtet werden.
+- Bei der Modellierung von Sequenzen sollte auf Einheitlichkeit der Syntax geachtet werden. Ggf. ist auch ein Überblick der Systemlandschaft notwendig, um die Abfrage-Perspektive abzubilden.
+
+- Ein detaillierter, formaler Rahmen zu schriftlichen Präsentation der Ergebnisse hätte bei der Auswertung geholfen. Besonders eine Aufforderung zur Dokumentation offener Fragen und Hinweise gewährleistet substanzielle Beiträge (dafür war die hier gewählte Form im README.md offensichtlich ungeeignet).
 
 ## Gesammelte Versorgungsszenarien und Journey-Kategorien
 
@@ -46,9 +52,40 @@ Siehe die Individuallösungen in den Ordnern der Teilnehmergruppen.
 
 - Die Frage (Prüfhypothese) nach der Redundanz von Kontaktebenen gegenüber Standort und Organisation konnte nicht beantwortet werden.
 
+- Wie werden Verlegung, vorübergehende Abwesenheit, Rückkehr, Abteilungswechsel und Entlassung unterscheidbar dargestellt?
+
+- Soll die Überweisung von einem MVZ in eine Fachabteilung des Hauses in ISiK wie eine EInweisung von extern betrachet werden? Gilt für Encounter, Diagnose und ggf. mehr.
+
+- Betrifft ein Stationswechsel nur die **Versorgungsstelle**?
+    - Wird die feingranulare Beschreibung des Standorts eines Patienten nur über den Versorgungsstellenkontakt abgebildet?
+    - Wird die Isolation als eigener Versorgungsstellenkontakt geführt oder nur
+     als Location- bzw. Bettenwechsel
+     - Ist ein Standortwechsel ein notwendige Bedingung für eine (neue) Instanz auf Ebene Versorgungsstelle? Vgl. Beispiel EEG am Bett (Gruppe 4).
+     - Wie gewährleistet man Rückübermittlung von Versorgungsstelenkontakten? (Gruppe 1)
+
+- Müssen wechsel der Kontakt-Klasse gekennzeichnet werden?
+
+### Fachdomänen-spezifische Fragen
+
+- Gesundes Neugeborenes (Neonatologie): Bekommt es überhaupt einen eigenen Abteilungs- und
+     Versorgungsstellenkontakt, oder nur einen Einrichtungskontakt
+
+- Onkologie: Die Tumorkonferenz hat keinen Patientenkontakt. Bewusst kein Encounter?
+
+- Infektionsnachweise (Demis/RKI) : "Wie lässt sich ein Erregernachweis einem Kontakt, einer Station oder einer Fachabteilung zuordnen?" (Gruppe 5)
+
 ## Mögliche Modellierungsimplikationen
 
 - Es sollten nicht zu viele Constraints auf die Form der Relationen zwischen Kontaktebenen gelegt werden.
+
+## Fazit
+
+Der Workshop hat geholfen fachliche Fragen anhand spezifischer Journeys zu konkretisieren. Diese sind sowohl für die weitere fachliche Ausarbeitung sowie für die Spezifikation (der Profile) direkt relevant.
+
+Zugleich ist unklar, on spezifikatorische Regelungen zwischen den Encounter-Instanz-Referenzen (sowie anderer Ressourcen-Typen zum Encounter) in Hinblick auf die Heterogeneität der Systemlandschaft zielführend sind für die Interoperabilität oder ob nicht viel mehr andere Mechanismen (z.B. in der Suche) der Flexibilität bei den Formen der Instanziierung von Referenzen Rechnung tragen müssen.
+Es wäre beispielweise Denkbar, dass der Modus der Referenzen zwischen Diagnosen und Encounter hinsichtlich der Ebene bewusst offen bleibt und zugleich Mechanismen der Abfrage sicherstellen müssen, dass der Kontakt-Kontext einer Diagnose weiterhin ermittelbar ist.
+
+Diese Hinweise sollen in einer weiteren fachlichen Ausarbeitung im Detail aufgegriffen werden.
 
 ## Nächste Schritte
 
