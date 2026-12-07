@@ -12,7 +12,9 @@ Es wurde darauf hingewiesen, dass die Abfrage-Perspektive nicht vernachlässigba
 
 ### Administrativer Fokus von Encounter-Kontext-Abfragen
 
-These: Encounter-Abfragen entsprächen einem administrativen Bedarf. In klinischen Abfragen sei der Fallkontext zum Teil weniger relevant.
+These aus dem Workshop: Encounter-Abfragen entsprächen einem administrativen Bedarf. In klinischen Abfragen sei der Fallkontext zum Teil weniger relevant.
+
+Gegenthese: Die Encounter-basierte Abfrage dient auch einem klinischen Zweck, z.B. im Sinne der Filterung zu bestimmten Standorten und dem Kontakt-Status - vgl. https://gemspec.gematik.de/ig/fhir/isik/organspendeerkennung/6.0.0/ProzesseUndWorkflows.html 
 
 ### Vorgaben zu Referenzen auf Encounter
 
@@ -63,6 +65,10 @@ Siehe die Individuallösungen in den Ordnern der Teilnehmergruppen.
 - Hat ein MVZ als Einrichtung einen übergeordneten Einrichtungskontakt, oder stehen die Abteilungskontakte für sich? Wie wird eine Überweisung innerhalb des MVZ abgebildet: als `ServiceRequest`, `Encounter.basedOn` oder gar nicht? ([Gruppe 6](Teilnehmergruppe-06/WeitereCases))
 
 - Müssen Kontakte stets einen übergeordneten Einrichtungskontakt referenzieren – und wann wird dieser erzeugt? (vgl. [Analyse des Beispiels Notaufnahme/ambulant](content/Notaufnahme-Ambulant/Notaufnahme-Ambulant-Analyse-Beispiele.md))
+
+- Wie ist ein Versorgungsstellenkontakt definiert? Vgl. https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/de/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html 
+- SOLL ein Versorgungsstellenkontakt möglichst feingranular einen Standort dokumentieren?
+
 
 - Betrifft ein Stationswechsel nur die **Versorgungsstelle**? ([Gruppe 3](Teilnehmergruppe-03/modellierung/README.md), [Gruppe 6](Teilnehmergruppe-06/WeitereCases))
     - Wird die feingranulare Beschreibung des Standorts eines Patienten nur über den Versorgungsstellenkontakt abgebildet?
@@ -150,9 +156,9 @@ Es wäre beispielsweise denkbar, dass der Modus der Referenzen zwischen Diagnose
 
 Diese Hinweise sollen in einer weiteren fachlichen Ausarbeitung im Detail aufgegriffen werden.
 
-## Nächste Schritte
+## (Mögliche) Nächste Schritte
 
-- Prüfung der Journeys im Hinblick auf die Abdeckung relevanter Szenarien (ggf. durch Klinik-IT-Verantwortliche).
+- Prüfung der Journeys im Hinblick auf die Abdeckung relevanter Szenarien (ggf. durch Klinik-IT-Verantwortliche); insbesondere Abdeckung von Abfrage-  und Kommunikations-Workflows.
 
 - Weitere Auswertung der Journeys sowie Clustering bzw. Typisierung.
 
